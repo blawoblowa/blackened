@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 1902 IP
-- **Waktu Pembaruan Terakhir**: 2026-11-30 01:31:13 (GMT+7)
+- **Total IP Terverifikasi**: 1903 IP
+- **Waktu Pembaruan Terakhir**: 2026-11-30 01:32:13 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,7 +19,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 963 | 50.6% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 307 | 16.1% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 630 | 33.1% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 631 | 33.2% | Tidak ada catatan laporan serangan aktif |
 
 *Total akumulasi laporan insiden keamanan global yang tercatat: **610,680 laporan**.*
 
@@ -27,7 +27,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
 | **Data Center / Hosting** | 1282 | 67.4% |
-| **Residential / ISP** | 603 | 31.7% |
+| **Residential / ISP** | 604 | 31.7% |
 | **Mobile / Cellular** | 16 | 0.8% |
 
 ### 3. Top 5 Negara Asal Terbanyak
@@ -35,7 +35,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :-: | :--- | :--- | :--- |
 | 1 | United States | 508 | 26.7% |
 | 2 | Indonesia | 249 | 13.1% |
-| 3 | Germany | 136 | 7.2% |
+| 3 | Germany | 136 | 7.1% |
 | 4 | The Netherlands | 132 | 6.9% |
 | 5 | Singapore | 102 | 5.4% |
 
@@ -1956,6 +1956,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1900 | `2a11:6100:0:1555::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 00:27:19 (GMT+7) |
 | 1901 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
 | 1902 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
+| 1903 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
 
 ---
 
