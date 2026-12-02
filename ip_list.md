@@ -7,7 +7,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
 - **Total IP Terverifikasi**: 2532 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-02 22:45:48 (GMT+7)
+- **Waktu Pembaruan Terakhir**: 2026-12-02 22:48:47 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -59,7 +59,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 3 | `1.75.73.56` | 0% | 0 | Mobile / Cellular | NTT Docomo, inc. | NTTDoCoMo | Japan | Tokyo | Tokyo | AS9605 NTT DOCOMO, INC. | Tidak | 2026-11-30 06:55:17 (GMT+7) |
 | 4 | `2.57.122.102` | 100% | 177 | Data Center / Hosting | Unmanaged LTD | Techoff SRV Limited | The Netherlands | North Holland | Amsterdam | AS47890 UNMANAGED LTD | Tidak | 2026-11-24 07:16:22 (GMT+7) |
 | 5 | `2.57.122.202` | 100% | 2,006 | Data Center / Hosting | Unmanaged LTD | Techoff SRV Limited | The Netherlands | North Holland | Amsterdam | AS47890 UNMANAGED LTD | Tidak | 2026-11-02 05:37:05 (GMT+7) |
-| 6 | `2.62.211.219` | 0% | 0 | Residential / ISP | JSC Rostelecom regional branch "Siberia" | OJSC Sibirtelecom | Russia | Kemerovo Oblast | Kemerovo | AS12389 PJSC Rostelecom | Tidak | 2026-12-02 22:45:48 (GMT+7) |
+| 6 | `2.62.211.219` | 0% | 0 | Residential / ISP | JSC Rostelecom regional branch "Siberia" | OJSC Sibirtelecom | Russia | Kemerovo Oblast | Kemerovo | AS12389 PJSC Rostelecom | Tidak | 2026-12-02 22:48:47 (GMT+7) |
 | 7 | `3.147.36.122` | 100% | 29 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-east-2) | United States | Ohio | Columbus | AS16509 Amazon.com, Inc. | Tidak | 2026-10-16 13:55:16 (GMT+7) |
 | 8 | `3.250.34.253` | 38% | 5 | Data Center / Hosting | Amazon Technologies Inc. | AWS EC2 (eu-west-1) | Ireland | Leinster | Dublin | AS16509 Amazon.com, Inc. | Tidak | 2026-11-03 00:10:55 (GMT+7) |
 | 9 | `4.81.54.10` | 0% | 0 | Residential / ISP | Level 3 Communications, Inc. | Level 3, LLC | United States | Louisiana | Monroe | AS3356 Level 3 Parent, LLC | Tidak | 2026-10-24 07:02:16 (GMT+7) |
@@ -96,12 +96,12 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 40 | `8.229.222.124` | 100% | 72 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 11:48:01 (GMT+7) |
 | 41 | `8.231.193.244` | 100% | 54 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-17 20:10:15 (GMT+7) |
 | 42 | `8.234.142.222` | 100% | 57 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-25 06:35:14 (GMT+7) |
-| 43 | `9.154.36.20` | 3% | 1 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | North Sumatra | Deli Tua | AS131111 PT Mora Telematika Indonesia | Tidak | 2026-12-02 22:45:48 (GMT+7) |
+| 43 | `9.154.36.20` | 3% | 1 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | North Sumatra | Deli Tua | AS131111 PT Mora Telematika Indonesia | Tidak | 2026-12-02 22:48:47 (GMT+7) |
 | 44 | `9.154.36.97` | 0% | 0 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | North Sumatra | Medan | AS131111 PT Mora Telematika Indonesia | Tidak | 2026-11-03 10:34:44 (GMT+7) |
-| 45 | `9.154.44.242` | 0% | 1 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 22:45:48 (GMT+7) |
+| 45 | `9.154.44.242` | 0% | 1 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 22:48:47 (GMT+7) |
 | 46 | `9.154.48.25` | 4% | 1 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Tidak | 2026-11-24 04:03:20 (GMT+7) |
-| 47 | `9.154.253.201` | 19% | 8 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Ya | 2026-12-02 22:45:48 (GMT+7) |
-| 48 | `9.154.254.211` | 0% | 0 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 22:45:48 (GMT+7) |
+| 47 | `9.154.253.201` | 19% | 8 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Ya | 2026-12-02 22:48:47 (GMT+7) |
+| 48 | `9.154.254.211` | 0% | 0 | Residential / ISP | PT Mora Telematika Indonesia TBK | - | Indonesia | Jakarta | Jakarta | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 22:48:47 (GMT+7) |
 | 49 | `13.70.107.184` | 100% | 2,715 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (australiaeast) | Australia | New South Wales | The Rocks | AS8075 Microsoft Corporation | Tidak | 2026-10-09 10:42:58 (GMT+7) |
 | 50 | `13.70.110.189` | 100% | 177 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (australiaeast) | Australia | New South Wales | The Rocks | AS8075 Microsoft Corporation | Tidak | 2026-10-12 21:59:09 (GMT+7) |
 | 51 | `13.77.43.211` | 100% | 406 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (australiasoutheast) | Australia | Victoria | Melbourne | AS8075 Microsoft Corporation | Tidak | 2026-10-16 23:18:09 (GMT+7) |
