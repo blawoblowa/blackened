@@ -7,7 +7,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
 - **Total IP Terverifikasi**: 2740 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-03 16:01:50 (GMT+7)
+- **Waktu Pembaruan Terakhir**: 2026-12-03 17:34:48 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -17,24 +17,24 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ### 1. Klasifikasi Tingkat Ancaman (AbuseIPDB Threat Level)
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tinggi (High Risk)** | >= 50% | 1136 | 41.5% | Aktif dilaporkan melakukan serangan siber |
+| **Tinggi (High Risk)** | >= 50% | 1137 | 41.5% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 568 | 20.7% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1034 | 37.7% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1033 | 37.7% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **664,077 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **665,497 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Data Center / Hosting** | 1512 | 55.2% |
-| **Residential / ISP** | 1194 | 43.6% |
+| **Data Center / Hosting** | 1513 | 55.2% |
+| **Residential / ISP** | 1193 | 43.5% |
 | **Mobile / Cellular** | 34 | 1.2% |
 
 ### 3. Top 5 Negara Asal Terbanyak
 | Peringkat | Negara | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
-| 1 | United States | 561 | 20.5% |
-| 2 | Indonesia | 556 | 20.3% |
+| 1 | United States | 562 | 20.5% |
+| 2 | Indonesia | 555 | 20.3% |
 | 3 | Singapore | 220 | 8.0% |
 | 4 | Germany | 174 | 6.4% |
 | 5 | The Netherlands | 154 | 5.6% |
@@ -43,7 +43,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Peringkat | ISP / Organisasi Jaringan | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
 | 1 | Google LLC | 445 | 16.2% |
-| 2 | PT. TELKOM INDONESIA | 104 | 3.8% |
+| 2 | PT. TELKOM INDONESIA | 103 | 3.8% |
 | 3 | StarHub Cable Vision Ltd | 76 | 2.8% |
 | 4 | Microsoft Corporation | 72 | 2.6% |
 | 5 | Stiftung Erneuerbare Freiheit | 63 | 2.3% |
@@ -1437,364 +1437,364 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1381 | `125.162.208.175` | 0% | 1 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | South Sulawesi | Makassar | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-03 01:03:27 (GMT+7) |
 | 1382 | `125.163.71.82` | 0% | 0 | Residential / ISP | Telekomunikasi Indonesia | Tlkm D3 BB Speedy BD | Indonesia | West Nusa Tenggara | Mataram | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-03 01:03:27 (GMT+7) |
 | 1383 | `125.163.223.211` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Central Java | Semarang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1384 | `125.164.213.13` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | East Java | Surabaya | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-03 15:06:46 (GMT+7) |
-| 1385 | `125.165.154.133` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Banten | South Tangerang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1386 | `125.165.188.81` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Banten | South Tangerang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1387 | `125.165.188.85` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Banten | South Tangerang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-03 00:13:52 (GMT+7) |
-| 1388 | `125.166.83.18` | 0% | 0 | Residential / ISP | PT. Telekomunikasi Indonesia | - | Indonesia | Jakarta | Jakarta | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1389 | `125.212.241.131` | 53% | 71 | Residential / ISP | Viettel Group | Viettel Group | Vietnam | Ho Chi Minh | Ho Chi Minh City | AS7552 Viettel Group | Ya | 2026-11-02 22:28:57 (GMT+7) |
-| 1390 | `126.26.166.249` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 06:45:17 (GMT+7) |
-| 1391 | `126.90.241.9` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 06:40:17 (GMT+7) |
-| 1392 | `126.126.143.143` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:56:16 (GMT+7) |
-| 1393 | `126.129.172.166` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:49:16 (GMT+7) |
-| 1394 | `126.145.175.31` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato-ku | AS17676 SoftBank Corp. | Tidak | 2026-11-30 06:47:17 (GMT+7) |
-| 1395 | `126.203.107.250` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:45:16 (GMT+7) |
-| 1396 | `126.224.112.101` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:48:16 (GMT+7) |
-| 1397 | `128.106.192.146` | 0% | 0 | Residential / ISP | Singapore Telecommunications Ltd, Magix Services | Singtel Fibre | Singapore | Central Singapore | Singapore | AS9506 Singtel Fibre Broadband | Tidak | 2026-11-04 12:52:40 (GMT+7) |
-| 1398 | `128.199.113.85` | 68% | 58 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Ya | 2026-11-14 06:12:06 (GMT+7) |
-| 1399 | `128.199.116.219` | 55% | 50 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Ya | 2026-11-14 06:10:06 (GMT+7) |
-| 1400 | `128.199.182.55` | 100% | 1,463 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-11-22 17:05:50 (GMT+7) |
-| 1401 | `128.241.28.60` | 0% | 0 | Residential / ISP | NTT America, Inc. | NTT Communications | United States | California | Los Angeles | AS2914 NTT America, Inc. | Tidak | 2026-11-13 02:24:44 (GMT+7) |
-| 1402 | `128.241.28.76` | 0% | 0 | Residential / ISP | NTT America, Inc. | NTT Communications | United States | California | Los Angeles | AS2914 NTT America, Inc. | Tidak | 2026-11-13 02:25:44 (GMT+7) |
-| 1403 | `129.121.127.81` | 100% | 541 | Residential / ISP | Oracle Corporation | - | United States | Virginia | Ashburn | AS31898 Oracle Corporation | Tidak | 2026-10-15 16:45:21 (GMT+7) |
-| 1404 | `129.146.78.139` | 48% | 8 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-phoenix-1) | United States | Arizona | Phoenix | AS31898 Oracle Corporation | Tidak | 2026-11-28 04:02:36 (GMT+7) |
-| 1405 | `129.151.159.101` | 100% | 40 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (me-abudhabi-1) | United Arab Emirates | Abu Dhabi | Abu Dhabi | AS31898 Oracle Corporation | Tidak | 2026-11-19 04:31:41 (GMT+7) |
-| 1406 | `129.153.97.250` | 100% | 31 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-phoenix-1) | United States | Arizona | Phoenix | AS31898 Oracle Corporation | Tidak | 2026-11-27 21:32:30 (GMT+7) |
-| 1407 | `129.221.196.18` | 100% | 42 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Tidak | 2026-11-25 14:54:49 (GMT+7) |
-| 1408 | `129.221.224.34` | 100% | 876 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Tidak | 2026-11-25 13:26:48 (GMT+7) |
-| 1409 | `129.226.71.134` | 21% | 6 | Data Center / Hosting | Tencent Cloud Computing (Beijing) Co | - | Hong Kong | Kowloon | Hong Kong | AS132203 Tencent Building, Kejizhongyi Avenue | Tidak | 2026-11-19 19:44:54 (GMT+7) |
-| 1410 | `130.12.180.117` | 100% | 5,045 | Data Center / Hosting | Netiface LLC | Virtualine Technologies | The Netherlands | North Holland | Amsterdam | AS202412 Omegatech LTD | Tidak | 2026-10-14 15:30:21 (GMT+7) |
-| 1411 | `130.49.10.54` | 21% | 4 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1412 | `130.49.10.121` | 32% | 6 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1413 | `130.49.10.145` | 36% | 9 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1414 | `130.49.10.187` | 14% | 3 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1415 | `130.49.10.191` | 11% | 4 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1416 | `130.49.79.38` | 0% | 2 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Zeeland | Zierikzee | AS35830 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1417 | `130.49.79.62` | 0% | 3 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Zeeland | Zierikzee | AS35830 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1418 | `130.49.79.180` | 28% | 10 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Zeeland | Zierikzee | AS35830 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1419 | `130.62.165.84` | 0% | 0 | Residential / ISP | Internet Multifeed CO. | Internet Multifeed CO. | Japan | Osaka | Osaka | AS55392 INTERNET MULTIFEED CO. | Tidak | 2026-11-30 06:54:17 (GMT+7) |
-| 1420 | `130.94.40.220` | 100% | 91 | Residential / ISP | Light Node Limited | - | Singapore | North West | Singapore | AS154177 LIGHT NODE LIMITED | Tidak | 2026-11-09 06:20:23 (GMT+7) |
-| 1421 | `130.94.43.244` | 0% | 0 | Residential / ISP | Light Node Limited | - | Singapore | North West | Singapore | AS154177 LIGHT NODE LIMITED | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1422 | `130.110.103.245` | 100% | 191 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (me-jeddah-1) | Saudi Arabia | Mecca Region | Jeddah | AS31898 Oracle Corporation | Ya | 2026-11-16 15:18:52 (GMT+7) |
-| 1423 | `131.100.1.42` | 0% | 0 | Data Center / Hosting | Anexia Cloud Solutions GmbH | Anexia South America Sociedad Anonima | Colombia | Antioquia | Medellín | AS42473 Anexia Cloud Solutions GmbH | Tidak | 2026-10-28 15:48:51 (GMT+7) |
-| 1424 | `131.100.50.232` | 20% | 3 | Residential / ISP | Fibernet TV SAS | FIBERNET TV | Colombia | Departamento del Caquetá | Florencia | AS270062 FIBERNET TV SAS | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1425 | `131.153.96.186` | 0% | 0 | Data Center / Hosting | PHOENIX NAP, LLC. | Secured Servers LLC | Serbia | Belgrade | Belgrade | AS207134 PHOENIX NAP, LLC. | Tidak | 2026-10-28 15:54:44 (GMT+7) |
-| 1426 | `131.213.96.1` | 0% | 0 | Residential / ISP | Sony Network Communications Inc. | Sony Network Communications Inc. | Japan | Chiba | Futamata | AS2527 Sony Network Communications Inc. | Tidak | 2026-11-30 05:51:16 (GMT+7) |
-| 1427 | `131.221.93.110` | 0% | 0 | Residential / ISP | BRASIL TECNOLOGIA E PARTICIPACOES S/A | BRASIL TECPAR / AMIGO / AVATO | Brazil | Rio de Janeiro | Araruama | AS262907 BRASIL TECPAR / AMIGO / AVATO | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1428 | `132.145.131.173` | 100% | 90 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-ashburn-1) | United States | Virginia | Ashburn | AS31898 Oracle Corporation | Tidak | 2026-11-15 21:11:37 (GMT+7) |
-| 1429 | `132.196.60.168` | 100% | 1,003 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (centralus) | United States | Iowa | Des Moines | AS8075 Microsoft Corporation | Tidak | 2026-10-12 22:31:17 (GMT+7) |
-| 1430 | `133.18.105.82` | 1% | 1 | Residential / ISP | KAGOYA JAPAN Inc. | - | Japan | Kyoto | Fushimi-ku | AS24282 KAGOYA JAPAN Inc. | Tidak | 2026-10-11 12:40:32 (GMT+7) |
-| 1431 | `133.18.109.134` | 0% | 0 | Residential / ISP | KAGOYA JAPAN Inc. | - | Japan | Tokyo | Chiyoda City | AS24282 KAGOYA JAPAN Inc. | Tidak | 2026-12-02 19:50:08 (GMT+7) |
-| 1432 | `133.106.50.26` | 0% | 0 | Mobile / Cellular | Rakuten Mobile, Inc. | RMN | Japan | Osaka | Osaka | AS138384 Rakuten Mobile Network, Inc. | Tidak | 2026-11-30 05:42:16 (GMT+7) |
-| 1433 | `133.204.197.192` | 0% | 1 | Residential / ISP | BIGLOBE Inc. | NEC BIGLOBE Ltd. | Japan | Nagano | Matsumoto | AS2518 BIGLOBE Inc. | Ya | 2026-11-30 05:39:16 (GMT+7) |
-| 1434 | `134.185.85.61` | 100% | 1,074 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 1435 | `134.209.25.199` | 100% | 1,181 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Tidak | 2026-10-23 15:53:27 (GMT+7) |
-| 1436 | `134.209.87.132` | 78% | 13 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-10-13 16:25:09 (GMT+7) |
-| 1437 | `134.228.91.217` | 51% | 15 | Residential / ISP | Buckeye Cablevision, Inc. | Buckeye Cablevision, Inc. | United States | Ohio | Sandusky | AS13490 Buckeye Cablevision, Inc. | Tidak | 2026-12-03 00:10:36 (GMT+7) |
-| 1438 | `135.136.109.98` | 0% | 0 | Data Center / Hosting | M247 Europe SRL | M247 Europe SRL | United States | California | Los Angeles | AS9009 M247 Europe SRL | Tidak | 2026-11-26 01:58:48 (GMT+7) |
-| 1439 | `135.225.181.163` | 39% | 16 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (swedencentral) | Sweden | Gävleborg County | Gävle | AS8075 Microsoft Corporation | Tidak | 2026-10-23 21:15:13 (GMT+7) |
-| 1440 | `136.0.244.153` | 0% | 0 | Data Center / Hosting | Datacamp Limited | - | Malaysia | Kuala Lumpur | Kuala Lumpur | AS212238 Datacamp Limited | Tidak | 2026-11-25 23:10:53 (GMT+7) |
-| 1441 | `136.64.164.70` | 100% | 82 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-10-25 13:56:02 (GMT+7) |
-| 1442 | `136.66.53.74` | 100% | 99 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-19 16:43:16 (GMT+7) |
-| 1443 | `136.66.58.120` | 100% | 125 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-21 19:12:14 (GMT+7) |
-| 1444 | `136.67.85.222` | 100% | 38 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-15 09:35:18 (GMT+7) |
-| 1445 | `136.69.198.59` | 100% | 61 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 05:39:57 (GMT+7) |
-| 1446 | `136.69.253.165` | 100% | 49 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 08:31:59 (GMT+7) |
-| 1447 | `136.70.25.185` | 100% | 63 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 06:46:58 (GMT+7) |
-| 1448 | `136.70.72.114` | 100% | 92 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-19 07:05:23 (GMT+7) |
-| 1449 | `136.70.99.135` | 100% | 31 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-16 09:39:50 (GMT+7) |
-| 1450 | `136.70.104.83` | 100% | 48 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-11-02 23:47:40 (GMT+7) |
-| 1451 | `136.70.233.186` | 100% | 71 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 1452 | `136.71.78.193` | 100% | 57 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-10-25 11:27:01 (GMT+7) |
-| 1453 | `136.85.17.239` | 100% | 38 | Data Center / Hosting | Google LLC | Google Cloud (asia-southeast1) | Singapore | Central Singapore | Singapore | AS396982 Google LLC | Tidak | 2026-10-15 09:29:37 (GMT+7) |
-| 1454 | `136.85.30.120` | 100% | 69 | Data Center / Hosting | Google LLC | Google Cloud (asia-southeast1) | Singapore | Central Singapore | Singapore | AS396982 Google LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 1455 | `136.85.57.243` | 100% | 48 | Data Center / Hosting | Google LLC | Google Cloud (asia-southeast1) | Singapore | Central Singapore | Singapore | AS396982 Google LLC | Tidak | 2026-10-25 02:38:54 (GMT+7) |
-| 1456 | `136.86.237.80` | 38% | 6 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-17 03:56:43 (GMT+7) |
-| 1457 | `136.87.39.171` | 100% | 71 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-18 06:06:49 (GMT+7) |
-| 1458 | `136.87.87.169` | 100% | 55 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 16:49:03 (GMT+7) |
-| 1459 | `136.87.156.40` | 100% | 92 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-19 07:30:01 (GMT+7) |
-| 1460 | `136.90.50.132` | 100% | 71 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-19 09:36:26 (GMT+7) |
-| 1461 | `136.90.68.246` | 100% | 40 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-12 19:40:43 (GMT+7) |
-| 1462 | `136.90.102.249` | 100% | 40 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-15 09:30:15 (GMT+7) |
-| 1463 | `136.92.19.126` | 100% | 49 | Data Center / Hosting | Google LLC | Google Cloud (europe-west3) | Germany | Hesse | Frankfurt | AS396982 Google LLC | Tidak | 2026-10-25 03:28:55 (GMT+7) |
-| 1464 | `136.92.32.59` | 100% | 67 | Data Center / Hosting | Google LLC | Google Cloud (europe-west3) | Germany | Hesse | Frankfurt | AS396982 Google LLC | Tidak | 2026-10-18 16:17:13 (GMT+7) |
-| 1465 | `136.92.33.110` | 100% | 30 | Data Center / Hosting | Google LLC | Google Cloud (europe-west3) | Germany | Hesse | Frankfurt | AS396982 Google LLC | Tidak | 2026-10-15 09:36:27 (GMT+7) |
-| 1466 | `136.107.27.201` | 100% | 107 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-19 16:43:16 (GMT+7) |
-| 1467 | `136.107.196.121` | 100% | 35 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-17 19:46:40 (GMT+7) |
-| 1468 | `136.110.96.167` | 100% | 48 | Data Center / Hosting | Google LLC | Google Cloud (asia-northeast1) | Japan | Tokyo | Tokyo | AS396982 Google LLC | Tidak | 2026-10-19 01:41:19 (GMT+7) |
-| 1469 | `136.111.84.152` | 55% | 8 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-11-03 06:13:03 (GMT+7) |
-| 1470 | `136.118.94.161` | 100% | 92 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-23 02:55:58 (GMT+7) |
-| 1471 | `138.0.34.182` | 8% | 6 | Residential / ISP | AONET SERVIÇOS DE COMUNICACÃO LTDA | Aonet Servicos De Comunicacao Ltda | Brazil | São Paulo | Bauru | AS262755 AONET SERVICOS DE COMUNICACAO LTDA | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1472 | `138.2.76.205` | 100% | 235 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Ya | 2026-11-08 08:37:54 (GMT+7) |
-| 1473 | `138.3.211.255` | 100% | 395 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Tidak | 2026-10-14 10:17:24 (GMT+7) |
-| 1474 | `138.36.15.178` | 21% | 4 | Residential / ISP | GLOBAL SERVIÇOS DE MANUTENÇÃO LTDA M.E | GLOBAL SERVIÇOS DE MANUTENÇÃO LTDA M.E | Brazil | Paraná | Curitiba | AS270875 GLOBAL SERVIÇOS DE MANUTENÇÃO LTDA M.E | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1475 | `138.68.82.23` | 100% | 1,749 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-19 14:04:49 (GMT+7) |
-| 1476 | `138.68.144.227` | 100% | 1,716 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Tidak | 2026-11-21 05:39:21 (GMT+7) |
-| 1477 | `138.121.15.230` | 47% | 43 | Residential / ISP | Liberty Networks De Colombia | Truevice SAN Carlos | Colombia | Bogota D.C. | Bogotá | AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1478 | `138.121.113.75` | 37% | 45 | Residential / ISP | Refsa Telecomunicaciones | Refsa Telecomunicaciones | Argentina | Formosa | Formosa | AS263791 REFSA TELECOMUNICACIONES | Tidak | 2026-11-22 18:18:51 (GMT+7) |
-| 1479 | `138.197.191.87` | 100% | 1,239 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Ya | 2026-11-22 14:07:47 (GMT+7) |
-| 1480 | `138.199.15.161` | 100% | 70 | Data Center / Hosting | DataCamp Limited | CDN77-Marseille | France | Provence-Alpes-Côte d'Azur | Marseille | AS60068 Datacamp Limited | Tidak | 2026-11-19 12:54:48 (GMT+7) |
-| 1481 | `138.204.114.50` | 0% | 0 | Residential / ISP | Jr Conect Solucoes Em Rede Ltda - ME | Esdras Junior | Brazil | São Paulo | Francisco Morato | AS263897 Esdras Junior | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1482 | `138.219.178.198` | 13% | 3 | Residential / ISP | I5 TELECOM | I5 TELECOM | Brazil | Maranhão | Balsas | AS263935 I5 TELECOM | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1483 | `139.59.132.8` | 100% | 1,638 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-30 00:49:12 (GMT+7) |
-| 1484 | `139.59.136.184` | 100% | 1,554 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-22 06:56:40 (GMT+7) |
-| 1485 | `139.59.143.102` | 100% | 1,749 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-26 18:50:10 (GMT+7) |
-| 1486 | `139.59.228.48` | 64% | 14 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-11-20 09:59:03 (GMT+7) |
-| 1487 | `139.99.124.184` | 0% | 0 | Data Center / Hosting | OVH SAS | OVH Singapore PTE. LTD | Singapore | Central Singapore | Singapore | AS16276 OVH SAS | Tidak | 2026-10-28 15:19:11 (GMT+7) |
-| 1488 | `139.135.41.8` | 63% | 45 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber Internet Services (Private) Limited | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 18:43:32 (GMT+7) |
-| 1489 | `139.162.13.223` | 82% | 118 | Data Center / Hosting | LINODE | Linode, LLC | Singapore | North West | Singapore | AS63949 Akamai Connected Cloud | Ya | 2026-11-30 09:58:20 (GMT+7) |
-| 1490 | `139.162.112.126` | 100% | 73 | Data Center / Hosting | Akamai Technologies, Inc. | Linode | Japan | Tokyo | Tokyo | AS63949 Akamai Connected Cloud | Tidak | 2026-11-19 04:41:41 (GMT+7) |
-| 1491 | `139.228.177.76` | 16% | 7 | Residential / ISP | PT. First Media, Tbk | - | Indonesia | East Java | Malang | AS23700 Linknet-Fastnet ASN | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1492 | `140.0.244.29` | 0% | 0 | Residential / ISP | PT. First Media, Tbk | Asia Pacific Network Information Centre | Indonesia | East Java | Malang | AS23700 Linknet-Fastnet ASN | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1493 | `140.206.194.113` | 16% | 6 | Residential / ISP | China Unicom Shanghai network | Unicom SH | China | Beijing | Jinrongjie | AS17621 China Unicom Shanghai network | Tidak | 2026-10-14 14:10:22 (GMT+7) |
-| 1494 | `140.213.7.194` | 0% | 0 | Mobile / Cellular | PT Excelcomindo Pratama | - | Indonesia | Jakarta | West Jakarta | AS24203 PT XL Axiata | Tidak | 2026-11-02 18:08:11 (GMT+7) |
-| 1495 | `140.213.10.180` | 0% | 1 | Residential / ISP | XL-AXIATA Tbk GSM | - | Indonesia | South Kalimantan | Banjarmasin | AS139994 PT XL Axiata Tbk | Tidak | 2026-12-03 01:00:41 (GMT+7) |
-| 1496 | `140.213.13.34` | 0% | 0 | Mobile / Cellular | PT Excelcomindo Pratama | - | Indonesia | West Java | Bekasi | AS24203 PT XL Axiata | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1497 | `140.213.190.153` | 18% | 4 | Residential / ISP | PT Excelcomindo Pratama | - | Indonesia | West Java | Bekasi | AS139994 PT XL Axiata Tbk | Tidak | 2026-10-31 14:04:23 (GMT+7) |
-| 1498 | `141.11.46.189` | 9% | 3 | Residential / ISP | Komi LLC | - | Singapore | North West | Singapore | AS401243 Komi LLC | Tidak | 2026-10-11 14:53:09 (GMT+7) |
-| 1499 | `141.11.141.147` | 0% | 0 | Residential / ISP | Datacamp Limited | - | Malaysia | Kuala Lumpur | Kuala Lumpur | AS212238 Datacamp Limited | Tidak | 2026-11-25 23:09:53 (GMT+7) |
-| 1500 | `141.11.146.72` | 12% | 3 | Residential / ISP | Ikuuu Network LTD | - | Hong Kong | Kwai Tsing District | Kwai Chung | AS134972 IKUUU NETWORK LTD | Ya | 2026-12-03 00:10:36 (GMT+7) |
-| 1501 | `141.94.22.37` | 15% | 3 | Data Center / Hosting | OVH SAS | OVH | France | Hauts-de-France | Gravelines | AS16276 OVH SAS | Tidak | 2026-11-14 06:13:06 (GMT+7) |
-| 1502 | `141.98.234.68` | 42% | 33 | Residential / ISP | Global Connectivity Solutions LLP | Quasar LLC | Hong Kong | Kowloon | Hong Kong | AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP | Tidak | 2026-11-30 03:34:14 (GMT+7) |
-| 1503 | `141.147.170.229` | 100% | 458 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Tidak | 2026-12-03 05:52:38 (GMT+7) |
-| 1504 | `141.171.90.220` | 0% | 0 | Residential / ISP | Packethub S.A. | PacketHub S.A | Singapore | North West | Singapore | AS272096 PACKETHUB S.A. | Ya | 2026-11-02 10:58:53 (GMT+7) |
-| 1505 | `141.255.165.104` | 45% | 35 | Data Center / Hosting | Private Layer INC | Airvpscomp Vpsprovider | Switzerland | Zurich | Zurich | AS51852 Private Layer INC | Tidak | 2026-11-30 03:14:14 (GMT+7) |
-| 1506 | `142.91.24.71` | 0% | 0 | Data Center / Hosting | Leaseweb USA, Inc. | Leaseweb USA, Inc | United States | California | San Jose | AS7203 Leaseweb USA, Inc. | Tidak | 2026-10-28 15:19:11 (GMT+7) |
-| 1507 | `142.93.143.8` | 100% | 1,681 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-11-22 17:06:50 (GMT+7) |
-| 1508 | `142.93.224.178` | 100% | 2,216 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-11-30 22:01:29 (GMT+7) |
-| 1509 | `143.0.59.8` | 4% | 1 | Residential / ISP | Giga Mais Fibra Telecomunicacoes S.A. | Giga Mais Fibra Telecomunicacoes S.A | Brazil | São Paulo | São Paulo | AS52613 GIGA MAIS FIBRA TELECOMUNICACOES S.A. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1510 | `143.14.73.192` | 0% | 0 | Residential / ISP | NeoFiber Communications inc. | NeoFiber Communications inc. | Vietnam | Hanoi | Hanoi | AS32043 NeoFiber Communications inc. | Ya | 2026-11-26 00:45:54 (GMT+7) |
-| 1511 | `143.14.73.252` | 0% | 0 | Residential / ISP | NeoFiber Communications inc. | NeoFiber Communications inc. | Vietnam | Hanoi | Hanoi | AS32043 NeoFiber Communications inc. | Ya | 2026-11-26 03:05:56 (GMT+7) |
-| 1512 | `143.110.248.40` | 100% | 46 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | India | Karnataka | Bengaluru | AS14061 DigitalOcean, LLC | Tidak | 2026-11-05 01:44:14 (GMT+7) |
-| 1513 | `143.198.205.214` | 2% | 5 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-12-01 15:27:42 (GMT+7) |
-| 1514 | `143.244.57.82` | 100% | 1,346 | Data Center / Hosting | Datacamp Limited | Cdn77 PAR | France | Île-de-France | Paris | AS60068 Datacamp Limited | Ya | 2026-10-10 07:02:41 (GMT+7) |
-| 1515 | `143.244.57.121` | 100% | 1,576 | Data Center / Hosting | Datacamp Limited | Cdn77 PAR | France | Île-de-France | Paris | AS60068 Datacamp Limited | Ya | 2026-10-11 20:29:14 (GMT+7) |
-| 1516 | `143.246.193.61` | 45% | 33 | Data Center / Hosting | Alexhost S.R.L. | Yelles AB | Sweden | Stockholm County | Stockholm | AS200019 ALEXHOST S.R.L. | Tidak | 2026-11-30 03:13:14 (GMT+7) |
-| 1517 | `143.246.223.210` | 100% | 35 | Data Center / Hosting | AVA HOST SRL | Alexhost S.R.L | Moldova | Chișinău Municipality | Chisinau | AS48753 AVA HOST SRL | Tidak | 2026-11-04 22:50:47 (GMT+7) |
-| 1518 | `143.255.58.130` | 0% | 0 | Data Center / Hosting | HostDime.com, Inc. | HostDime.com.mx S.A. de C.V | Mexico | Jalisco | Guadalajara | AS33182 HostDime.com, Inc. | Tidak | 2026-10-28 15:54:44 (GMT+7) |
-| 1519 | `144.31.247.145` | 0% | 0 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 1520 | `144.124.251.24` | 100% | 194 | Data Center / Hosting | Servers Tech Fzco | Servers Tech Fzco | The Netherlands | North Holland | Amsterdam | AS216071 SERVERS TECH FZCO | Ya | 2026-12-03 01:00:41 (GMT+7) |
-| 1521 | `144.168.58.94` | 0% | 0 | Data Center / Hosting | IT7 Networks Inc | IT7 Networks Inc | United States | California | Los Angeles | AS25820 IT7 Networks Inc | Ya | 2026-11-03 03:53:02 (GMT+7) |
-| 1522 | `144.172.94.4` | 100% | 195 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Ya | 2026-10-12 22:31:17 (GMT+7) |
-| 1523 | `144.172.104.28` | 0% | 0 | Data Center / Hosting | RouterHosting LLC | FranTech Solutions | United States | Nevada | Las Vegas | AS14956 RouterHosting LLC | Tidak | 2026-10-09 18:02:46 (GMT+7) |
-| 1524 | `145.241.125.113` | 100% | 303 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (me-dubai-1) | United Arab Emirates | Dubai | Dubai | AS31898 Oracle Corporation | Tidak | 2026-10-17 03:56:43 (GMT+7) |
-| 1525 | `146.70.14.20` | 14% | 2 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Indonesia | Indonesia | East Java | Buduan Ghejeh | AS9009 M247 Europe SRL | Ya | 2026-11-18 00:31:18 (GMT+7) |
-| 1526 | `146.70.14.26` | 0% | 1 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Indonesia | Indonesia | South Papua | Muting | AS9009 M247 Europe SRL | Ya | 2026-11-18 02:30:20 (GMT+7) |
-| 1527 | `146.70.14.44` | 31% | 11 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Indonesia | Indonesia | South Papua | Muting | AS9009 M247 Europe SRL | Ya | 2026-10-27 07:18:34 (GMT+7) |
-| 1528 | `146.70.48.182` | 0% | 0 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Dublin | Ireland | Leinster | Dublin | AS9009 M247 Europe SRL | Ya | 2026-10-28 15:54:44 (GMT+7) |
-| 1529 | `146.70.195.37` | 0% | 4 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Los Angeles | United States | California | Los Angeles | AS9009 M247 Europe SRL | Ya | 2026-10-22 21:21:11 (GMT+7) |
-| 1530 | `146.70.195.45` | 9% | 4 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Los Angeles | United States | California | Los Angeles | AS9009 M247 Europe SRL | Ya | 2026-11-18 02:16:20 (GMT+7) |
-| 1531 | `146.148.115.149` | 100% | 527 | Data Center / Hosting | Google LLC | Google Cloud (europe-west1) | Belgium | Brussels Capital | Brussels | AS396982 Google LLC | Tidak | 2026-11-25 16:21:49 (GMT+7) |
-| 1532 | `146.158.22.213` | 0% | 0 | Residential / ISP | OOO "Gals Telecom" | OOO "Gals Telecom" | Uzbekistan | Tashkent | Tashkent | AS43533 OOO "Gals Telecom" | Tidak | 2026-11-22 23:42:56 (GMT+7) |
-| 1533 | `147.45.60.14` | 48% | 36 | Residential / ISP | Global Connectivity Solutions LLP | Global Connectivity Solutions LLP | United States | Georgia | Atlanta | AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP | Tidak | 2026-11-30 03:12:14 (GMT+7) |
-| 1534 | `147.78.160.136` | 30% | 15 | Residential / ISP | TelKos L.L.C | - | Kosovo | Prizren | Prizren | AS206262 TelKos L.L.C | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1535 | `147.78.241.139` | 34% | 26 | Data Center / Hosting | Mullvad | Mullvad VPN AB | Germany | North Rhine-Westphalia | Düsseldorf | AS43357 Owl Limited | Ya | 2026-11-26 04:43:57 (GMT+7) |
-| 1536 | `147.90.234.115` | 100% | 197 | Data Center / Hosting | Fourplex Telecom LLC | Fourplex Telecom LLC | United States | New York | New York | AS27284 Fourplex Telecom LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1537 | `147.90.235.228` | 100% | 151 | Data Center / Hosting | Fourplex Telecom LLC | Fourplex Telecom LLC | United States | New York | New York | AS27284 Fourplex Telecom LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1538 | `147.90.235.249` | 100% | 269 | Data Center / Hosting | Fourplex Telecom LLC | Fourplex Telecom LLC | United States | New York | New York | AS27284 Fourplex Telecom LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1539 | `147.161.246.254` | 100% | 241 | Data Center / Hosting | Zscaler Switzerland GmbH | Zscaler Zrh1 | Switzerland | Zurich | Zurich | AS62044 Zscaler Switzerland GmbH | Tidak | 2026-12-03 00:10:36 (GMT+7) |
-| 1540 | `147.182.149.75` | 100% | 1,494 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Canada | Ontario | Toronto | AS14061 DigitalOcean, LLC | Ya | 2026-11-10 09:20:49 (GMT+7) |
-| 1541 | `147.185.132.18` | 0% | 5,847 | Data Center / Hosting | Google LLC | Palo Alto Networks, Inc | United States | California | Santa Clara | AS396982 Google LLC | Tidak | 2026-10-28 09:56:23 (GMT+7) |
-| 1542 | `147.185.132.84` | 0% | 5,253 | Data Center / Hosting | Google LLC | Palo Alto Networks, Inc | United States | California | Santa Clara | AS396982 Google LLC | Tidak | 2026-11-02 09:21:53 (GMT+7) |
-| 1543 | `147.185.132.159` | 0% | 5,017 | Data Center / Hosting | Google LLC | Palo Alto Networks, Inc | United States | California | Santa Clara | AS396982 Google LLC | Tidak | 2026-10-28 09:56:23 (GMT+7) |
-| 1544 | `147.235.195.84` | 9% | 4 | Residential / ISP | "Bezeq"- THE ISRAEL TELECOMMUNICATION CORP. LTD. | - | Israel | Tel Aviv | Tel Aviv | AS6810 "Bezeq"- THE ISRAEL TELECOMMUNICATION CORP. LTD. | Tidak | 2026-12-03 04:01:48 (GMT+7) |
-| 1545 | `148.66.13.106` | 0% | 0 | Residential / ISP | Netsec Limited | Netsec Limited | Hong Kong | Sham Shui Po District | Cheung Sha Wan | AS45753 Netsec Limited | Tidak | 2026-11-02 09:32:53 (GMT+7) |
-| 1546 | `148.66.59.230` | 50% | 56 | Residential / ISP | Netsec Limited | Netsec | Taiwan | Taiwan | Daan | AS45753 Netsec Limited | Tidak | 2026-11-02 05:37:05 (GMT+7) |
-| 1547 | `149.88.199.171` | 0% | 0 | Residential / ISP | HGC Global Communications Limited | - | Laos | Vientiane Prefecture | Vientiane | AS9304 HGC Global Communications Limited | Ya | 2026-11-25 23:32:53 (GMT+7) |
-| 1548 | `149.88.199.202` | 0% | 0 | Residential / ISP | HGC Global Communications Limited | - | Laos | Vientiane Prefecture | Vientiane | AS9304 HGC Global Communications Limited | Ya | 2026-11-25 22:58:53 (GMT+7) |
-| 1549 | `149.119.186.68` | 0% | 0 | Residential / ISP | Cogent Communications | SparkTech LTD | United States | Texas | Houston | AS174 Cogent Communications, LLC | Tidak | 2026-11-13 06:58:47 (GMT+7) |
-| 1550 | `149.119.187.158` | 0% | 0 | Residential / ISP | Cogent Communications | SparkTech LTD | United States | Texas | Houston | AS174 Cogent Communications, LLC | Tidak | 2026-11-13 07:05:47 (GMT+7) |
-| 1551 | `149.119.187.198` | 0% | 0 | Residential / ISP | Cogent Communications | SparkTech LTD | United States | Texas | Houston | AS174 Cogent Communications, LLC | Tidak | 2026-11-13 07:15:47 (GMT+7) |
-| 1552 | `150.230.211.74` | 0% | 0 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Ya | 2026-11-28 10:14:41 (GMT+7) |
-| 1553 | `150.251.225.170` | 100% | 88 | Residential / ISP | Datacamp Limited | Private Customer | Austria | Vienna | Vienna | AS212238 Datacamp Limited | Tidak | 2026-10-19 04:47:21 (GMT+7) |
-| 1554 | `151.115.35.207` | 43% | 8 | Data Center / Hosting | Scaleway SAS | Scaleway | Poland | Mazovia | Warsaw | AS12876 Scaleway SAS | Tidak | 2026-10-30 19:35:28 (GMT+7) |
-| 1555 | `151.115.87.103` | 94% | 33 | Data Center / Hosting | SCALEWAY | - | Poland | Mazovia | Warsaw | AS12876 Scaleway SAS | Ya | 2026-11-03 05:22:20 (GMT+7) |
-| 1556 | `151.243.60.118` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-25 22:43:53 (GMT+7) |
-| 1557 | `151.243.61.61` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-26 00:37:54 (GMT+7) |
-| 1558 | `151.243.61.95` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-25 23:33:53 (GMT+7) |
-| 1559 | `151.243.114.65` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-25 23:06:53 (GMT+7) |
-| 1560 | `151.244.119.197` | 0% | 0 | Residential / ISP | PT Perwira Media Solusi | IPv4TradeHub | Indonesia | Jakarta | Jakarta | AS211407 AS Perwira Media | Tidak | 2026-10-22 00:37:55 (GMT+7) |
-| 1561 | `151.244.165.143` | 0% | 0 | Residential / ISP | Latitude.sh | Company 64d3452buz5yNXaU | Mexico | Mexico City | Mexico City | AS396356 Latitude.sh | Tidak | 2026-11-25 23:25:53 (GMT+7) |
-| 1562 | `152.0.60.100` | 41% | 12 | Residential / ISP | Compañía Dominicana de Teléfonos S. A. | Compañía Dominicana de Teléfonos S. A | Dominican Republic | Santiago Province | Santiago de los Caballeros | AS6400 Compañía Dominicana de Teléfonos S. A. | Ya | 2026-12-03 01:03:27 (GMT+7) |
-| 1563 | `152.32.140.22` | 100% | 1,450 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | UCloud (HK) Holdings Group Limited | Nigeria | Lagos | Lagos | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 04:17:57 (GMT+7) |
-| 1564 | `152.32.208.169` | 100% | 1,569 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | United States | Virginia | Reston | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-27 17:21:27 (GMT+7) |
-| 1565 | `152.32.239.15` | 100% | 1,421 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | Hong Kong | Kowloon | Hong Kong | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 02:51:56 (GMT+7) |
-| 1566 | `152.53.157.69` | 100% | 300 | Residential / ISP | netcup GmbH | Anexia Holding GmbH | Germany | Bavaria | Nuremberg | AS197540 netcup GmbH | Ya | 2026-11-05 00:02:13 (GMT+7) |
-| 1567 | `152.89.162.170` | 0% | 0 | Data Center / Hosting | M247 Europe | M247 LTD | Switzerland | Zurich | Zurich | AS9009 M247 Europe SRL | Ya | 2026-10-28 15:44:49 (GMT+7) |
-| 1568 | `152.203.70.58` | 0% | 1 | Residential / ISP | Colombia Telecomunicaciones S.a. ESP BIC | Colombia Telecomunicaciones S.a. ESP BIC | Colombia | Antioquia | Medellín | AS3816 COLOMBIA TELECOMUNICACIONES S.A. ESP BIC | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1569 | `153.117.13.169` | 100% | 114 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber Internet Services (Private) Limited | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-12-01 18:11:44 (GMT+7) |
-| 1570 | `153.117.15.77` | 37% | 10 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 07:57:22 (GMT+7) |
-| 1571 | `153.117.33.235` | 34% | 7 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 21:06:34 (GMT+7) |
-| 1572 | `153.117.41.55` | 49% | 28 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Sindh | Karachi | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-12-03 08:32:40 (GMT+7) |
-| 1573 | `153.117.66.117` | 45% | 18 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Sindh | Karachi | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 09:08:23 (GMT+7) |
-| 1574 | `154.12.40.106` | 0% | 0 | Residential / ISP | Cogent Communications | NetLab Global | United States | California | Los Angeles | AS35251 NetLab Global | Tidak | 2026-11-09 02:10:28 (GMT+7) |
-| 1575 | `154.16.14.32` | 0% | 0 | Data Center / Hosting | Datacamp Limited | NetStack Ltd | South Africa | Gauteng | Randburg | AS212238 Datacamp Limited | Tidak | 2026-12-03 00:13:52 (GMT+7) |
-| 1576 | `154.16.14.67` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-26 02:59:56 (GMT+7) |
-| 1577 | `154.16.14.75` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-25 23:08:53 (GMT+7) |
-| 1578 | `154.16.14.170` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-25 22:45:53 (GMT+7) |
-| 1579 | `154.16.14.226` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-25 22:47:53 (GMT+7) |
-| 1580 | `154.18.187.47` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 21:31:11 (GMT+7) |
-| 1581 | `154.18.187.68` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 21:53:11 (GMT+7) |
-| 1582 | `154.18.187.69` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 21:42:11 (GMT+7) |
-| 1583 | `154.18.187.70` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:39:14 (GMT+7) |
-| 1584 | `154.18.187.71` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1585 | `154.18.187.72` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:05:11 (GMT+7) |
-| 1586 | `154.18.187.73` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:45:14 (GMT+7) |
-| 1587 | `154.18.187.74` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:06:11 (GMT+7) |
-| 1588 | `154.18.187.75` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:07:11 (GMT+7) |
-| 1589 | `154.18.187.76` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:00:11 (GMT+7) |
-| 1590 | `154.18.187.77` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:01:11 (GMT+7) |
-| 1591 | `154.18.187.80` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:08:11 (GMT+7) |
-| 1592 | `154.18.187.81` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1593 | `154.18.187.82` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:09:11 (GMT+7) |
-| 1594 | `154.18.187.83` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 07:54:28 (GMT+7) |
-| 1595 | `154.18.187.84` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1596 | `154.18.187.85` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:19:11 (GMT+7) |
-| 1597 | `154.18.187.86` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:23:11 (GMT+7) |
-| 1598 | `154.18.187.87` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:22:11 (GMT+7) |
-| 1599 | `154.18.187.88` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:59:14 (GMT+7) |
-| 1600 | `154.18.187.89` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1601 | `154.18.187.90` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 05:25:21 (GMT+7) |
-| 1602 | `154.18.187.91` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1603 | `154.18.187.92` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 08:26:22 (GMT+7) |
-| 1604 | `154.18.187.93` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 05:32:21 (GMT+7) |
-| 1605 | `154.18.187.94` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 07:55:22 (GMT+7) |
-| 1606 | `154.18.187.95` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1607 | `154.18.187.96` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1608 | `154.18.187.97` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1609 | `154.18.187.98` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:37:14 (GMT+7) |
-| 1610 | `154.18.187.99` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 05:09:21 (GMT+7) |
-| 1611 | `154.19.38.135` | 16% | 3 | Residential / ISP | PT Lintas Network Solusi | PT Lintas Network Solusi | Indonesia | Banten | Tangerang | AS150279 PT Lintas Network Solusi | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1612 | `154.70.153.204` | 0% | 0 | Data Center / Hosting | Datacamp Limited | Digital Energy Technologies Limited | South Africa | Gauteng | Johannesburg | AS212238 Datacamp Limited | Ya | 2026-11-26 00:36:54 (GMT+7) |
-| 1613 | `154.70.153.235` | 0% | 0 | Data Center / Hosting | Datacamp Limited | Digital Energy Technologies Limited | South Africa | Gauteng | Johannesburg | AS212238 Datacamp Limited | Ya | 2026-11-25 22:32:52 (GMT+7) |
-| 1614 | `154.92.130.109` | 0% | 0 | Residential / ISP | Stacks Inc | Stacks Inc | Hong Kong | Central and Western | Mid Levels | AS398704 STACKS INC | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1615 | `154.198.51.13` | 0% | 0 | Residential / ISP | Antbox Networks Limited | Antbox Networks Limited | United States | California | Los Angeles | AS138995 Antbox Networks Limited | Tidak | 2026-11-18 02:23:20 (GMT+7) |
-| 1616 | `154.222.21.116` | 2% | 1 | Data Center / Hosting | Ipbuysell LLC | - | Hong Kong | Kowloon | Hong Kong | AS401701 cognetcloud INC | Tidak | 2026-11-24 09:54:29 (GMT+7) |
-| 1617 | `155.138.215.150` | 0% | 0 | Data Center / Hosting | The Constant Company | Vultr Holdings, LLC | United States | Georgia | Atlanta | AS20473 The Constant Company, LLC | Tidak | 2026-11-16 07:15:45 (GMT+7) |
-| 1618 | `155.212.37.46` | 28% | 8 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1619 | `155.212.37.127` | 21% | 9 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 06:46:55 (GMT+7) |
-| 1620 | `155.212.37.128` | 24% | 5 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 11:19:13 (GMT+7) |
-| 1621 | `155.212.37.164` | 46% | 21 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 11:19:13 (GMT+7) |
-| 1622 | `155.212.37.175` | 28% | 6 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1623 | `155.212.109.130` | 39% | 9 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 06:34:46 (GMT+7) |
-| 1624 | `155.212.109.170` | 34% | 8 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1625 | `155.212.109.172` | 2% | 1 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1626 | `155.212.109.224` | 15% | 3 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
-| 1627 | `156.34.208.208` | 0% | 0 | Residential / ISP | Bell Canada | Sympatico HSE | Canada | New Brunswick | Saint John | AS577 Bell Canada | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1628 | `156.155.21.128` | 0% | 0 | Residential / ISP | Axxess Networks | - | South Africa | Western Cape | Cape Town | AS37611 AFRIHOST SP (PTY) LTD | Tidak | 2026-11-21 16:42:29 (GMT+7) |
-| 1629 | `156.230.176.20` | 0% | 1 | Residential / ISP | My Republic Indonesia | - | Indonesia | Banten | South Tangerang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1630 | `156.230.176.194` | 0% | 0 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Bekasi | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 01:03:27 (GMT+7) |
-| 1631 | `156.230.176.197` | 20% | 10 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Bekasi | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:13:52 (GMT+7) |
-| 1632 | `156.230.177.74` | 0% | 1 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Ciputat | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1633 | `156.230.179.175` | 14% | 2 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Bekasi | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:15:43 (GMT+7) |
-| 1634 | `156.230.182.56` | 32% | 22 | Residential / ISP | My Republic Indonesia | - | Indonesia | Lampung | Bandar Lampung | AS63859 PT. Eka Mas Republik | Tidak | 2026-11-24 02:34:15 (GMT+7) |
-| 1635 | `156.230.182.69` | 30% | 15 | Residential / ISP | My Republic Indonesia | - | Indonesia | Lampung | Bandar Lampung | AS63859 PT. Eka Mas Republik | Tidak | 2026-11-24 01:36:14 (GMT+7) |
-| 1636 | `156.230.191.142` | 25% | 13 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:15:43 (GMT+7) |
-| 1637 | `156.230.191.144` | 0% | 0 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1638 | `156.230.191.156` | 31% | 16 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1639 | `156.230.191.165` | 13% | 14 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1640 | `156.230.191.171` | 31% | 13 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 01:03:27 (GMT+7) |
-| 1641 | `156.230.191.183` | 27% | 14 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 01:03:27 (GMT+7) |
-| 1642 | `156.230.191.208` | 19% | 6 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1643 | `156.230.191.212` | 23% | 15 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1644 | `156.244.11.188` | 0% | 0 | Residential / ISP | Lightnode Limited | Lightnode Limited | Saudi Arabia | Riyadh Region | Riyadh | AS154177 LIGHT NODE LIMITED | Tidak | 2026-10-28 15:44:49 (GMT+7) |
-| 1645 | `156.245.205.12` | 100% | 45 | Residential / ISP | Zillion Network Inc. | Hong Kong Lightlayer Technology Co., Limited | Hong Kong | Kowloon | Hong Kong | AS54801 Zillion Network Inc. | Tidak | 2026-10-11 12:08:07 (GMT+7) |
-| 1646 | `157.15.63.6` | 69% | 40 | Residential / ISP | AMAN ISP Customer Malang | - | Indonesia | East Java | Malang | AS152373 PT Anugerah Media Data Nusantara | Tidak | 2026-12-03 01:03:27 (GMT+7) |
-| 1647 | `157.15.187.69` | 55% | 28 | Residential / ISP | HAPPYINET | PT. APLIKASI ENTERTAINMENT INDONESIA | Indonesia | East Java | Kertosari | AS150208 PT Internusa Duta Makmur | Ya | 2026-12-03 00:10:36 (GMT+7) |
-| 1648 | `157.20.35.18` | 51% | 36 | Residential / ISP | PT Desible Eradata Komunikasi | PT Desible Eradata Komunikasi | Indonesia | Jakarta | Jakarta | AS152424 PT Desible Eradata Komunikasi | Ya | 2026-11-05 05:22:17 (GMT+7) |
-| 1649 | `157.20.46.201` | 0% | 0 | Residential / ISP | PT Arta Teletama Teknologi | PT Arta Teletama Teknologi | Indonesia | Jakarta | Utan | AS152394 PT Arta Teletama Teknologi | Tidak | 2026-12-03 01:00:41 (GMT+7) |
-| 1650 | `157.20.49.2` | 1% | 3 | Residential / ISP | PT Nuansa Teknologi Informasi | PT Nuansa Teknologi Informasi | Indonesia | West Java | Bandung | AS153115 PT Nuansa Teknologi Informasi | Tidak | 2026-12-03 00:15:43 (GMT+7) |
-| 1651 | `157.20.239.155` | 23% | 15 | Residential / ISP | PT Era Network Indonesia | PT Era Network Indonesia | Indonesia | East Java | Gununggede | AS152429 PT Era Network Indonesia | Tidak | 2026-11-22 05:07:39 (GMT+7) |
-| 1652 | `157.20.252.188` | 16% | 4 | Residential / ISP | PT.Global Media Data Prima | - | Indonesia | Riau Islands | Tanjung Pinang | AS138089 PT.Global Media Data Prima | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1653 | `157.20.253.31` | 0% | 3 | Residential / ISP | PT.Global Media Data Prima | - | Indonesia | Jakarta | Jakarta | AS138089 PT.Global Media Data Prima | Tidak | 2026-10-31 14:04:23 (GMT+7) |
-| 1654 | `157.20.253.220` | 0% | 0 | Residential / ISP | PT.Global Media Data Prima | - | Indonesia | Jakarta | Jakarta | AS138089 PT.Global Media Data Prima | Tidak | 2026-11-24 08:05:22 (GMT+7) |
-| 1655 | `157.55.39.194` | 0% | 186 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (westus2) | United States | Washington | Quincy | AS8075 Microsoft Corporation | Tidak | 2026-10-29 16:01:08 (GMT+7) |
-| 1656 | `157.66.192.114` | 35% | 14 | Residential / ISP | PT Indotech Digitama Superlink | PT Indotech Digitama Superlink | Indonesia | Central Java | Randudongkal | AS152770 PT Indotech Digitama Superlink | Ya | 2026-11-04 07:16:53 (GMT+7) |
-| 1657 | `157.85.198.86` | 36% | 5 | Residential / ISP | PT XLSMART Telecom Sejahtera Tbk | - | Indonesia | Riau | Pekanbaru | AS139994 PT XL Axiata Tbk | Tidak | 2026-11-19 07:46:44 (GMT+7) |
-| 1658 | `157.85.203.12` | 1% | 5 | Residential / ISP | PT XL Axiata Tbk | Xlnet | Indonesia | Jakarta | West Jakarta | AS139994 PT XL Axiata Tbk | Tidak | 2026-11-04 15:16:08 (GMT+7) |
-| 1659 | `157.85.204.20` | 11% | 4 | Residential / ISP | PT XL Axiata Tbk | Xlnet | Indonesia | West Java | Bekasi | AS139994 PT XL Axiata Tbk | Tidak | 2026-10-31 11:55:41 (GMT+7) |
-| 1660 | `157.85.207.220` | 0% | 1 | Residential / ISP | XLNET | - | Indonesia | Jakarta | West Jakarta | AS139994 PT XL Axiata Tbk | Tidak | 2026-11-02 18:18:09 (GMT+7) |
-| 1661 | `157.100.63.247` | 37% | 7 | Residential / ISP | Ufinet Panama S.A. | UFINET | Ecuador | Pichincha | Quito | AS52468 UFINET PANAMA S.A. | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1662 | `157.119.230.183` | 97% | 116 | Residential / ISP | Yotta Network Services Private Limited | Bharat Communication Systems | India | Maharashtra | Mumbai | AS140641 YOTTA NETWORK SERVICES PRIVATE LIMITED | Tidak | 2026-10-31 16:45:32 (GMT+7) |
-| 1663 | `157.230.36.36` | 25% | 4 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | Central Singapore | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-11-25 18:45:51 (GMT+7) |
-| 1664 | `157.238.146.162` | 0% | 0 | Residential / ISP | NTT America, Inc. | NTT Communications | United States | California | Los Angeles | AS2914 NTT America, Inc. | Tidak | 2026-11-12 18:41:37 (GMT+7) |
-| 1665 | `157.245.36.108` | 100% | 1,796 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Ya | 2026-11-30 00:48:12 (GMT+7) |
-| 1666 | `158.23.176.177` | 100% | 1,834 | Residential / ISP | Microsoft Corporation | Microsoft Azure Cloud (mexicocentral) | Mexico | Querétaro | Querétaro City | AS8075 Microsoft Corporation | Tidak | 2026-10-11 05:54:43 (GMT+7) |
-| 1667 | `158.58.173.8` | 0% | 0 | Data Center / Hosting | Seflow S.N.C. Di Marco Brame' & C. | Seflow Mgmt | Italy | Lombardy | Milan | AS49367 Seflow s.r.l. | Tidak | 2026-10-28 15:19:11 (GMT+7) |
-| 1668 | `158.94.209.176` | 0% | 0 | Residential / ISP | Omegatech LTD | Omegatech LTD | The Netherlands | North Holland | Amsterdam | AS202412 Omegatech LTD | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1669 | `158.101.21.209` | 100% | 218 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-phoenix-1) | United States | Arizona | Phoenix | AS31898 Oracle Corporation | Tidak | 2026-10-12 05:45:50 (GMT+7) |
-| 1670 | `158.140.170.72` | 18% | 13 | Residential / ISP | MYREPUBLIC | - | Indonesia | Central Java | Semarang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1671 | `158.140.170.81` | 29% | 13 | Residential / ISP | MYREPUBLIC | - | Indonesia | Central Java | Semarang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:10:36 (GMT+7) |
-| 1672 | `158.140.170.82` | 11% | 4 | Residential / ISP | MYREPUBLIC | - | Indonesia | Central Java | Semarang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1673 | `158.140.180.90` | 34% | 23 | Residential / ISP | MYREPUBLIC | - | Indonesia | Banten | South Tangerang | AS63859 PT. Eka Mas Republik | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 1674 | `158.140.181.116` | 29% | 32 | Residential / ISP | MYREPUBLIC | - | Indonesia | Banten | South Tangerang | AS63859 PT. Eka Mas Republik | Ya | 2026-12-03 01:03:27 (GMT+7) |
-| 1675 | `158.181.41.226` | 11% | 4 | Residential / ISP | Aztelekom | - | Azerbaijan | Yevlax City | Yevlakh | AS8814 Aztelekom LLC | Tidak | 2026-11-24 16:31:30 (GMT+7) |
-| 1676 | `158.247.125.5` | 100% | 69 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (sa-bogota-1) | Colombia | Bogota D.C. | Bogotá | AS31898 Oracle Corporation | Tidak | 2026-11-27 21:33:30 (GMT+7) |
-| 1677 | `159.26.99.44` | 16% | 4 | Residential / ISP | Proton AG | PV-SL-HOSTED-Los-Angeles | United States | California | Los Angeles | AS208172 Proton AG | Ya | 2026-11-18 01:55:20 (GMT+7) |
-| 1678 | `159.65.27.1` | 46% | 9 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1679 | `159.65.82.81` | 100% | 37 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Tidak | 2026-10-10 11:25:03 (GMT+7) |
-| 1680 | `159.89.12.166` | 100% | 1,846 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-23 21:49:11 (GMT+7) |
-| 1681 | `159.89.174.87` | 100% | 1,421 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | India | Karnataka | Bengaluru | AS14061 DigitalOcean, LLC | Tidak | 2026-11-19 14:03:49 (GMT+7) |
-| 1682 | `159.192.36.229` | 0% | 0 | Residential / ISP | National Telecom Public Company Limited | CAT BB | Thailand | Chon Buri | Pattaya | AS131090 National Telecom Public Company Limited | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1683 | `159.223.41.216` | 77% | 51 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Ya | 2026-11-14 10:18:10 (GMT+7) |
-| 1684 | `160.19.18.35` | 9% | 7 | Residential / ISP | PT Indo Telemedia Solusi | PT. SMART COMPUTER SERVICE | Indonesia | Central Java | Semarang | AS149360 PT Indo Telemedia Solusi | Tidak | 2026-11-23 15:54:07 (GMT+7) |
-| 1685 | `160.19.19.102` | 52% | 39 | Residential / ISP | PT Indo Telemedia Solusi | PT. SMART COMPUTER SERVICE | Indonesia | West Java | Bandung | AS149360 PT Indo Telemedia Solusi | Ya | 2026-11-23 15:52:07 (GMT+7) |
-| 1686 | `160.22.7.83` | 2% | 1 | Residential / ISP | PT Satu Lima Indonesia | PT Satu Lima Indonesia | Indonesia | Central Java | Colomadu | AS152796 PT Satu Lima Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1687 | `160.22.187.102` | 2% | 4 | Residential / ISP | PT Naura Network Nusantara | PT Naura Network Nusantara | Indonesia | West Java | Bekasi | AS152823 PT Naura Network Nusantara | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1688 | `160.22.195.250` | 25% | 12 | Residential / ISP | PT Aiira Media Solution | PT Aiira Media Solution | Indonesia | South Kalimantan | Muarauya | AS152826 PT Aiira Media Solution | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1689 | `160.22.206.81` | 12% | 7 | Residential / ISP | PT Teradata Bintang Selaras | - | Indonesia | South Sumatra | Pagar Alam | AS152825 PT Teradata Bintang Selaras | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1690 | `160.79.106.26` | 0% | 19 | Residential / ISP | Anthropic | Anthropic, PBC | United States | California | San Francisco | AS396982 Google LLC | Ya | 2026-11-04 12:44:04 (GMT+7) |
-| 1691 | `160.79.106.135` | 0% | 73 | Residential / ISP | Anthropic | Anthropic, PBC | United States | California | San Francisco | AS396982 Google LLC | Ya | 2026-11-04 12:44:04 (GMT+7) |
-| 1692 | `160.86.22.186` | 1% | 1 | Residential / ISP | Sony Network Communications Inc | Sony Network Communications Inc. | Japan | Aichi | Inazawa | AS2527 Sony Network Communications Inc. | Tidak | 2026-11-30 05:58:16 (GMT+7) |
-| 1693 | `160.176.121.88` | 0% | 0 | Residential / ISP | Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | MarocTelecomASDL | Morocco | Marrakesh-Safi | Marrakesh | AS36903 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1694 | `160.178.215.158` | 96% | 21 | Residential / ISP | Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | MarocTelecomASDL | Morocco | Rabat-Salé-Kénitra | Rabat | AS36903 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | Tidak | 2026-10-19 04:15:21 (GMT+7) |
-| 1695 | `160.187.146.57` | 100% | 207 | Residential / ISP | Interdigi Joint Stock Company | Fastvm Company Limited | Vietnam | Lam Dong | Đạ Tẻh | AS151858 INTERDIGI JOINT STOCK COMPANY | Tidak | 2026-11-04 12:52:40 (GMT+7) |
-| 1696 | `160.187.148.71` | 53% | 56 | Residential / ISP | Digital Shield Technology Company Limited | Digital Shield Technology Company Limited | Vietnam | Ho Chi Minh City (HCMC) | Quận Năm | AS153003 Digital Shield Technology Company Limited | Ya | 2026-11-02 22:28:57 (GMT+7) |
-| 1697 | `160.187.174.10` | 45% | 29 | Residential / ISP | PT Netindo Persada Nusantara | Indonesia Network Information Center | Indonesia | North Sumatra | Deli Serdang | AS153135 PT Netindo Persada Nusantara | Tidak | 2026-12-03 01:03:27 (GMT+7) |
-| 1698 | `160.202.35.102` | 97% | 34 | Residential / ISP | Angkor Data Communication | Mekongnet | Cambodia | Phnom Penh | Phnom Penh | AS38235 ANGKOR DATA COMMUNICATION | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 1699 | `160.237.101.41` | 0% | 0 | Residential / ISP | Family NET Japan Incorporated | Familynet Japan Corporation | Japan | Tokyo | Chiyoda City | AS131925 FAMILY NET JAPAN INCORPORATED | Tidak | 2026-11-30 05:44:16 (GMT+7) |
-| 1700 | `160.250.134.143` | 80% | 26 | Data Center / Hosting | BSTECHCLOUD | Bstech Company Limited | Vietnam | Da Nang City | Cẩm Lệ | AS135918 VIET DIGITAL TECHNOLOGY LIABILITY COMPANY | Ya | 2026-12-02 17:18:32 (GMT+7) |
-| 1701 | `161.35.184.254` | 0% | 0 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-08 16:03:52 (GMT+7) |
-| 1702 | `161.120.186.93` | 100% | 83 | Residential / ISP | TENCENT-CN | - | Malaysia | Selangor | Shah Alam | AS132203 Tencent Building, Kejizhongyi Avenue | Tidak | 2026-10-24 17:04:33 (GMT+7) |
-| 1703 | `161.142.158.210` | 67% | 30 | Residential / ISP | TT DOTCOM SDN BHD | TT DOTCOM SDN BHD | Malaysia | Penang | George Town | AS9930 TTNET | Tidak | 2026-11-24 22:05:35 (GMT+7) |
-| 1704 | `161.248.176.2` | 30% | 12 | Residential / ISP | SNA INTERNET PRIVATE LIMITED | SNA Internet Private Limited | India | Punjab | Firozpur | AS153302 SNA INTERNET PRIVATE LIMITED | Ya | 2026-11-05 17:02:28 (GMT+7) |
-| 1705 | `161.248.179.92` | 100% | 233 | Residential / ISP | EZ TECHNOLOGY COMPANY LIMITED | CAO GIA Nanomedecine Technology Joint Stock Company | Vietnam | Gia Lai | Qui Nhon | AS150895 EZ TECHNOLOGY COMPANY LIMITED | Tidak | 2026-11-29 10:57:00 (GMT+7) |
-| 1706 | `162.43.117.74` | 48% | 8 | Data Center / Hosting | XSERVER Inc. | BETINC | Japan | Tokyo | Chiyoda City | AS131965 XServer Cloud Inc. | Tidak | 2026-11-20 01:22:58 (GMT+7) |
-| 1707 | `163.52.135.172` | 100% | 69 | Data Center / Hosting | CV Griya Cloud Server | CV Griya Cloud Server | Indonesia | East Java | Madiun | AS154896 CV Griya Cloud Server | Tidak | 2026-11-22 11:21:44 (GMT+7) |
-| 1708 | `163.116.139.114` | 2% | 1 | Residential / ISP | Netskope Inc | Netskope PHX | United States | Arizona | Phoenix | AS55256 Netskope Inc | Tidak | 2026-11-23 15:55:07 (GMT+7) |
-| 1709 | `163.128.55.60` | 0% | 0 | Residential / ISP | PT MASHANZ SUMBER TERBUKA | PT MASHANZ SUMBER TERBUKA | Indonesia | Banten | Cipacung Landeuh | AS154547 PT MASHANZ SUMBER TERBUKA | Tidak | 2026-10-29 00:45:07 (GMT+7) |
-| 1710 | `163.128.78.43` | 14% | 2 | Residential / ISP | Md Tariqul Islam | T S Communication | Bangladesh | Khulna Division | Magura District | AS139870 BlueNet Communication JV Ltd. | Tidak | 2026-11-22 18:16:51 (GMT+7) |
-| 1711 | `163.128.78.47` | 17% | 3 | Residential / ISP | NetEdge | T S Communication | Bangladesh | Khulna Division | Magura District | AS139870 BlueNet Communication JV Ltd. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1712 | `163.128.183.229` | 94% | 28 | Residential / ISP | PT Sinergi Multidata Utama | Indonesia Network Information Center | Indonesia | West Java | Pamanukan | AS154628 PT Sinergi Multidata Utama | Tidak | 2026-11-11 23:13:54 (GMT+7) |
-| 1713 | `163.172.110.103` | 0% | 0 | Data Center / Hosting | Scaleway SAS | ONLINE | France | Île-de-France | Paris | AS12876 Scaleway SAS | Tidak | 2026-10-28 15:54:44 (GMT+7) |
-| 1714 | `163.192.122.9` | 100% | 72 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-chicago-1) | United States | Illinois | Chicago | AS31898 Oracle Corporation | Tidak | 2026-11-30 04:36:15 (GMT+7) |
-| 1715 | `163.223.210.8` | 100% | 251 | Residential / ISP | EZ TECHNOLOGY COMPANY LIMITED | Anh Dao Phuc Technology Company Limited | Vietnam | Hanoi | Hanoi | AS150895 EZ TECHNOLOGY COMPANY LIMITED | Tidak | 2026-10-14 14:10:22 (GMT+7) |
-| 1716 | `163.227.146.38` | 57% | 40 | Residential / ISP | PT EXA TELEKOMUNIKASI NUSANTARA | Indonesia Network Information Center | Indonesia | West Java | Cianjur | AS153820 PT EXA TELEKOMUNIKASI NUSANTARA | Ya | 2026-11-06 06:35:26 (GMT+7) |
-| 1717 | `163.227.224.242` | 0% | 0 | Data Center / Hosting | CV AGUNG CAHYADI TRIGUNA | Indonesia Network Information Center | Indonesia | East Java | Surabaya | AS136445 CV AGUNG CAHYADI TRIGUNA | Tidak | 2026-11-30 17:07:26 (GMT+7) |
-| 1718 | `163.227.250.12` | 20% | 13 | Residential / ISP | PT Media Central Access | PT Media Central Access | Indonesia | West Java | Cikampek | AS153889 PT Media Central Access | Tidak | 2026-10-31 11:55:41 (GMT+7) |
-| 1719 | `164.52.195.81` | 0% | 0 | Residential / ISP | E2E Networks Limited | E2E Networks Limited | India | Uttar Pradesh | Noida | AS132420 E2E NETWORKS | Tidak | 2026-10-28 15:37:47 (GMT+7) |
-| 1720 | `164.90.201.255` | 22% | 9 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Ya | 2026-12-03 00:13:52 (GMT+7) |
-| 1721 | `164.152.167.161` | 3% | 1 | Data Center / Hosting | Leaseweb Singapore Pte. Ltd. | 365 Group LLC | Singapore | North East | Singapore | AS59253 LEASEWEB SINGAPORE PTE. LTD. | Tidak | 2026-10-31 14:10:00 (GMT+7) |
-| 1722 | `164.163.155.206` | 4% | 1 | Residential / ISP | VS INTERNET | VS INTERNET | Brazil | Minas Gerais | Itabirito | AS265956 VS INTERNET | Tidak | 2026-11-22 19:56:52 (GMT+7) |
-| 1723 | `165.50.72.219` | 3% | 1 | Residential / ISP | Orange Tunisie | - | Tunisia | Ariana Governorate | Sukrah | AS37492 Orange Tunisie | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 1724 | `165.99.163.102` | 57% | 52 | Residential / ISP | PT DINAMIKA TEKNOLOGI NUSA | Indonesia Network Information Center | Indonesia | Banten | South Tangerang | AS153936 PT DINAMIKA TEKNOLOGI NUSA | Tidak | 2026-11-20 21:27:14 (GMT+7) |
-| 1725 | `165.154.20.187` | 100% | 130 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | Hong Kong | Kowloon | Hong Kong | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ya | 2026-11-07 19:18:10 (GMT+7) |
-| 1726 | `165.154.120.223` | 100% | 1,194 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | Thailand | Bangkok | Bangkok | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 12:08:04 (GMT+7) |
-| 1727 | `165.154.162.73` | 100% | 191 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ya | 2026-11-04 01:02:35 (GMT+7) |
-| 1728 | `165.154.163.113` | 100% | 1,225 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-28 02:21:34 (GMT+7) |
-| 1729 | `165.154.172.37` | 100% | 1,628 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-27 23:49:32 (GMT+7) |
-| 1730 | `165.154.172.88` | 100% | 1,356 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-28 07:39:39 (GMT+7) |
-| 1731 | `165.154.172.200` | 100% | 1,391 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 16:07:07 (GMT+7) |
-| 1732 | `165.154.173.141` | 100% | 1,579 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-28 12:29:43 (GMT+7) |
-| 1733 | `165.154.199.57` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-11-27 01:37:16 (GMT+7) |
-| 1734 | `165.154.199.183` | 0% | 1 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-11-06 16:41:19 (GMT+7) |
-| 1735 | `165.154.205.203` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-10-16 12:51:28 (GMT+7) |
-| 1736 | `165.154.236.126` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-10-14 18:47:44 (GMT+7) |
-| 1737 | `165.154.236.145` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-11-14 19:14:15 (GMT+7) |
-| 1738 | `165.154.236.195` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-10-14 18:39:27 (GMT+7) |
-| 1739 | `165.225.67.53` | 36% | 9 | Data Center / Hosting | Zscaler Switzerland GmbH | ZSCALER, INC. | Switzerland | Zurich | Zurich | AS62044 Zscaler Switzerland GmbH | Tidak | 2026-12-03 00:10:36 (GMT+7) |
-| 1740 | `165.227.84.14` | 100% | 842 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United States | New Jersey | North Bergen | AS14061 DigitalOcean, LLC | Tidak | 2026-10-23 15:52:27 (GMT+7) |
-| 1741 | `167.71.75.206` | 100% | 68 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-10-13 12:46:26 (GMT+7) |
+| 1384 | `125.165.154.133` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Banten | South Tangerang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1385 | `125.165.188.81` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Banten | South Tangerang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1386 | `125.165.188.85` | 0% | 0 | Residential / ISP | PT. TELKOM INDONESIA | - | Indonesia | Banten | South Tangerang | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-03 00:13:52 (GMT+7) |
+| 1387 | `125.166.83.18` | 0% | 0 | Residential / ISP | PT. Telekomunikasi Indonesia | - | Indonesia | Jakarta | Jakarta | AS7713 PT Telekomunikasi Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1388 | `125.212.241.131` | 53% | 71 | Residential / ISP | Viettel Group | Viettel Group | Vietnam | Ho Chi Minh | Ho Chi Minh City | AS7552 Viettel Group | Ya | 2026-11-02 22:28:57 (GMT+7) |
+| 1389 | `126.26.166.249` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 06:45:17 (GMT+7) |
+| 1390 | `126.90.241.9` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 06:40:17 (GMT+7) |
+| 1391 | `126.126.143.143` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:56:16 (GMT+7) |
+| 1392 | `126.129.172.166` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:49:16 (GMT+7) |
+| 1393 | `126.145.175.31` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato-ku | AS17676 SoftBank Corp. | Tidak | 2026-11-30 06:47:17 (GMT+7) |
+| 1394 | `126.203.107.250` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:45:16 (GMT+7) |
+| 1395 | `126.224.112.101` | 0% | 0 | Residential / ISP | SoftBank Corp. | SOFTBANK Corp | Japan | Tokyo | Minato | AS17676 SoftBank Corp. | Tidak | 2026-11-30 05:48:16 (GMT+7) |
+| 1396 | `128.106.192.146` | 0% | 0 | Residential / ISP | Singapore Telecommunications Ltd, Magix Services | Singtel Fibre | Singapore | Central Singapore | Singapore | AS9506 Singtel Fibre Broadband | Tidak | 2026-11-04 12:52:40 (GMT+7) |
+| 1397 | `128.199.113.85` | 68% | 58 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Ya | 2026-11-14 06:12:06 (GMT+7) |
+| 1398 | `128.199.116.219` | 55% | 50 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Ya | 2026-11-14 06:10:06 (GMT+7) |
+| 1399 | `128.199.182.55` | 100% | 1,463 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-11-22 17:05:50 (GMT+7) |
+| 1400 | `128.241.28.60` | 0% | 0 | Residential / ISP | NTT America, Inc. | NTT Communications | United States | California | Los Angeles | AS2914 NTT America, Inc. | Tidak | 2026-11-13 02:24:44 (GMT+7) |
+| 1401 | `128.241.28.76` | 0% | 0 | Residential / ISP | NTT America, Inc. | NTT Communications | United States | California | Los Angeles | AS2914 NTT America, Inc. | Tidak | 2026-11-13 02:25:44 (GMT+7) |
+| 1402 | `129.121.127.81` | 100% | 541 | Residential / ISP | Oracle Corporation | - | United States | Virginia | Ashburn | AS31898 Oracle Corporation | Tidak | 2026-10-15 16:45:21 (GMT+7) |
+| 1403 | `129.146.78.139` | 48% | 8 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-phoenix-1) | United States | Arizona | Phoenix | AS31898 Oracle Corporation | Tidak | 2026-11-28 04:02:36 (GMT+7) |
+| 1404 | `129.151.159.101` | 100% | 40 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (me-abudhabi-1) | United Arab Emirates | Abu Dhabi | Abu Dhabi | AS31898 Oracle Corporation | Tidak | 2026-11-19 04:31:41 (GMT+7) |
+| 1405 | `129.153.97.250` | 100% | 31 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-phoenix-1) | United States | Arizona | Phoenix | AS31898 Oracle Corporation | Tidak | 2026-11-27 21:32:30 (GMT+7) |
+| 1406 | `129.221.196.18` | 100% | 42 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Tidak | 2026-11-25 14:54:49 (GMT+7) |
+| 1407 | `129.221.224.34` | 100% | 876 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Tidak | 2026-11-25 13:26:48 (GMT+7) |
+| 1408 | `129.226.71.134` | 21% | 6 | Data Center / Hosting | Tencent Cloud Computing (Beijing) Co | - | Hong Kong | Kowloon | Hong Kong | AS132203 Tencent Building, Kejizhongyi Avenue | Tidak | 2026-11-19 19:44:54 (GMT+7) |
+| 1409 | `130.12.180.117` | 100% | 5,045 | Data Center / Hosting | Netiface LLC | Virtualine Technologies | The Netherlands | North Holland | Amsterdam | AS202412 Omegatech LTD | Tidak | 2026-10-14 15:30:21 (GMT+7) |
+| 1410 | `130.49.10.54` | 21% | 4 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1411 | `130.49.10.121` | 32% | 6 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1412 | `130.49.10.145` | 36% | 9 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1413 | `130.49.10.187` | 14% | 3 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1414 | `130.49.10.191` | 11% | 4 | Residential / ISP | Alex Largman | Fine Group Servers Solutions LLC | The Netherlands | Limburg | Posterholt | AS59651 AS QualityNetwork | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1415 | `130.49.79.38` | 0% | 2 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Zeeland | Zierikzee | AS35830 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1416 | `130.49.79.62` | 0% | 3 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Zeeland | Zierikzee | AS35830 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1417 | `130.49.79.180` | 28% | 10 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Zeeland | Zierikzee | AS35830 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1418 | `130.62.165.84` | 0% | 0 | Residential / ISP | Internet Multifeed CO. | Internet Multifeed CO. | Japan | Osaka | Osaka | AS55392 INTERNET MULTIFEED CO. | Tidak | 2026-11-30 06:54:17 (GMT+7) |
+| 1419 | `130.94.40.220` | 100% | 91 | Residential / ISP | Light Node Limited | - | Singapore | North West | Singapore | AS154177 LIGHT NODE LIMITED | Tidak | 2026-11-09 06:20:23 (GMT+7) |
+| 1420 | `130.94.43.244` | 0% | 0 | Residential / ISP | Light Node Limited | - | Singapore | North West | Singapore | AS154177 LIGHT NODE LIMITED | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1421 | `130.110.103.245` | 100% | 191 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (me-jeddah-1) | Saudi Arabia | Mecca Region | Jeddah | AS31898 Oracle Corporation | Ya | 2026-11-16 15:18:52 (GMT+7) |
+| 1422 | `131.100.1.42` | 0% | 0 | Data Center / Hosting | Anexia Cloud Solutions GmbH | Anexia South America Sociedad Anonima | Colombia | Antioquia | Medellín | AS42473 Anexia Cloud Solutions GmbH | Tidak | 2026-10-28 15:48:51 (GMT+7) |
+| 1423 | `131.100.50.232` | 20% | 3 | Residential / ISP | Fibernet TV SAS | FIBERNET TV | Colombia | Departamento del Caquetá | Florencia | AS270062 FIBERNET TV SAS | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1424 | `131.153.96.186` | 0% | 0 | Data Center / Hosting | PHOENIX NAP, LLC. | Secured Servers LLC | Serbia | Belgrade | Belgrade | AS207134 PHOENIX NAP, LLC. | Tidak | 2026-10-28 15:54:44 (GMT+7) |
+| 1425 | `131.213.96.1` | 0% | 0 | Residential / ISP | Sony Network Communications Inc. | Sony Network Communications Inc. | Japan | Chiba | Futamata | AS2527 Sony Network Communications Inc. | Tidak | 2026-11-30 05:51:16 (GMT+7) |
+| 1426 | `131.221.93.110` | 0% | 0 | Residential / ISP | BRASIL TECNOLOGIA E PARTICIPACOES S/A | BRASIL TECPAR / AMIGO / AVATO | Brazil | Rio de Janeiro | Araruama | AS262907 BRASIL TECPAR / AMIGO / AVATO | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1427 | `132.145.131.173` | 100% | 90 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-ashburn-1) | United States | Virginia | Ashburn | AS31898 Oracle Corporation | Tidak | 2026-11-15 21:11:37 (GMT+7) |
+| 1428 | `132.196.60.168` | 100% | 1,003 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (centralus) | United States | Iowa | Des Moines | AS8075 Microsoft Corporation | Tidak | 2026-10-12 22:31:17 (GMT+7) |
+| 1429 | `133.18.105.82` | 1% | 1 | Residential / ISP | KAGOYA JAPAN Inc. | - | Japan | Kyoto | Fushimi-ku | AS24282 KAGOYA JAPAN Inc. | Tidak | 2026-10-11 12:40:32 (GMT+7) |
+| 1430 | `133.18.109.134` | 0% | 0 | Residential / ISP | KAGOYA JAPAN Inc. | - | Japan | Tokyo | Chiyoda City | AS24282 KAGOYA JAPAN Inc. | Tidak | 2026-12-02 19:50:08 (GMT+7) |
+| 1431 | `133.106.50.26` | 0% | 0 | Mobile / Cellular | Rakuten Mobile, Inc. | RMN | Japan | Osaka | Osaka | AS138384 Rakuten Mobile Network, Inc. | Tidak | 2026-11-30 05:42:16 (GMT+7) |
+| 1432 | `133.204.197.192` | 0% | 1 | Residential / ISP | BIGLOBE Inc. | NEC BIGLOBE Ltd. | Japan | Nagano | Matsumoto | AS2518 BIGLOBE Inc. | Ya | 2026-11-30 05:39:16 (GMT+7) |
+| 1433 | `134.185.85.61` | 100% | 1,074 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 1434 | `134.209.25.199` | 100% | 1,181 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Tidak | 2026-10-23 15:53:27 (GMT+7) |
+| 1435 | `134.209.87.132` | 78% | 13 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-10-13 16:25:09 (GMT+7) |
+| 1436 | `134.228.91.217` | 51% | 15 | Residential / ISP | Buckeye Cablevision, Inc. | Buckeye Cablevision, Inc. | United States | Ohio | Sandusky | AS13490 Buckeye Cablevision, Inc. | Tidak | 2026-12-03 00:10:36 (GMT+7) |
+| 1437 | `135.136.109.98` | 0% | 0 | Data Center / Hosting | M247 Europe SRL | M247 Europe SRL | United States | California | Los Angeles | AS9009 M247 Europe SRL | Tidak | 2026-11-26 01:58:48 (GMT+7) |
+| 1438 | `135.225.181.163` | 39% | 16 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (swedencentral) | Sweden | Gävleborg County | Gävle | AS8075 Microsoft Corporation | Tidak | 2026-10-23 21:15:13 (GMT+7) |
+| 1439 | `136.0.244.153` | 0% | 0 | Data Center / Hosting | Datacamp Limited | - | Malaysia | Kuala Lumpur | Kuala Lumpur | AS212238 Datacamp Limited | Tidak | 2026-11-25 23:10:53 (GMT+7) |
+| 1440 | `136.64.164.70` | 100% | 82 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-10-25 13:56:02 (GMT+7) |
+| 1441 | `136.66.53.74` | 100% | 99 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-19 16:43:16 (GMT+7) |
+| 1442 | `136.66.58.120` | 100% | 125 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-21 19:12:14 (GMT+7) |
+| 1443 | `136.67.85.222` | 100% | 38 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-15 09:35:18 (GMT+7) |
+| 1444 | `136.69.198.59` | 100% | 61 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 05:39:57 (GMT+7) |
+| 1445 | `136.69.253.165` | 100% | 49 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 08:31:59 (GMT+7) |
+| 1446 | `136.70.25.185` | 100% | 63 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 06:46:58 (GMT+7) |
+| 1447 | `136.70.72.114` | 100% | 92 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-19 07:05:23 (GMT+7) |
+| 1448 | `136.70.99.135` | 100% | 31 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-16 09:39:50 (GMT+7) |
+| 1449 | `136.70.104.83` | 100% | 48 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-11-02 23:47:40 (GMT+7) |
+| 1450 | `136.70.233.186` | 100% | 71 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 1451 | `136.71.78.193` | 100% | 57 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-10-25 11:27:01 (GMT+7) |
+| 1452 | `136.85.17.239` | 100% | 38 | Data Center / Hosting | Google LLC | Google Cloud (asia-southeast1) | Singapore | Central Singapore | Singapore | AS396982 Google LLC | Tidak | 2026-10-15 09:29:37 (GMT+7) |
+| 1453 | `136.85.30.120` | 100% | 69 | Data Center / Hosting | Google LLC | Google Cloud (asia-southeast1) | Singapore | Central Singapore | Singapore | AS396982 Google LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 1454 | `136.85.57.243` | 100% | 48 | Data Center / Hosting | Google LLC | Google Cloud (asia-southeast1) | Singapore | Central Singapore | Singapore | AS396982 Google LLC | Tidak | 2026-10-25 02:38:54 (GMT+7) |
+| 1455 | `136.86.237.80` | 38% | 6 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-17 03:56:43 (GMT+7) |
+| 1456 | `136.87.39.171` | 100% | 71 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-18 06:06:49 (GMT+7) |
+| 1457 | `136.87.87.169` | 100% | 55 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-25 16:49:03 (GMT+7) |
+| 1458 | `136.87.156.40` | 100% | 92 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-10-19 07:30:01 (GMT+7) |
+| 1459 | `136.90.50.132` | 100% | 71 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-19 09:36:26 (GMT+7) |
+| 1460 | `136.90.68.246` | 100% | 40 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-12 19:40:43 (GMT+7) |
+| 1461 | `136.90.102.249` | 100% | 40 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-15 09:30:15 (GMT+7) |
+| 1462 | `136.92.19.126` | 100% | 49 | Data Center / Hosting | Google LLC | Google Cloud (europe-west3) | Germany | Hesse | Frankfurt | AS396982 Google LLC | Tidak | 2026-10-25 03:28:55 (GMT+7) |
+| 1463 | `136.92.32.59` | 100% | 67 | Data Center / Hosting | Google LLC | Google Cloud (europe-west3) | Germany | Hesse | Frankfurt | AS396982 Google LLC | Tidak | 2026-10-18 16:17:13 (GMT+7) |
+| 1464 | `136.92.33.110` | 100% | 30 | Data Center / Hosting | Google LLC | Google Cloud (europe-west3) | Germany | Hesse | Frankfurt | AS396982 Google LLC | Tidak | 2026-10-15 09:36:27 (GMT+7) |
+| 1465 | `136.107.27.201` | 100% | 107 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-19 16:43:16 (GMT+7) |
+| 1466 | `136.107.196.121` | 100% | 35 | Data Center / Hosting | Google LLC | Google Cloud (us-east4) | United States | Washington, D.C. | Washington | AS396982 Google LLC | Tidak | 2026-10-17 19:46:40 (GMT+7) |
+| 1467 | `136.110.96.167` | 100% | 48 | Data Center / Hosting | Google LLC | Google Cloud (asia-northeast1) | Japan | Tokyo | Tokyo | AS396982 Google LLC | Tidak | 2026-10-19 01:41:19 (GMT+7) |
+| 1468 | `136.111.84.152` | 55% | 8 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-11-03 06:13:03 (GMT+7) |
+| 1469 | `136.118.94.161` | 100% | 92 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-23 02:55:58 (GMT+7) |
+| 1470 | `138.0.34.182` | 8% | 6 | Residential / ISP | AONET SERVIÇOS DE COMUNICACÃO LTDA | Aonet Servicos De Comunicacao Ltda | Brazil | São Paulo | Bauru | AS262755 AONET SERVICOS DE COMUNICACAO LTDA | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1471 | `138.2.76.205` | 100% | 235 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-singapore-1) | Singapore | Central Singapore | Singapore | AS31898 Oracle Corporation | Ya | 2026-11-08 08:37:54 (GMT+7) |
+| 1472 | `138.3.211.255` | 100% | 395 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Tidak | 2026-10-14 10:17:24 (GMT+7) |
+| 1473 | `138.36.15.178` | 21% | 4 | Residential / ISP | GLOBAL SERVIÇOS DE MANUTENÇÃO LTDA M.E | GLOBAL SERVIÇOS DE MANUTENÇÃO LTDA M.E | Brazil | Paraná | Curitiba | AS270875 GLOBAL SERVIÇOS DE MANUTENÇÃO LTDA M.E | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1474 | `138.68.82.23` | 100% | 1,749 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-19 14:04:49 (GMT+7) |
+| 1475 | `138.68.144.227` | 100% | 1,716 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Tidak | 2026-11-21 05:39:21 (GMT+7) |
+| 1476 | `138.121.15.230` | 47% | 43 | Residential / ISP | Liberty Networks De Colombia | Truevice SAN Carlos | Colombia | Bogota D.C. | Bogotá | AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1477 | `138.121.113.75` | 37% | 45 | Residential / ISP | Refsa Telecomunicaciones | Refsa Telecomunicaciones | Argentina | Formosa | Formosa | AS263791 REFSA TELECOMUNICACIONES | Tidak | 2026-11-22 18:18:51 (GMT+7) |
+| 1478 | `138.197.191.87` | 100% | 1,239 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Ya | 2026-11-22 14:07:47 (GMT+7) |
+| 1479 | `138.199.15.161` | 100% | 70 | Data Center / Hosting | DataCamp Limited | CDN77-Marseille | France | Provence-Alpes-Côte d'Azur | Marseille | AS60068 Datacamp Limited | Tidak | 2026-11-19 12:54:48 (GMT+7) |
+| 1480 | `138.204.114.50` | 0% | 0 | Residential / ISP | Jr Conect Solucoes Em Rede Ltda - ME | Esdras Junior | Brazil | São Paulo | Francisco Morato | AS263897 Esdras Junior | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1481 | `138.219.178.198` | 13% | 3 | Residential / ISP | I5 TELECOM | I5 TELECOM | Brazil | Maranhão | Balsas | AS263935 I5 TELECOM | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1482 | `139.59.132.8` | 100% | 1,638 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-30 00:49:12 (GMT+7) |
+| 1483 | `139.59.136.184` | 100% | 1,554 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-22 06:56:40 (GMT+7) |
+| 1484 | `139.59.143.102` | 100% | 1,749 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-26 18:50:10 (GMT+7) |
+| 1485 | `139.59.228.48` | 64% | 14 | Data Center / Hosting | DIGITALOCEAN | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-11-20 09:59:03 (GMT+7) |
+| 1486 | `139.99.124.184` | 0% | 0 | Data Center / Hosting | OVH SAS | OVH Singapore PTE. LTD | Singapore | Central Singapore | Singapore | AS16276 OVH SAS | Tidak | 2026-10-28 15:19:11 (GMT+7) |
+| 1487 | `139.135.41.8` | 63% | 45 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber Internet Services (Private) Limited | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 18:43:32 (GMT+7) |
+| 1488 | `139.162.13.223` | 82% | 118 | Data Center / Hosting | LINODE | Linode, LLC | Singapore | North West | Singapore | AS63949 Akamai Connected Cloud | Ya | 2026-11-30 09:58:20 (GMT+7) |
+| 1489 | `139.162.112.126` | 100% | 73 | Data Center / Hosting | Akamai Technologies, Inc. | Linode | Japan | Tokyo | Tokyo | AS63949 Akamai Connected Cloud | Tidak | 2026-11-19 04:41:41 (GMT+7) |
+| 1490 | `139.228.177.76` | 16% | 7 | Residential / ISP | PT. First Media, Tbk | - | Indonesia | East Java | Malang | AS23700 Linknet-Fastnet ASN | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1491 | `140.0.244.29` | 0% | 0 | Residential / ISP | PT. First Media, Tbk | Asia Pacific Network Information Centre | Indonesia | East Java | Malang | AS23700 Linknet-Fastnet ASN | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1492 | `140.206.194.113` | 16% | 6 | Residential / ISP | China Unicom Shanghai network | Unicom SH | China | Beijing | Jinrongjie | AS17621 China Unicom Shanghai network | Tidak | 2026-10-14 14:10:22 (GMT+7) |
+| 1493 | `140.213.7.194` | 0% | 0 | Mobile / Cellular | PT Excelcomindo Pratama | - | Indonesia | Jakarta | West Jakarta | AS24203 PT XL Axiata | Tidak | 2026-11-02 18:08:11 (GMT+7) |
+| 1494 | `140.213.10.180` | 0% | 1 | Residential / ISP | XL-AXIATA Tbk GSM | - | Indonesia | South Kalimantan | Banjarmasin | AS139994 PT XL Axiata Tbk | Tidak | 2026-12-03 01:00:41 (GMT+7) |
+| 1495 | `140.213.13.34` | 0% | 0 | Mobile / Cellular | PT Excelcomindo Pratama | - | Indonesia | West Java | Bekasi | AS24203 PT XL Axiata | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1496 | `140.213.190.153` | 18% | 4 | Residential / ISP | PT Excelcomindo Pratama | - | Indonesia | West Java | Bekasi | AS139994 PT XL Axiata Tbk | Tidak | 2026-10-31 14:04:23 (GMT+7) |
+| 1497 | `141.11.46.189` | 9% | 3 | Residential / ISP | Komi LLC | - | Singapore | North West | Singapore | AS401243 Komi LLC | Tidak | 2026-10-11 14:53:09 (GMT+7) |
+| 1498 | `141.11.141.147` | 0% | 0 | Residential / ISP | Datacamp Limited | - | Malaysia | Kuala Lumpur | Kuala Lumpur | AS212238 Datacamp Limited | Tidak | 2026-11-25 23:09:53 (GMT+7) |
+| 1499 | `141.11.146.72` | 12% | 3 | Residential / ISP | Ikuuu Network LTD | - | Hong Kong | Kwai Tsing District | Kwai Chung | AS134972 IKUUU NETWORK LTD | Ya | 2026-12-03 00:10:36 (GMT+7) |
+| 1500 | `141.94.22.37` | 15% | 3 | Data Center / Hosting | OVH SAS | OVH | France | Hauts-de-France | Gravelines | AS16276 OVH SAS | Tidak | 2026-11-14 06:13:06 (GMT+7) |
+| 1501 | `141.98.234.68` | 42% | 33 | Residential / ISP | Global Connectivity Solutions LLP | Quasar LLC | Hong Kong | Kowloon | Hong Kong | AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP | Tidak | 2026-11-30 03:34:14 (GMT+7) |
+| 1502 | `141.147.170.229` | 100% | 458 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Tidak | 2026-12-03 05:52:38 (GMT+7) |
+| 1503 | `141.171.90.220` | 0% | 0 | Residential / ISP | Packethub S.A. | PacketHub S.A | Singapore | North West | Singapore | AS272096 PACKETHUB S.A. | Ya | 2026-11-02 10:58:53 (GMT+7) |
+| 1504 | `141.255.165.104` | 45% | 35 | Data Center / Hosting | Private Layer INC | Airvpscomp Vpsprovider | Switzerland | Zurich | Zurich | AS51852 Private Layer INC | Tidak | 2026-11-30 03:14:14 (GMT+7) |
+| 1505 | `142.91.24.71` | 0% | 0 | Data Center / Hosting | Leaseweb USA, Inc. | Leaseweb USA, Inc | United States | California | San Jose | AS7203 Leaseweb USA, Inc. | Tidak | 2026-10-28 15:19:11 (GMT+7) |
+| 1506 | `142.93.143.8` | 100% | 1,681 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-11-22 17:06:50 (GMT+7) |
+| 1507 | `142.93.224.178` | 100% | 2,216 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-11-30 22:01:29 (GMT+7) |
+| 1508 | `143.0.59.8` | 4% | 1 | Residential / ISP | Giga Mais Fibra Telecomunicacoes S.A. | Giga Mais Fibra Telecomunicacoes S.A | Brazil | São Paulo | São Paulo | AS52613 GIGA MAIS FIBRA TELECOMUNICACOES S.A. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1509 | `143.14.73.192` | 0% | 0 | Residential / ISP | NeoFiber Communications inc. | NeoFiber Communications inc. | Vietnam | Hanoi | Hanoi | AS32043 NeoFiber Communications inc. | Ya | 2026-11-26 00:45:54 (GMT+7) |
+| 1510 | `143.14.73.252` | 0% | 0 | Residential / ISP | NeoFiber Communications inc. | NeoFiber Communications inc. | Vietnam | Hanoi | Hanoi | AS32043 NeoFiber Communications inc. | Ya | 2026-11-26 03:05:56 (GMT+7) |
+| 1511 | `143.110.248.40` | 100% | 46 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | India | Karnataka | Bengaluru | AS14061 DigitalOcean, LLC | Tidak | 2026-11-05 01:44:14 (GMT+7) |
+| 1512 | `143.198.205.214` | 2% | 5 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-12-01 15:27:42 (GMT+7) |
+| 1513 | `143.244.57.82` | 100% | 1,346 | Data Center / Hosting | Datacamp Limited | Cdn77 PAR | France | Île-de-France | Paris | AS60068 Datacamp Limited | Ya | 2026-10-10 07:02:41 (GMT+7) |
+| 1514 | `143.244.57.121` | 100% | 1,576 | Data Center / Hosting | Datacamp Limited | Cdn77 PAR | France | Île-de-France | Paris | AS60068 Datacamp Limited | Ya | 2026-10-11 20:29:14 (GMT+7) |
+| 1515 | `143.246.193.61` | 45% | 33 | Data Center / Hosting | Alexhost S.R.L. | Yelles AB | Sweden | Stockholm County | Stockholm | AS200019 ALEXHOST S.R.L. | Tidak | 2026-11-30 03:13:14 (GMT+7) |
+| 1516 | `143.246.223.210` | 100% | 35 | Data Center / Hosting | AVA HOST SRL | Alexhost S.R.L | Moldova | Chișinău Municipality | Chisinau | AS48753 AVA HOST SRL | Tidak | 2026-11-04 22:50:47 (GMT+7) |
+| 1517 | `143.255.58.130` | 0% | 0 | Data Center / Hosting | HostDime.com, Inc. | HostDime.com.mx S.A. de C.V | Mexico | Jalisco | Guadalajara | AS33182 HostDime.com, Inc. | Tidak | 2026-10-28 15:54:44 (GMT+7) |
+| 1518 | `144.31.247.145` | 0% | 0 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 1519 | `144.124.251.24` | 100% | 194 | Data Center / Hosting | Servers Tech Fzco | Servers Tech Fzco | The Netherlands | North Holland | Amsterdam | AS216071 SERVERS TECH FZCO | Ya | 2026-12-03 01:00:41 (GMT+7) |
+| 1520 | `144.168.58.94` | 0% | 0 | Data Center / Hosting | IT7 Networks Inc | IT7 Networks Inc | United States | California | Los Angeles | AS25820 IT7 Networks Inc | Ya | 2026-11-03 03:53:02 (GMT+7) |
+| 1521 | `144.172.94.4` | 100% | 195 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Ya | 2026-10-12 22:31:17 (GMT+7) |
+| 1522 | `144.172.104.28` | 0% | 0 | Data Center / Hosting | RouterHosting LLC | FranTech Solutions | United States | Nevada | Las Vegas | AS14956 RouterHosting LLC | Tidak | 2026-10-09 18:02:46 (GMT+7) |
+| 1523 | `145.241.125.113` | 100% | 303 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (me-dubai-1) | United Arab Emirates | Dubai | Dubai | AS31898 Oracle Corporation | Tidak | 2026-10-17 03:56:43 (GMT+7) |
+| 1524 | `146.70.14.20` | 14% | 2 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Indonesia | Indonesia | East Java | Buduan Ghejeh | AS9009 M247 Europe SRL | Ya | 2026-11-18 00:31:18 (GMT+7) |
+| 1525 | `146.70.14.26` | 0% | 1 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Indonesia | Indonesia | South Papua | Muting | AS9009 M247 Europe SRL | Ya | 2026-11-18 02:30:20 (GMT+7) |
+| 1526 | `146.70.14.44` | 31% | 11 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Indonesia | Indonesia | South Papua | Muting | AS9009 M247 Europe SRL | Ya | 2026-10-27 07:18:34 (GMT+7) |
+| 1527 | `146.70.48.182` | 0% | 0 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Dublin | Ireland | Leinster | Dublin | AS9009 M247 Europe SRL | Ya | 2026-10-28 15:54:44 (GMT+7) |
+| 1528 | `146.70.195.37` | 0% | 4 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Los Angeles | United States | California | Los Angeles | AS9009 M247 Europe SRL | Ya | 2026-10-22 21:21:11 (GMT+7) |
+| 1529 | `146.70.195.45` | 9% | 4 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Los Angeles | United States | California | Los Angeles | AS9009 M247 Europe SRL | Ya | 2026-11-18 02:16:20 (GMT+7) |
+| 1530 | `146.148.115.149` | 100% | 527 | Data Center / Hosting | Google LLC | Google Cloud (europe-west1) | Belgium | Brussels Capital | Brussels | AS396982 Google LLC | Tidak | 2026-11-25 16:21:49 (GMT+7) |
+| 1531 | `146.158.22.213` | 0% | 0 | Residential / ISP | OOO "Gals Telecom" | OOO "Gals Telecom" | Uzbekistan | Tashkent | Tashkent | AS43533 OOO "Gals Telecom" | Tidak | 2026-11-22 23:42:56 (GMT+7) |
+| 1532 | `147.45.60.14` | 48% | 36 | Residential / ISP | Global Connectivity Solutions LLP | Global Connectivity Solutions LLP | United States | Georgia | Atlanta | AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP | Tidak | 2026-11-30 03:12:14 (GMT+7) |
+| 1533 | `147.78.160.136` | 30% | 15 | Residential / ISP | TelKos L.L.C | - | Kosovo | Prizren | Prizren | AS206262 TelKos L.L.C | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1534 | `147.78.241.139` | 34% | 26 | Data Center / Hosting | Mullvad | Mullvad VPN AB | Germany | North Rhine-Westphalia | Düsseldorf | AS43357 Owl Limited | Ya | 2026-11-26 04:43:57 (GMT+7) |
+| 1535 | `147.90.234.115` | 100% | 197 | Data Center / Hosting | Fourplex Telecom LLC | Fourplex Telecom LLC | United States | New York | New York | AS27284 Fourplex Telecom LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1536 | `147.90.235.228` | 100% | 151 | Data Center / Hosting | Fourplex Telecom LLC | Fourplex Telecom LLC | United States | New York | New York | AS27284 Fourplex Telecom LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1537 | `147.90.235.249` | 100% | 269 | Data Center / Hosting | Fourplex Telecom LLC | Fourplex Telecom LLC | United States | New York | New York | AS27284 Fourplex Telecom LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1538 | `147.161.246.254` | 100% | 241 | Data Center / Hosting | Zscaler Switzerland GmbH | Zscaler Zrh1 | Switzerland | Zurich | Zurich | AS62044 Zscaler Switzerland GmbH | Tidak | 2026-12-03 00:10:36 (GMT+7) |
+| 1539 | `147.182.149.75` | 100% | 1,494 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Canada | Ontario | Toronto | AS14061 DigitalOcean, LLC | Ya | 2026-11-10 09:20:49 (GMT+7) |
+| 1540 | `147.185.132.18` | 0% | 5,847 | Data Center / Hosting | Google LLC | Palo Alto Networks, Inc | United States | California | Santa Clara | AS396982 Google LLC | Tidak | 2026-10-28 09:56:23 (GMT+7) |
+| 1541 | `147.185.132.84` | 0% | 5,253 | Data Center / Hosting | Google LLC | Palo Alto Networks, Inc | United States | California | Santa Clara | AS396982 Google LLC | Tidak | 2026-11-02 09:21:53 (GMT+7) |
+| 1542 | `147.185.132.159` | 0% | 5,017 | Data Center / Hosting | Google LLC | Palo Alto Networks, Inc | United States | California | Santa Clara | AS396982 Google LLC | Tidak | 2026-10-28 09:56:23 (GMT+7) |
+| 1543 | `147.235.195.84` | 9% | 4 | Residential / ISP | "Bezeq"- THE ISRAEL TELECOMMUNICATION CORP. LTD. | - | Israel | Tel Aviv | Tel Aviv | AS6810 "Bezeq"- THE ISRAEL TELECOMMUNICATION CORP. LTD. | Tidak | 2026-12-03 04:01:48 (GMT+7) |
+| 1544 | `148.66.13.106` | 0% | 0 | Residential / ISP | Netsec Limited | Netsec Limited | Hong Kong | Sham Shui Po District | Cheung Sha Wan | AS45753 Netsec Limited | Tidak | 2026-11-02 09:32:53 (GMT+7) |
+| 1545 | `148.66.59.230` | 50% | 56 | Residential / ISP | Netsec Limited | Netsec | Taiwan | Taiwan | Daan | AS45753 Netsec Limited | Tidak | 2026-11-02 05:37:05 (GMT+7) |
+| 1546 | `149.88.199.171` | 0% | 0 | Residential / ISP | HGC Global Communications Limited | - | Laos | Vientiane Prefecture | Vientiane | AS9304 HGC Global Communications Limited | Ya | 2026-11-25 23:32:53 (GMT+7) |
+| 1547 | `149.88.199.202` | 0% | 0 | Residential / ISP | HGC Global Communications Limited | - | Laos | Vientiane Prefecture | Vientiane | AS9304 HGC Global Communications Limited | Ya | 2026-11-25 22:58:53 (GMT+7) |
+| 1548 | `149.119.186.68` | 0% | 0 | Residential / ISP | Cogent Communications | SparkTech LTD | United States | Texas | Houston | AS174 Cogent Communications, LLC | Tidak | 2026-11-13 06:58:47 (GMT+7) |
+| 1549 | `149.119.187.158` | 0% | 0 | Residential / ISP | Cogent Communications | SparkTech LTD | United States | Texas | Houston | AS174 Cogent Communications, LLC | Tidak | 2026-11-13 07:05:47 (GMT+7) |
+| 1550 | `149.119.187.198` | 0% | 0 | Residential / ISP | Cogent Communications | SparkTech LTD | United States | Texas | Houston | AS174 Cogent Communications, LLC | Tidak | 2026-11-13 07:15:47 (GMT+7) |
+| 1551 | `150.230.211.74` | 0% | 0 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Ya | 2026-11-28 10:14:41 (GMT+7) |
+| 1552 | `150.251.225.170` | 100% | 88 | Residential / ISP | Datacamp Limited | Private Customer | Austria | Vienna | Vienna | AS212238 Datacamp Limited | Tidak | 2026-10-19 04:47:21 (GMT+7) |
+| 1553 | `151.115.35.207` | 43% | 8 | Data Center / Hosting | Scaleway SAS | Scaleway | Poland | Mazovia | Warsaw | AS12876 Scaleway SAS | Tidak | 2026-10-30 19:35:28 (GMT+7) |
+| 1554 | `151.115.87.103` | 94% | 33 | Data Center / Hosting | SCALEWAY | - | Poland | Mazovia | Warsaw | AS12876 Scaleway SAS | Ya | 2026-11-03 05:22:20 (GMT+7) |
+| 1555 | `151.243.60.118` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-25 22:43:53 (GMT+7) |
+| 1556 | `151.243.61.61` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-26 00:37:54 (GMT+7) |
+| 1557 | `151.243.61.95` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-25 23:33:53 (GMT+7) |
+| 1558 | `151.243.114.65` | 0% | 0 | Data Center / Hosting | Global Communication Network Limited | Company 64d3452buz5yNXaU | Indonesia | Jakarta | Jakarta | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-25 23:06:53 (GMT+7) |
+| 1559 | `151.244.119.197` | 0% | 0 | Residential / ISP | PT Perwira Media Solusi | IPv4TradeHub | Indonesia | Jakarta | Jakarta | AS211407 AS Perwira Media | Tidak | 2026-10-22 00:37:55 (GMT+7) |
+| 1560 | `151.244.165.143` | 0% | 0 | Residential / ISP | Latitude.sh | Company 64d3452buz5yNXaU | Mexico | Mexico City | Mexico City | AS396356 Latitude.sh | Tidak | 2026-11-25 23:25:53 (GMT+7) |
+| 1561 | `152.0.60.100` | 41% | 12 | Residential / ISP | Compañía Dominicana de Teléfonos S. A. | Compañía Dominicana de Teléfonos S. A | Dominican Republic | Santiago Province | Santiago de los Caballeros | AS6400 Compañía Dominicana de Teléfonos S. A. | Ya | 2026-12-03 01:03:27 (GMT+7) |
+| 1562 | `152.32.140.22` | 100% | 1,450 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | UCloud (HK) Holdings Group Limited | Nigeria | Lagos | Lagos | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 04:17:57 (GMT+7) |
+| 1563 | `152.32.208.169` | 100% | 1,569 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | United States | Virginia | Reston | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-27 17:21:27 (GMT+7) |
+| 1564 | `152.32.239.15` | 100% | 1,421 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | Hong Kong | Kowloon | Hong Kong | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 02:51:56 (GMT+7) |
+| 1565 | `152.53.157.69` | 100% | 300 | Residential / ISP | netcup GmbH | Anexia Holding GmbH | Germany | Bavaria | Nuremberg | AS197540 netcup GmbH | Ya | 2026-11-05 00:02:13 (GMT+7) |
+| 1566 | `152.89.162.170` | 0% | 0 | Data Center / Hosting | M247 Europe | M247 LTD | Switzerland | Zurich | Zurich | AS9009 M247 Europe SRL | Ya | 2026-10-28 15:44:49 (GMT+7) |
+| 1567 | `152.203.70.58` | 0% | 1 | Residential / ISP | Colombia Telecomunicaciones S.a. ESP BIC | Colombia Telecomunicaciones S.a. ESP BIC | Colombia | Antioquia | Medellín | AS3816 COLOMBIA TELECOMUNICACIONES S.A. ESP BIC | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1568 | `153.117.13.169` | 100% | 114 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber Internet Services (Private) Limited | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-12-01 18:11:44 (GMT+7) |
+| 1569 | `153.117.15.77` | 37% | 10 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 07:57:22 (GMT+7) |
+| 1570 | `153.117.33.235` | 34% | 7 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Punjab | Lahore | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 21:06:34 (GMT+7) |
+| 1571 | `153.117.41.55` | 49% | 28 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Sindh | Karachi | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-12-03 08:32:40 (GMT+7) |
+| 1572 | `153.117.66.117` | 45% | 18 | Residential / ISP | Cyber Internet Services (Private) Limited | Cyber  Pvt Ltd | Pakistan | Sindh | Karachi | AS9541 Cyber Internet Services (Pvt) Ltd. | Tidak | 2026-11-24 09:08:23 (GMT+7) |
+| 1573 | `154.12.40.106` | 0% | 0 | Residential / ISP | Cogent Communications | NetLab Global | United States | California | Los Angeles | AS35251 NetLab Global | Tidak | 2026-11-09 02:10:28 (GMT+7) |
+| 1574 | `154.16.14.32` | 0% | 0 | Data Center / Hosting | Datacamp Limited | NetStack Ltd | South Africa | Gauteng | Randburg | AS212238 Datacamp Limited | Tidak | 2026-12-03 00:13:52 (GMT+7) |
+| 1575 | `154.16.14.67` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-26 02:59:56 (GMT+7) |
+| 1576 | `154.16.14.75` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-25 23:08:53 (GMT+7) |
+| 1577 | `154.16.14.170` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-25 22:45:53 (GMT+7) |
+| 1578 | `154.16.14.226` | 0% | 0 | Data Center / Hosting | NetStack Ltd | NetStack Ltd | South Africa | Gauteng | Randburg |  | Tidak | 2026-11-25 22:47:53 (GMT+7) |
+| 1579 | `154.18.187.47` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 21:31:11 (GMT+7) |
+| 1580 | `154.18.187.68` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 21:53:11 (GMT+7) |
+| 1581 | `154.18.187.69` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 21:42:11 (GMT+7) |
+| 1582 | `154.18.187.70` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:39:14 (GMT+7) |
+| 1583 | `154.18.187.71` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1584 | `154.18.187.72` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:05:11 (GMT+7) |
+| 1585 | `154.18.187.73` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:45:14 (GMT+7) |
+| 1586 | `154.18.187.74` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:06:11 (GMT+7) |
+| 1587 | `154.18.187.75` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:07:11 (GMT+7) |
+| 1588 | `154.18.187.76` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:00:11 (GMT+7) |
+| 1589 | `154.18.187.77` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:01:11 (GMT+7) |
+| 1590 | `154.18.187.80` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:08:11 (GMT+7) |
+| 1591 | `154.18.187.81` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1592 | `154.18.187.82` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:09:11 (GMT+7) |
+| 1593 | `154.18.187.83` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 07:54:28 (GMT+7) |
+| 1594 | `154.18.187.84` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1595 | `154.18.187.85` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:19:11 (GMT+7) |
+| 1596 | `154.18.187.86` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:23:11 (GMT+7) |
+| 1597 | `154.18.187.87` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-23 22:22:11 (GMT+7) |
+| 1598 | `154.18.187.88` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:59:14 (GMT+7) |
+| 1599 | `154.18.187.89` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1600 | `154.18.187.90` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 05:25:21 (GMT+7) |
+| 1601 | `154.18.187.91` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1602 | `154.18.187.92` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 08:26:22 (GMT+7) |
+| 1603 | `154.18.187.93` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 05:32:21 (GMT+7) |
+| 1604 | `154.18.187.94` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 07:55:22 (GMT+7) |
+| 1605 | `154.18.187.95` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1606 | `154.18.187.96` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1607 | `154.18.187.97` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1608 | `154.18.187.98` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 01:37:14 (GMT+7) |
+| 1609 | `154.18.187.99` | 0% | 0 | Data Center / Hosting | Ultahost, Inc. | - | Singapore | North West | Singapore | AS44259 Ultahost, Inc. | Tidak | 2026-11-24 05:09:21 (GMT+7) |
+| 1610 | `154.19.38.135` | 16% | 3 | Residential / ISP | PT Lintas Network Solusi | PT Lintas Network Solusi | Indonesia | Banten | Tangerang | AS150279 PT Lintas Network Solusi | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1611 | `154.70.153.204` | 0% | 0 | Data Center / Hosting | Datacamp Limited | Digital Energy Technologies Limited | South Africa | Gauteng | Johannesburg | AS212238 Datacamp Limited | Ya | 2026-11-26 00:36:54 (GMT+7) |
+| 1612 | `154.70.153.235` | 0% | 0 | Data Center / Hosting | Datacamp Limited | Digital Energy Technologies Limited | South Africa | Gauteng | Johannesburg | AS212238 Datacamp Limited | Ya | 2026-11-25 22:32:52 (GMT+7) |
+| 1613 | `154.92.130.109` | 0% | 0 | Residential / ISP | Stacks Inc | Stacks Inc | Hong Kong | Central and Western | Mid Levels | AS398704 STACKS INC | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1614 | `154.198.51.13` | 0% | 0 | Residential / ISP | Antbox Networks Limited | Antbox Networks Limited | United States | California | Los Angeles | AS138995 Antbox Networks Limited | Tidak | 2026-11-18 02:23:20 (GMT+7) |
+| 1615 | `154.222.21.116` | 2% | 1 | Data Center / Hosting | Ipbuysell LLC | - | Hong Kong | Kowloon | Hong Kong | AS401701 cognetcloud INC | Tidak | 2026-11-24 09:54:29 (GMT+7) |
+| 1616 | `155.138.215.150` | 0% | 0 | Data Center / Hosting | The Constant Company | Vultr Holdings, LLC | United States | Georgia | Atlanta | AS20473 The Constant Company, LLC | Tidak | 2026-11-16 07:15:45 (GMT+7) |
+| 1617 | `155.212.37.46` | 28% | 8 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1618 | `155.212.37.127` | 21% | 9 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 06:46:55 (GMT+7) |
+| 1619 | `155.212.37.128` | 24% | 5 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 11:19:13 (GMT+7) |
+| 1620 | `155.212.37.164` | 46% | 21 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 11:19:13 (GMT+7) |
+| 1621 | `155.212.37.175` | 28% | 6 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Gelderland | Eefde | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1622 | `155.212.109.130` | 39% | 9 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 06:34:46 (GMT+7) |
+| 1623 | `155.212.109.170` | 34% | 8 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1624 | `155.212.109.172` | 2% | 1 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1625 | `155.212.109.224` | 15% | 3 | Data Center / Hosting | Fast Servers (Pty) Ltd | Fine Group Servers Solutions LLC | The Netherlands | Utrecht | Baarn | AS43444 Fast Servers (Pty) Ltd | Ya | 2026-10-13 10:27:03 (GMT+7) |
+| 1626 | `156.34.208.208` | 0% | 0 | Residential / ISP | Bell Canada | Sympatico HSE | Canada | New Brunswick | Saint John | AS577 Bell Canada | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1627 | `156.155.21.128` | 0% | 0 | Residential / ISP | Axxess Networks | - | South Africa | Western Cape | Cape Town | AS37611 AFRIHOST SP (PTY) LTD | Tidak | 2026-11-21 16:42:29 (GMT+7) |
+| 1628 | `156.230.176.20` | 0% | 1 | Residential / ISP | My Republic Indonesia | - | Indonesia | Banten | South Tangerang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1629 | `156.230.176.194` | 0% | 0 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Bekasi | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 01:03:27 (GMT+7) |
+| 1630 | `156.230.176.197` | 20% | 10 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Bekasi | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:13:52 (GMT+7) |
+| 1631 | `156.230.177.74` | 0% | 1 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Ciputat | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1632 | `156.230.179.175` | 14% | 2 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Bekasi | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:15:43 (GMT+7) |
+| 1633 | `156.230.182.56` | 32% | 22 | Residential / ISP | My Republic Indonesia | - | Indonesia | Lampung | Bandar Lampung | AS63859 PT. Eka Mas Republik | Tidak | 2026-11-24 02:34:15 (GMT+7) |
+| 1634 | `156.230.182.69` | 30% | 15 | Residential / ISP | My Republic Indonesia | - | Indonesia | Lampung | Bandar Lampung | AS63859 PT. Eka Mas Republik | Tidak | 2026-11-24 01:36:14 (GMT+7) |
+| 1635 | `156.230.191.142` | 25% | 13 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:15:43 (GMT+7) |
+| 1636 | `156.230.191.144` | 0% | 0 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1637 | `156.230.191.156` | 31% | 16 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1638 | `156.230.191.165` | 13% | 14 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1639 | `156.230.191.171` | 31% | 13 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 01:03:27 (GMT+7) |
+| 1640 | `156.230.191.183` | 27% | 14 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 01:03:27 (GMT+7) |
+| 1641 | `156.230.191.208` | 19% | 6 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1642 | `156.230.191.212` | 23% | 15 | Residential / ISP | My Republic Indonesia | - | Indonesia | West Java | Karawang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1643 | `156.244.11.188` | 0% | 0 | Residential / ISP | Lightnode Limited | Lightnode Limited | Saudi Arabia | Riyadh Region | Riyadh | AS154177 LIGHT NODE LIMITED | Tidak | 2026-10-28 15:44:49 (GMT+7) |
+| 1644 | `156.245.205.12` | 100% | 45 | Residential / ISP | Zillion Network Inc. | Hong Kong Lightlayer Technology Co., Limited | Hong Kong | Kowloon | Hong Kong | AS54801 Zillion Network Inc. | Tidak | 2026-10-11 12:08:07 (GMT+7) |
+| 1645 | `157.15.63.6` | 69% | 40 | Residential / ISP | AMAN ISP Customer Malang | - | Indonesia | East Java | Malang | AS152373 PT Anugerah Media Data Nusantara | Tidak | 2026-12-03 01:03:27 (GMT+7) |
+| 1646 | `157.15.187.69` | 55% | 28 | Residential / ISP | HAPPYINET | PT. APLIKASI ENTERTAINMENT INDONESIA | Indonesia | East Java | Kertosari | AS150208 PT Internusa Duta Makmur | Ya | 2026-12-03 00:10:36 (GMT+7) |
+| 1647 | `157.20.35.18` | 51% | 36 | Residential / ISP | PT Desible Eradata Komunikasi | PT Desible Eradata Komunikasi | Indonesia | Jakarta | Jakarta | AS152424 PT Desible Eradata Komunikasi | Ya | 2026-11-05 05:22:17 (GMT+7) |
+| 1648 | `157.20.46.201` | 0% | 0 | Residential / ISP | PT Arta Teletama Teknologi | PT Arta Teletama Teknologi | Indonesia | Jakarta | Utan | AS152394 PT Arta Teletama Teknologi | Tidak | 2026-12-03 01:00:41 (GMT+7) |
+| 1649 | `157.20.49.2` | 1% | 3 | Residential / ISP | PT Nuansa Teknologi Informasi | PT Nuansa Teknologi Informasi | Indonesia | West Java | Bandung | AS153115 PT Nuansa Teknologi Informasi | Tidak | 2026-12-03 00:15:43 (GMT+7) |
+| 1650 | `157.20.239.155` | 23% | 15 | Residential / ISP | PT Era Network Indonesia | PT Era Network Indonesia | Indonesia | East Java | Gununggede | AS152429 PT Era Network Indonesia | Tidak | 2026-11-22 05:07:39 (GMT+7) |
+| 1651 | `157.20.252.188` | 16% | 4 | Residential / ISP | PT.Global Media Data Prima | - | Indonesia | Riau Islands | Tanjung Pinang | AS138089 PT.Global Media Data Prima | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1652 | `157.20.253.31` | 0% | 3 | Residential / ISP | PT.Global Media Data Prima | - | Indonesia | Jakarta | Jakarta | AS138089 PT.Global Media Data Prima | Tidak | 2026-10-31 14:04:23 (GMT+7) |
+| 1653 | `157.20.253.220` | 0% | 0 | Residential / ISP | PT.Global Media Data Prima | - | Indonesia | Jakarta | Jakarta | AS138089 PT.Global Media Data Prima | Tidak | 2026-11-24 08:05:22 (GMT+7) |
+| 1654 | `157.55.39.194` | 0% | 186 | Data Center / Hosting | Microsoft Corporation | Microsoft Azure Cloud (westus2) | United States | Washington | Quincy | AS8075 Microsoft Corporation | Tidak | 2026-10-29 16:01:08 (GMT+7) |
+| 1655 | `157.66.192.114` | 35% | 14 | Residential / ISP | PT Indotech Digitama Superlink | PT Indotech Digitama Superlink | Indonesia | Central Java | Randudongkal | AS152770 PT Indotech Digitama Superlink | Ya | 2026-11-04 07:16:53 (GMT+7) |
+| 1656 | `157.85.198.86` | 36% | 5 | Residential / ISP | PT XLSMART Telecom Sejahtera Tbk | - | Indonesia | Riau | Pekanbaru | AS139994 PT XL Axiata Tbk | Tidak | 2026-11-19 07:46:44 (GMT+7) |
+| 1657 | `157.85.203.12` | 1% | 5 | Residential / ISP | PT XL Axiata Tbk | Xlnet | Indonesia | Jakarta | West Jakarta | AS139994 PT XL Axiata Tbk | Tidak | 2026-11-04 15:16:08 (GMT+7) |
+| 1658 | `157.85.204.20` | 11% | 4 | Residential / ISP | PT XL Axiata Tbk | Xlnet | Indonesia | West Java | Bekasi | AS139994 PT XL Axiata Tbk | Tidak | 2026-10-31 11:55:41 (GMT+7) |
+| 1659 | `157.85.207.220` | 0% | 1 | Residential / ISP | XLNET | - | Indonesia | Jakarta | West Jakarta | AS139994 PT XL Axiata Tbk | Tidak | 2026-11-02 18:18:09 (GMT+7) |
+| 1660 | `157.100.63.247` | 37% | 7 | Residential / ISP | Ufinet Panama S.A. | UFINET | Ecuador | Pichincha | Quito | AS52468 UFINET PANAMA S.A. | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1661 | `157.119.230.183` | 97% | 116 | Residential / ISP | Yotta Network Services Private Limited | Bharat Communication Systems | India | Maharashtra | Mumbai | AS140641 YOTTA NETWORK SERVICES PRIVATE LIMITED | Tidak | 2026-10-31 16:45:32 (GMT+7) |
+| 1662 | `157.230.36.36` | 25% | 4 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | Central Singapore | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-11-25 18:45:51 (GMT+7) |
+| 1663 | `157.238.146.162` | 0% | 0 | Residential / ISP | NTT America, Inc. | NTT Communications | United States | California | Los Angeles | AS2914 NTT America, Inc. | Tidak | 2026-11-12 18:41:37 (GMT+7) |
+| 1664 | `157.245.36.108` | 100% | 1,796 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Ya | 2026-11-30 00:48:12 (GMT+7) |
+| 1665 | `158.23.176.177` | 100% | 1,834 | Residential / ISP | Microsoft Corporation | Microsoft Azure Cloud (mexicocentral) | Mexico | Querétaro | Querétaro City | AS8075 Microsoft Corporation | Tidak | 2026-10-11 05:54:43 (GMT+7) |
+| 1666 | `158.58.173.8` | 0% | 0 | Data Center / Hosting | Seflow S.N.C. Di Marco Brame' & C. | Seflow Mgmt | Italy | Lombardy | Milan | AS49367 Seflow s.r.l. | Tidak | 2026-10-28 15:19:11 (GMT+7) |
+| 1667 | `158.94.209.176` | 0% | 0 | Residential / ISP | Omegatech LTD | Omegatech LTD | The Netherlands | North Holland | Amsterdam | AS202412 Omegatech LTD | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1668 | `158.101.21.209` | 100% | 218 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-phoenix-1) | United States | Arizona | Phoenix | AS31898 Oracle Corporation | Tidak | 2026-10-12 05:45:50 (GMT+7) |
+| 1669 | `158.140.170.72` | 18% | 13 | Residential / ISP | MYREPUBLIC | - | Indonesia | Central Java | Semarang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1670 | `158.140.170.81` | 29% | 13 | Residential / ISP | MYREPUBLIC | - | Indonesia | Central Java | Semarang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-03 00:10:36 (GMT+7) |
+| 1671 | `158.140.170.82` | 11% | 4 | Residential / ISP | MYREPUBLIC | - | Indonesia | Central Java | Semarang | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1672 | `158.140.180.90` | 34% | 23 | Residential / ISP | MYREPUBLIC | - | Indonesia | Banten | South Tangerang | AS63859 PT. Eka Mas Republik | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 1673 | `158.140.181.116` | 29% | 32 | Residential / ISP | MYREPUBLIC | - | Indonesia | Banten | South Tangerang | AS63859 PT. Eka Mas Republik | Ya | 2026-12-03 01:03:27 (GMT+7) |
+| 1674 | `158.181.41.226` | 11% | 4 | Residential / ISP | Aztelekom | - | Azerbaijan | Yevlax City | Yevlakh | AS8814 Aztelekom LLC | Tidak | 2026-11-24 16:31:30 (GMT+7) |
+| 1675 | `158.247.125.5` | 100% | 69 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (sa-bogota-1) | Colombia | Bogota D.C. | Bogotá | AS31898 Oracle Corporation | Tidak | 2026-11-27 21:33:30 (GMT+7) |
+| 1676 | `159.26.99.44` | 16% | 4 | Residential / ISP | Proton AG | PV-SL-HOSTED-Los-Angeles | United States | California | Los Angeles | AS208172 Proton AG | Ya | 2026-11-18 01:55:20 (GMT+7) |
+| 1677 | `159.65.27.1` | 46% | 9 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1678 | `159.65.82.81` | 100% | 37 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United Kingdom | England | Slough | AS14061 DigitalOcean, LLC | Tidak | 2026-10-10 11:25:03 (GMT+7) |
+| 1679 | `159.89.12.166` | 100% | 1,846 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Germany | Hesse | Frankfurt am Main | AS14061 DigitalOcean, LLC | Tidak | 2026-11-23 21:49:11 (GMT+7) |
+| 1680 | `159.89.174.87` | 100% | 1,421 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | India | Karnataka | Bengaluru | AS14061 DigitalOcean, LLC | Tidak | 2026-11-19 14:03:49 (GMT+7) |
+| 1681 | `159.192.36.229` | 0% | 0 | Residential / ISP | National Telecom Public Company Limited | CAT BB | Thailand | Chon Buri | Pattaya | AS131090 National Telecom Public Company Limited | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1682 | `159.223.41.216` | 77% | 51 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Ya | 2026-11-14 10:18:10 (GMT+7) |
+| 1683 | `160.19.18.35` | 9% | 7 | Residential / ISP | PT Indo Telemedia Solusi | PT. SMART COMPUTER SERVICE | Indonesia | Central Java | Semarang | AS149360 PT Indo Telemedia Solusi | Tidak | 2026-11-23 15:54:07 (GMT+7) |
+| 1684 | `160.19.19.102` | 52% | 39 | Residential / ISP | PT Indo Telemedia Solusi | PT. SMART COMPUTER SERVICE | Indonesia | West Java | Bandung | AS149360 PT Indo Telemedia Solusi | Ya | 2026-11-23 15:52:07 (GMT+7) |
+| 1685 | `160.22.7.83` | 2% | 1 | Residential / ISP | PT Satu Lima Indonesia | PT Satu Lima Indonesia | Indonesia | Central Java | Colomadu | AS152796 PT Satu Lima Indonesia | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1686 | `160.22.187.102` | 2% | 4 | Residential / ISP | PT Naura Network Nusantara | PT Naura Network Nusantara | Indonesia | West Java | Bekasi | AS152823 PT Naura Network Nusantara | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1687 | `160.22.195.250` | 25% | 12 | Residential / ISP | PT Aiira Media Solution | PT Aiira Media Solution | Indonesia | South Kalimantan | Muarauya | AS152826 PT Aiira Media Solution | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1688 | `160.22.206.81` | 12% | 7 | Residential / ISP | PT Teradata Bintang Selaras | - | Indonesia | South Sumatra | Pagar Alam | AS152825 PT Teradata Bintang Selaras | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1689 | `160.79.106.26` | 0% | 19 | Residential / ISP | Anthropic | Anthropic, PBC | United States | California | San Francisco | AS396982 Google LLC | Ya | 2026-11-04 12:44:04 (GMT+7) |
+| 1690 | `160.79.106.135` | 0% | 73 | Residential / ISP | Anthropic | Anthropic, PBC | United States | California | San Francisco | AS396982 Google LLC | Ya | 2026-11-04 12:44:04 (GMT+7) |
+| 1691 | `160.86.22.186` | 1% | 1 | Residential / ISP | Sony Network Communications Inc | Sony Network Communications Inc. | Japan | Aichi | Inazawa | AS2527 Sony Network Communications Inc. | Tidak | 2026-11-30 05:58:16 (GMT+7) |
+| 1692 | `160.176.121.88` | 0% | 0 | Residential / ISP | Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | MarocTelecomASDL | Morocco | Marrakesh-Safi | Marrakesh | AS36903 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1693 | `160.178.215.158` | 96% | 21 | Residential / ISP | Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | MarocTelecomASDL | Morocco | Rabat-Salé-Kénitra | Rabat | AS36903 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM | Tidak | 2026-10-19 04:15:21 (GMT+7) |
+| 1694 | `160.187.146.57` | 100% | 207 | Residential / ISP | Interdigi Joint Stock Company | Fastvm Company Limited | Vietnam | Lam Dong | Đạ Tẻh | AS151858 INTERDIGI JOINT STOCK COMPANY | Tidak | 2026-11-04 12:52:40 (GMT+7) |
+| 1695 | `160.187.148.71` | 53% | 56 | Residential / ISP | Digital Shield Technology Company Limited | Digital Shield Technology Company Limited | Vietnam | Ho Chi Minh City (HCMC) | Quận Năm | AS153003 Digital Shield Technology Company Limited | Ya | 2026-11-02 22:28:57 (GMT+7) |
+| 1696 | `160.187.174.10` | 45% | 29 | Residential / ISP | PT Netindo Persada Nusantara | Indonesia Network Information Center | Indonesia | North Sumatra | Deli Serdang | AS153135 PT Netindo Persada Nusantara | Tidak | 2026-12-03 01:03:27 (GMT+7) |
+| 1697 | `160.202.35.102` | 97% | 34 | Residential / ISP | Angkor Data Communication | Mekongnet | Cambodia | Phnom Penh | Phnom Penh | AS38235 ANGKOR DATA COMMUNICATION | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 1698 | `160.237.101.41` | 0% | 0 | Residential / ISP | Family NET Japan Incorporated | Familynet Japan Corporation | Japan | Tokyo | Chiyoda City | AS131925 FAMILY NET JAPAN INCORPORATED | Tidak | 2026-11-30 05:44:16 (GMT+7) |
+| 1699 | `160.250.134.143` | 80% | 26 | Data Center / Hosting | BSTECHCLOUD | Bstech Company Limited | Vietnam | Da Nang City | Cẩm Lệ | AS135918 VIET DIGITAL TECHNOLOGY LIABILITY COMPANY | Ya | 2026-12-02 17:18:32 (GMT+7) |
+| 1700 | `161.35.184.254` | 0% | 0 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-08 16:03:52 (GMT+7) |
+| 1701 | `161.120.186.93` | 100% | 83 | Residential / ISP | TENCENT-CN | - | Malaysia | Selangor | Shah Alam | AS132203 Tencent Building, Kejizhongyi Avenue | Tidak | 2026-10-24 17:04:33 (GMT+7) |
+| 1702 | `161.142.158.210` | 67% | 30 | Residential / ISP | TT DOTCOM SDN BHD | TT DOTCOM SDN BHD | Malaysia | Penang | George Town | AS9930 TTNET | Tidak | 2026-11-24 22:05:35 (GMT+7) |
+| 1703 | `161.248.176.2` | 30% | 12 | Residential / ISP | SNA INTERNET PRIVATE LIMITED | SNA Internet Private Limited | India | Punjab | Firozpur | AS153302 SNA INTERNET PRIVATE LIMITED | Ya | 2026-11-05 17:02:28 (GMT+7) |
+| 1704 | `161.248.179.92` | 100% | 233 | Residential / ISP | EZ TECHNOLOGY COMPANY LIMITED | CAO GIA Nanomedecine Technology Joint Stock Company | Vietnam | Gia Lai | Qui Nhon | AS150895 EZ TECHNOLOGY COMPANY LIMITED | Tidak | 2026-11-29 10:57:00 (GMT+7) |
+| 1705 | `162.43.117.74` | 48% | 8 | Data Center / Hosting | XSERVER Inc. | BETINC | Japan | Tokyo | Chiyoda City | AS131965 XServer Cloud Inc. | Tidak | 2026-11-20 01:22:58 (GMT+7) |
+| 1706 | `163.52.135.172` | 100% | 69 | Data Center / Hosting | CV Griya Cloud Server | CV Griya Cloud Server | Indonesia | East Java | Madiun | AS154896 CV Griya Cloud Server | Tidak | 2026-11-22 11:21:44 (GMT+7) |
+| 1707 | `163.116.139.114` | 2% | 1 | Residential / ISP | Netskope Inc | Netskope PHX | United States | Arizona | Phoenix | AS55256 Netskope Inc | Tidak | 2026-11-23 15:55:07 (GMT+7) |
+| 1708 | `163.128.55.60` | 0% | 0 | Residential / ISP | PT MASHANZ SUMBER TERBUKA | PT MASHANZ SUMBER TERBUKA | Indonesia | Banten | Cipacung Landeuh | AS154547 PT MASHANZ SUMBER TERBUKA | Tidak | 2026-10-29 00:45:07 (GMT+7) |
+| 1709 | `163.128.78.43` | 14% | 2 | Residential / ISP | Md Tariqul Islam | T S Communication | Bangladesh | Khulna Division | Magura District | AS139870 BlueNet Communication JV Ltd. | Tidak | 2026-11-22 18:16:51 (GMT+7) |
+| 1710 | `163.128.78.47` | 17% | 3 | Residential / ISP | NetEdge | T S Communication | Bangladesh | Khulna Division | Magura District | AS139870 BlueNet Communication JV Ltd. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1711 | `163.128.183.229` | 94% | 28 | Residential / ISP | PT Sinergi Multidata Utama | Indonesia Network Information Center | Indonesia | West Java | Pamanukan | AS154628 PT Sinergi Multidata Utama | Tidak | 2026-11-11 23:13:54 (GMT+7) |
+| 1712 | `163.172.110.103` | 0% | 0 | Data Center / Hosting | Scaleway SAS | ONLINE | France | Île-de-France | Paris | AS12876 Scaleway SAS | Tidak | 2026-10-28 15:54:44 (GMT+7) |
+| 1713 | `163.192.122.9` | 100% | 72 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (us-chicago-1) | United States | Illinois | Chicago | AS31898 Oracle Corporation | Tidak | 2026-11-30 04:36:15 (GMT+7) |
+| 1714 | `163.223.210.8` | 100% | 251 | Residential / ISP | EZ TECHNOLOGY COMPANY LIMITED | Anh Dao Phuc Technology Company Limited | Vietnam | Hanoi | Hanoi | AS150895 EZ TECHNOLOGY COMPANY LIMITED | Tidak | 2026-10-14 14:10:22 (GMT+7) |
+| 1715 | `163.227.146.38` | 57% | 40 | Residential / ISP | PT EXA TELEKOMUNIKASI NUSANTARA | Indonesia Network Information Center | Indonesia | West Java | Cianjur | AS153820 PT EXA TELEKOMUNIKASI NUSANTARA | Ya | 2026-11-06 06:35:26 (GMT+7) |
+| 1716 | `163.227.224.242` | 0% | 0 | Data Center / Hosting | CV AGUNG CAHYADI TRIGUNA | Indonesia Network Information Center | Indonesia | East Java | Surabaya | AS136445 CV AGUNG CAHYADI TRIGUNA | Tidak | 2026-11-30 17:07:26 (GMT+7) |
+| 1717 | `163.227.250.12` | 20% | 13 | Residential / ISP | PT Media Central Access | PT Media Central Access | Indonesia | West Java | Cikampek | AS153889 PT Media Central Access | Tidak | 2026-10-31 11:55:41 (GMT+7) |
+| 1718 | `164.52.195.81` | 0% | 0 | Residential / ISP | E2E Networks Limited | E2E Networks Limited | India | Uttar Pradesh | Noida | AS132420 E2E NETWORKS | Tidak | 2026-10-28 15:37:47 (GMT+7) |
+| 1719 | `164.90.201.255` | 22% | 9 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Ya | 2026-12-03 00:13:52 (GMT+7) |
+| 1720 | `164.152.167.161` | 3% | 1 | Data Center / Hosting | Leaseweb Singapore Pte. Ltd. | 365 Group LLC | Singapore | North East | Singapore | AS59253 LEASEWEB SINGAPORE PTE. LTD. | Tidak | 2026-10-31 14:10:00 (GMT+7) |
+| 1721 | `164.163.155.206` | 4% | 1 | Residential / ISP | VS INTERNET | VS INTERNET | Brazil | Minas Gerais | Itabirito | AS265956 VS INTERNET | Tidak | 2026-11-22 19:56:52 (GMT+7) |
+| 1722 | `165.50.72.219` | 3% | 1 | Residential / ISP | Orange Tunisie | - | Tunisia | Ariana Governorate | Sukrah | AS37492 Orange Tunisie | Tidak | 2026-12-02 17:18:32 (GMT+7) |
+| 1723 | `165.99.163.102` | 57% | 52 | Residential / ISP | PT DINAMIKA TEKNOLOGI NUSA | Indonesia Network Information Center | Indonesia | Banten | South Tangerang | AS153936 PT DINAMIKA TEKNOLOGI NUSA | Tidak | 2026-11-20 21:27:14 (GMT+7) |
+| 1724 | `165.154.20.187` | 100% | 130 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | Hong Kong | Kowloon | Hong Kong | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ya | 2026-11-07 19:18:10 (GMT+7) |
+| 1725 | `165.154.120.223` | 100% | 1,194 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | Thailand | Bangkok | Bangkok | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 12:08:04 (GMT+7) |
+| 1726 | `165.154.162.73` | 100% | 191 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ya | 2026-11-04 01:02:35 (GMT+7) |
+| 1727 | `165.154.163.113` | 100% | 1,225 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-28 02:21:34 (GMT+7) |
+| 1728 | `165.154.172.37` | 100% | 1,628 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-27 23:49:32 (GMT+7) |
+| 1729 | `165.154.172.88` | 100% | 1,356 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-28 07:39:39 (GMT+7) |
+| 1730 | `165.154.172.200` | 100% | 1,391 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-26 16:07:07 (GMT+7) |
+| 1731 | `165.154.173.141` | 100% | 1,579 | Data Center / Hosting | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Ucloud Information Technology (hk) Limited | United States | California | Los Angeles | AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | Tidak | 2026-11-28 12:29:43 (GMT+7) |
+| 1732 | `165.154.199.57` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-11-27 01:37:16 (GMT+7) |
+| 1733 | `165.154.199.183` | 0% | 1 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-11-06 16:41:19 (GMT+7) |
+| 1734 | `165.154.205.203` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-10-16 12:51:28 (GMT+7) |
+| 1735 | `165.154.236.126` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-10-14 18:47:44 (GMT+7) |
+| 1736 | `165.154.236.145` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-11-14 19:14:15 (GMT+7) |
+| 1737 | `165.154.236.195` | 0% | 0 | Data Center / Hosting | Scloud Pte Ltd | Scloud Pte Ltd | Singapore | North West | Singapore | AS142002 Scloud Pte Ltd | Tidak | 2026-10-14 18:39:27 (GMT+7) |
+| 1738 | `165.225.67.53` | 36% | 9 | Data Center / Hosting | Zscaler Switzerland GmbH | ZSCALER, INC. | Switzerland | Zurich | Zurich | AS62044 Zscaler Switzerland GmbH | Tidak | 2026-12-03 00:10:36 (GMT+7) |
+| 1739 | `165.227.84.14` | 100% | 842 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United States | New Jersey | North Bergen | AS14061 DigitalOcean, LLC | Tidak | 2026-10-23 15:52:27 (GMT+7) |
+| 1740 | `167.71.75.206` | 100% | 68 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | The Netherlands | North Holland | Amsterdam | AS14061 DigitalOcean, LLC | Tidak | 2026-10-13 12:46:26 (GMT+7) |
+| 1741 | `167.71.81.114` | 100% | 1,420 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-03 17:34:48 (GMT+7) |
 | 1742 | `167.71.175.236` | 100% | 1,686 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-26 15:34:07 (GMT+7) |
 | 1743 | `167.88.173.161` | 100% | 390 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | Singapore | North West | Singapore | AS14956 RouterHosting LLC | Tidak | 2026-10-25 18:34:39 (GMT+7) |
 | 1744 | `167.99.8.113` | 69% | 30 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | North Bergen | AS14061 DigitalOcean, LLC | Ya | 2026-12-03 00:13:52 (GMT+7) |
