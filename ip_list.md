@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 6215 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-14 05:29:55 (GMT+7)
+- **Total IP Terverifikasi**: 6216 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-14 06:33:39 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,14 +19,14 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 1695 | 27.3% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 1623 | 26.1% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1250 | 20.1% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1251 | 20.1% | Tidak ada catatan laporan serangan aktif |
 
 *Total akumulasi laporan insiden keamanan global yang tercatat: **819,919 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 4112 | 66.2% |
+| **Residential / ISP** | 4113 | 66.2% |
 | **Data Center / Hosting** | 2036 | 32.8% |
 | **Mobile / Cellular** | 67 | 1.1% |
 
@@ -6140,135 +6140,136 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 6084 | `2408:8207:5434:7440:ec03:a274:316b:cf6c` | 4% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-13 20:35:57 (GMT+7) |
 | 6085 | `2408:8207:5436:86a0:2d16:f1e0:9054:d381` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-13 20:39:07 (GMT+7) |
 | 6086 | `2408:8207:5436:86a0:391b:ea53:ff92:7deb` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-14 00:05:39 (GMT+7) |
-| 6087 | `2408:8207:54:d210:9cee:8ad2:8fdf:1965` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 14:29:01 (GMT+7) |
-| 6088 | `2408:8207:6040:3800:7c1f:af31:2df7:160e` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 16:05:45 (GMT+7) |
-| 6089 | `2408:8207:6040:e500:d56:2d90:3b3e:9771` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-13 20:37:30 (GMT+7) |
-| 6090 | `2408:8207:6041:1fb0:5c7c:e4c2:7f8d:c8c1` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-28 02:44:42 (GMT+7) |
-| 6091 | `2408:8207:6041:9db0:e12b:2936:4a9a:4fe8` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:08:48 (GMT+7) |
-| 6092 | `2408:8207:6043:1020:49a8:7232:a88:5039` | 4% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 08:20:46 (GMT+7) |
-| 6093 | `2408:8207:6043:1020:95e9:aae3:9cdf:a66e` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 08:26:46 (GMT+7) |
-| 6094 | `2408:8207:6044:bc50:c99b:b728:8b5:5aad` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:12:48 (GMT+7) |
-| 6095 | `2408:8207:6045:da90:84:e693:1baa:e045` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 14:44:42 (GMT+7) |
-| 6096 | `2408:8207:6045:f780:fd19:cee6:ad21:a557` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-14 00:06:00 (GMT+7) |
-| 6097 | `2408:8207:6046:5140:71a7:7f7e:c9f7:c5d2` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:13:48 (GMT+7) |
-| 6098 | `2408:8207:6046:ef30:4075:97d:bd57:3653` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 14:45:16 (GMT+7) |
-| 6099 | `2408:8207:6046:ef30:88f9:f8b1:437e:8c7d` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 08:36:42 (GMT+7) |
-| 6100 | `2408:8207:6080:8fc0:1992:82bd:88e6:f624` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 16:02:54 (GMT+7) |
-| 6101 | `2408:8207:6082:a890:b8d8:f3a3:b9b9:c603` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 17:24:12 (GMT+7) |
-| 6102 | `2408:8207:6084:3210:a591:81f5:46e8:6b51` | 0% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 09:09:47 (GMT+7) |
-| 6103 | `2408:8207:6084:cf0:f04c:532c:8558:3a28` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:15:48 (GMT+7) |
-| 6104 | `2408:8207:6085:9c70:380a:9db6:7c39:6c6a` | 0% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 08:34:01 (GMT+7) |
-| 6105 | `240a:61:61d0:daf9:927a:daff:fe07:7ac3` | 0% | 0 | Mobile / Cellular | NTT DOCOMO, INC. | NTTDoCoMo | Japan | Osaka | Minamimorimachi | AS9605 NTT DOCOMO, INC. | Tidak | 2026-12-01 18:13:44 (GMT+7) |
-| 6106 | `2600:1900:0:4001::` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
-| 6107 | `2600:1900:0:4001::101` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
-| 6108 | `2600:1900:0:4001::1900` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
-| 6109 | `2600:1900:0:4001::201` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
-| 6110 | `2600:1900:0:4001::301` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
-| 6111 | `2600:1900:0:4001::601` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
-| 6112 | `2600:1900:0:4001::800` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
-| 6113 | `2600:1900:0:4003::` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
-| 6114 | `2600:1900:0:4003::101` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
-| 6115 | `2600:1900:0:4003::1201` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
-| 6116 | `2600:1900:0:4003::1300` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
-| 6117 | `2600:1900:0:4003::1400` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
-| 6118 | `2600:1900:0:4003::1501` | 0% | 4 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
-| 6119 | `2600:1900:0:4003::1700` | 0% | 5 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
-| 6120 | `2600:1900:0:4003::1a00` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
-| 6121 | `2600:1900:0:4003::1b00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:37:40 (GMT+7) |
-| 6122 | `2600:1900:0:4003::1d01` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
-| 6123 | `2600:1900:0:4003::800` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
-| 6124 | `2600:1900:0:4003::900` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
-| 6125 | `2600:1900:0:4003::901` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
-| 6126 | `2600:1900:0:4003::c01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:58:29 (GMT+7) |
-| 6127 | `2600:1900:0:4003::f00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
-| 6128 | `2600:1900:0:4004::1` | 0% | 4 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
-| 6129 | `2600:1900:0:4004::100` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:16:49 (GMT+7) |
-| 6130 | `2600:1900:0:4004::1001` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
-| 6131 | `2600:1900:0:4004::1301` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
-| 6132 | `2600:1900:0:4004::1400` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
-| 6133 | `2600:1900:0:4004::1500` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
-| 6134 | `2600:1900:0:4004::1600` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:37:40 (GMT+7) |
-| 6135 | `2600:1900:0:4004::1701` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
-| 6136 | `2600:1900:0:4004::1900` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:58:29 (GMT+7) |
-| 6137 | `2600:1900:0:4004::1a01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:47:53 (GMT+7) |
-| 6138 | `2600:1900:0:4004::1d00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
-| 6139 | `2600:1900:0:4004::1d01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:50:47 (GMT+7) |
-| 6140 | `2600:1900:0:4004::301` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:50:47 (GMT+7) |
-| 6141 | `2600:1900:0:4004::601` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
-| 6142 | `2600:1900:0:4004::901` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
-| 6143 | `2600:1900:0:4004::f00` | 0% | 4 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:50:47 (GMT+7) |
-| 6144 | `2600:1900:0:4005::100` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
-| 6145 | `2600:1900:0:4005::1401` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
-| 6146 | `2600:1900:0:4005::1800` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
-| 6147 | `2600:1900:0:4005::1a00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
-| 6148 | `2600:1900:0:4005::1a01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
-| 6149 | `2600:1900:0:4005::1b01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:37:40 (GMT+7) |
-| 6150 | `2600:1900:0:4005::1d00` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
-| 6151 | `2600:1900:0:4005::1e01` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
-| 6152 | `2600:1900:0:4005::1f01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
-| 6153 | `2600:1900:0:4005::500` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
-| 6154 | `2600:1900:0:4005::701` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:58:29 (GMT+7) |
-| 6155 | `2600:1900:0:4005::b00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
-| 6156 | `2600:1900:0:4005::b01` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:16:49 (GMT+7) |
-| 6157 | `2600:1900:0:4006::1001` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
-| 6158 | `2600:1900:0:4006::1300` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
-| 6159 | `2600:1900:0:4006::1601` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
-| 6160 | `2600:1900:0:4006::1901` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
-| 6161 | `2600:1900:0:4006::1b00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
-| 6162 | `2600:1900:0:4006::1b01` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:16:49 (GMT+7) |
-| 6163 | `2600:1900:0:4006::301` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
-| 6164 | `2600:1900:0:4006::501` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:47:53 (GMT+7) |
-| 6165 | `2600:1900:0:4006::600` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
-| 6166 | `2600:1900:0:4006::900` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
-| 6167 | `2600:1900:0:4006::a01` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
-| 6168 | `2600:1900:0:4006::c00` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
-| 6169 | `2600:1900:4120:ceed:0:429::` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west2) | United States | California | Los Angeles | AS396982 Google LLC | Tidak | 2026-10-14 14:10:22 (GMT+7) |
-| 6170 | `2600:1f14:175c:69c4:6f29::52` | 0% | 0 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-west-2) | United States | Oregon | Boardman | AS16509 Amazon.com, Inc. | Tidak | 2026-12-04 02:45:56 (GMT+7) |
-| 6171 | `2600:1f18:fde:7210:7752:a59:d2d6:2235` | 0% | 0 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-east-1) | United States | Virginia | Ashburn | AS14618 Amazon.com, Inc. | Tidak | 2026-10-27 12:31:20 (GMT+7) |
-| 6172 | `2600:1f18:fde:722c:3f09:77b1:26d9:20c` | 0% | 0 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-east-1) | United States | Virginia | Ashburn | AS14618 Amazon.com, Inc. | Tidak | 2026-11-02 10:58:53 (GMT+7) |
-| 6173 | `2600:3c03::2000:13ff:fe53:12c4` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | Linode | United States | New Jersey | Cedar Knolls | AS63949 Akamai Connected Cloud | Tidak | 2026-12-09 02:28:14 (GMT+7) |
-| 6174 | `2602:fa59:10:f1::1` | 100% | 119 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 6175 | `2602:fa59:2:bdc8::1` | 100% | 63 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-11-11 08:15:10 (GMT+7) |
-| 6176 | `2604:2d80:a509:9800:ac90:a8e6:5162:5d8` | 0% | 0 | Residential / ISP | Mediacom Communications Corp | Mediacom Communications Corp | United States | Indiana | Columbia City | AS30036 Mediacom Communications Corp | Tidak | 2026-12-04 13:08:56 (GMT+7) |
-| 6177 | `2604:2dc0:101:100::873` | 0% | 4 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | Virginia | Reston | AS16276 OVH SAS | Tidak | 2026-12-10 07:50:36 (GMT+7) |
-| 6178 | `2604:2dc0:303::4:0:164` | 0% | 7 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | New Jersey | Secaucus | AS16276 OVH SAS | Tidak | 2026-10-20 11:29:48 (GMT+7) |
-| 6179 | `2604:4300:a:30e:463d:e7f9:c8a6:d18b` | 100% | 38 | Data Center / Hosting | Nocix, LLC | Nocix, LLC | United States | Missouri | North Kansas City | AS33387 Nocix, LLC | Tidak | 2026-10-16 06:25:23 (GMT+7) |
-| 6180 | `2604:a00:101:a:216:3eff:fe2f:c698` | 100% | 99 | Data Center / Hosting | Interserver, Inc | Interserver, Inc | United States | New Jersey | Secaucus | AS19318 Interserver, Inc | Tidak | 2026-10-16 12:59:51 (GMT+7) |
-| 6181 | `2604:a880:2:d1:0:1:f6d5:f001` | 100% | 43 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | California | Santa Clara | AS14061 DigitalOcean, LLC | Tidak | 2026-12-10 13:20:07 (GMT+7) |
-| 6182 | `2604:a880:800:14:0:3:ce29:c000` | 0% | 0 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-08 11:05:19 (GMT+7) |
-| 6183 | `2604:a880:800:14:0:3:f8f5:c000` | 74% | 30 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-07 21:17:48 (GMT+7) |
-| 6184 | `2604:a880:800:14:0:3:fbc2:d000` | 38% | 10 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 06:47:25 (GMT+7) |
-| 6185 | `2604:a880:800:14:0:3:fbc3:9000` | 54% | 21 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 14:01:41 (GMT+7) |
-| 6186 | `2605:a140:2366:1229::1` | 34% | 5 | Data Center / Hosting | Contabo Inc. | Contabo Inc | United States | Missouri | St Louis | AS40021 Contabo Inc. | Tidak | 2026-11-04 22:03:11 (GMT+7) |
-| 6187 | `2a00:1911:1:d72f:dcf2:9e1c:722b:2a8b` | 0% | 0 | Residential / ISP | Layer7 Networks GmbH | Layer7 Networks GmbH | Germany | Hesse | Gelnhausen | AS35042 Layer7 Networks GmbH | Tidak | 2026-12-02 09:28:56 (GMT+7) |
-| 6188 | `2a01:4f8:2240:1428::a011` | 0% | 1 | Data Center / Hosting | Hetzner Online GmbH | - | Germany | Saxony | Falkenstein | AS24940 Hetzner Online GmbH | Tidak | 2026-11-01 06:41:50 (GMT+7) |
-| 6189 | `2a01:7e03::2000:c5ff:fec3:f6d3` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | ACC Lax3 | United States | California | Los Angeles | AS63949 Akamai Connected Cloud | Tidak | 2026-12-13 06:01:10 (GMT+7) |
-| 6190 | `2a01:ecc0:200:47e::2` | 44% | 10 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-12-13 20:38:03 (GMT+7) |
-| 6191 | `2a01:ecc0:200:82f::2` | 1% | 1 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 6192 | `2a02:27af:8000::1d29` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:09:13 (GMT+7) |
-| 6193 | `2a02:27af:8000::1e39` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:31:13 (GMT+7) |
-| 6194 | `2a02:27af:8000::1e41` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:58:13 (GMT+7) |
-| 6195 | `2a02:27af:8000::1e51` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:33:14 (GMT+7) |
-| 6196 | `2a02:c202:2358:8670::1` | 10% | 4 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | Germany | Baden-Wurttemberg | Karlsruhe | AS51167 Contabo GmbH | Tidak | 2026-11-24 06:32:22 (GMT+7) |
-| 6197 | `2a02:c207:2360:6375::1` | 23% | 3 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | France | Grand Est | Lauterbourg | AS51167 Contabo GmbH | Tidak | 2026-10-31 14:10:00 (GMT+7) |
-| 6198 | `2a09:bac1:31a0::3cf:23` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-11-24 02:19:15 (GMT+7) |
-| 6199 | `2a0a:20c0:f001:307::4` | 100% | 150 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-19 07:30:01 (GMT+7) |
-| 6200 | `2a0a:20c0:f001:308::4` | 100% | 330 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-30 19:35:28 (GMT+7) |
-| 6201 | `2a0a:20c0:f001:3609:ae1f:6bff:fec9:6030` | 100% | 200 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-20 11:29:48 (GMT+7) |
-| 6202 | `2a0a:9300:1:1867::1` | 14% | 2 | Data Center / Hosting | Ihor Hosting LTD | I-servers LTD | Finland | Uusimaa | Helsinki | AS207569 IHOR HOSTING LTD | Tidak | 2026-12-08 21:52:44 (GMT+7) |
-| 6203 | `2a0f:ca80:b00b:80cc::5` | 0% | 0 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-10-31 11:47:52 (GMT+7) |
-| 6204 | `2a0f:ca80:b00b:c08a::5` | 100% | 113 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-12-09 23:15:28 (GMT+7) |
-| 6205 | `2a10:3c0:100:0:1:36:0:5` | 71% | 94 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | United States | Illinois | Chicago | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-11-04 22:50:47 (GMT+7) |
-| 6206 | `2a10:3c0:101:0:1:15:0:5` | 81% | 104 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | The Netherlands | North Holland | Amsterdam | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-10-27 05:23:28 (GMT+7) |
-| 6207 | `2a10:3c0:4:2:1:32:0:5` | 92% | 106 | Residential / ISP | Zenlayer Inc | ICG ZEN LAX | United States | California | Los Angeles | AS21859 Zenlayer Inc | Tidak | 2026-10-23 23:52:52 (GMT+7) |
-| 6208 | `2a10:3c0:5:0:1:24:0:5` | 86% | 100 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 21:48:19 (GMT+7) |
-| 6209 | `2a10:3c0:5:1:1:7:0:5` | 72% | 121 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 07:16:53 (GMT+7) |
-| 6210 | `2a11:6100:0:126d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-17 04:01:10 (GMT+7) |
-| 6211 | `2a11:6100:0:147d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-16 12:51:28 (GMT+7) |
-| 6212 | `2a11:6100:0:1555::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 00:27:19 (GMT+7) |
-| 6213 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
-| 6214 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
-| 6215 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 6087 | `2408:8207:5436:86a0:ad90:aacd:a684:ea96` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-14 06:33:39 (GMT+7) |
+| 6088 | `2408:8207:54:d210:9cee:8ad2:8fdf:1965` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 14:29:01 (GMT+7) |
+| 6089 | `2408:8207:6040:3800:7c1f:af31:2df7:160e` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 16:05:45 (GMT+7) |
+| 6090 | `2408:8207:6040:e500:d56:2d90:3b3e:9771` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-13 20:37:30 (GMT+7) |
+| 6091 | `2408:8207:6041:1fb0:5c7c:e4c2:7f8d:c8c1` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-28 02:44:42 (GMT+7) |
+| 6092 | `2408:8207:6041:9db0:e12b:2936:4a9a:4fe8` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:08:48 (GMT+7) |
+| 6093 | `2408:8207:6043:1020:49a8:7232:a88:5039` | 4% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 08:20:46 (GMT+7) |
+| 6094 | `2408:8207:6043:1020:95e9:aae3:9cdf:a66e` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 08:26:46 (GMT+7) |
+| 6095 | `2408:8207:6044:bc50:c99b:b728:8b5:5aad` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:12:48 (GMT+7) |
+| 6096 | `2408:8207:6045:da90:84:e693:1baa:e045` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 14:44:42 (GMT+7) |
+| 6097 | `2408:8207:6045:f780:fd19:cee6:ad21:a557` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-14 00:06:00 (GMT+7) |
+| 6098 | `2408:8207:6046:5140:71a7:7f7e:c9f7:c5d2` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:13:48 (GMT+7) |
+| 6099 | `2408:8207:6046:ef30:4075:97d:bd57:3653` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 14:45:16 (GMT+7) |
+| 6100 | `2408:8207:6046:ef30:88f9:f8b1:437e:8c7d` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 08:36:42 (GMT+7) |
+| 6101 | `2408:8207:6080:8fc0:1992:82bd:88e6:f624` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 16:02:54 (GMT+7) |
+| 6102 | `2408:8207:6082:a890:b8d8:f3a3:b9b9:c603` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 17:24:12 (GMT+7) |
+| 6103 | `2408:8207:6084:3210:a591:81f5:46e8:6b51` | 0% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 09:09:47 (GMT+7) |
+| 6104 | `2408:8207:6084:cf0:f04c:532c:8558:3a28` | 0% | 0 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-11-16 10:15:48 (GMT+7) |
+| 6105 | `2408:8207:6085:9c70:380a:9db6:7c39:6c6a` | 0% | 1 | Residential / ISP | China Unicom | - | China | Beijing | Beijing | AS4808 China Unicom Beijing Province Network | Tidak | 2026-12-08 08:34:01 (GMT+7) |
+| 6106 | `240a:61:61d0:daf9:927a:daff:fe07:7ac3` | 0% | 0 | Mobile / Cellular | NTT DOCOMO, INC. | NTTDoCoMo | Japan | Osaka | Minamimorimachi | AS9605 NTT DOCOMO, INC. | Tidak | 2026-12-01 18:13:44 (GMT+7) |
+| 6107 | `2600:1900:0:4001::` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
+| 6108 | `2600:1900:0:4001::101` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
+| 6109 | `2600:1900:0:4001::1900` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
+| 6110 | `2600:1900:0:4001::201` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
+| 6111 | `2600:1900:0:4001::301` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
+| 6112 | `2600:1900:0:4001::601` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
+| 6113 | `2600:1900:0:4001::800` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
+| 6114 | `2600:1900:0:4003::` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
+| 6115 | `2600:1900:0:4003::101` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
+| 6116 | `2600:1900:0:4003::1201` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
+| 6117 | `2600:1900:0:4003::1300` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
+| 6118 | `2600:1900:0:4003::1400` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
+| 6119 | `2600:1900:0:4003::1501` | 0% | 4 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
+| 6120 | `2600:1900:0:4003::1700` | 0% | 5 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
+| 6121 | `2600:1900:0:4003::1a00` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
+| 6122 | `2600:1900:0:4003::1b00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:37:40 (GMT+7) |
+| 6123 | `2600:1900:0:4003::1d01` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
+| 6124 | `2600:1900:0:4003::800` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
+| 6125 | `2600:1900:0:4003::900` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
+| 6126 | `2600:1900:0:4003::901` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
+| 6127 | `2600:1900:0:4003::c01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:58:29 (GMT+7) |
+| 6128 | `2600:1900:0:4003::f00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
+| 6129 | `2600:1900:0:4004::1` | 0% | 4 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
+| 6130 | `2600:1900:0:4004::100` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:16:49 (GMT+7) |
+| 6131 | `2600:1900:0:4004::1001` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
+| 6132 | `2600:1900:0:4004::1301` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
+| 6133 | `2600:1900:0:4004::1400` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
+| 6134 | `2600:1900:0:4004::1500` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
+| 6135 | `2600:1900:0:4004::1600` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:37:40 (GMT+7) |
+| 6136 | `2600:1900:0:4004::1701` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
+| 6137 | `2600:1900:0:4004::1900` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:58:29 (GMT+7) |
+| 6138 | `2600:1900:0:4004::1a01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:47:53 (GMT+7) |
+| 6139 | `2600:1900:0:4004::1d00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
+| 6140 | `2600:1900:0:4004::1d01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:50:47 (GMT+7) |
+| 6141 | `2600:1900:0:4004::301` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:50:47 (GMT+7) |
+| 6142 | `2600:1900:0:4004::601` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
+| 6143 | `2600:1900:0:4004::901` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:10:40 (GMT+7) |
+| 6144 | `2600:1900:0:4004::f00` | 0% | 4 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:50:47 (GMT+7) |
+| 6145 | `2600:1900:0:4005::100` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
+| 6146 | `2600:1900:0:4005::1401` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
+| 6147 | `2600:1900:0:4005::1800` | 0% | 3 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
+| 6148 | `2600:1900:0:4005::1a00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
+| 6149 | `2600:1900:0:4005::1a01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
+| 6150 | `2600:1900:0:4005::1b01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:37:40 (GMT+7) |
+| 6151 | `2600:1900:0:4005::1d00` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
+| 6152 | `2600:1900:0:4005::1e01` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
+| 6153 | `2600:1900:0:4005::1f01` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
+| 6154 | `2600:1900:0:4005::500` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:14:08 (GMT+7) |
+| 6155 | `2600:1900:0:4005::701` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:58:29 (GMT+7) |
+| 6156 | `2600:1900:0:4005::b00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
+| 6157 | `2600:1900:0:4005::b01` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:16:49 (GMT+7) |
+| 6158 | `2600:1900:0:4006::1001` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:22:43 (GMT+7) |
+| 6159 | `2600:1900:0:4006::1300` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:41:32 (GMT+7) |
+| 6160 | `2600:1900:0:4006::1601` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 20:41:18 (GMT+7) |
+| 6161 | `2600:1900:0:4006::1901` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:53:25 (GMT+7) |
+| 6162 | `2600:1900:0:4006::1b00` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:16:24 (GMT+7) |
+| 6163 | `2600:1900:0:4006::1b01` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:16:49 (GMT+7) |
+| 6164 | `2600:1900:0:4006::301` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
+| 6165 | `2600:1900:0:4006::501` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:47:53 (GMT+7) |
+| 6166 | `2600:1900:0:4006::600` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:01:25 (GMT+7) |
+| 6167 | `2600:1900:0:4006::900` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:20:19 (GMT+7) |
+| 6168 | `2600:1900:0:4006::a01` | 0% | 2 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 19:04:32 (GMT+7) |
+| 6169 | `2600:1900:0:4006::c00` | 0% | 1 | Data Center / Hosting | Google LLC | Google Cloud (us-west1) | United States | Oregon | The Dalles | AS396982 Google LLC | Tidak | 2026-11-01 18:12:29 (GMT+7) |
+| 6170 | `2600:1900:4120:ceed:0:429::` | 0% | 0 | Data Center / Hosting | Google LLC | Google Cloud (us-west2) | United States | California | Los Angeles | AS396982 Google LLC | Tidak | 2026-10-14 14:10:22 (GMT+7) |
+| 6171 | `2600:1f14:175c:69c4:6f29::52` | 0% | 0 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-west-2) | United States | Oregon | Boardman | AS16509 Amazon.com, Inc. | Tidak | 2026-12-04 02:45:56 (GMT+7) |
+| 6172 | `2600:1f18:fde:7210:7752:a59:d2d6:2235` | 0% | 0 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-east-1) | United States | Virginia | Ashburn | AS14618 Amazon.com, Inc. | Tidak | 2026-10-27 12:31:20 (GMT+7) |
+| 6173 | `2600:1f18:fde:722c:3f09:77b1:26d9:20c` | 0% | 0 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (us-east-1) | United States | Virginia | Ashburn | AS14618 Amazon.com, Inc. | Tidak | 2026-11-02 10:58:53 (GMT+7) |
+| 6174 | `2600:3c03::2000:13ff:fe53:12c4` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | Linode | United States | New Jersey | Cedar Knolls | AS63949 Akamai Connected Cloud | Tidak | 2026-12-09 02:28:14 (GMT+7) |
+| 6175 | `2602:fa59:10:f1::1` | 100% | 119 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 6176 | `2602:fa59:2:bdc8::1` | 100% | 63 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-11-11 08:15:10 (GMT+7) |
+| 6177 | `2604:2d80:a509:9800:ac90:a8e6:5162:5d8` | 0% | 0 | Residential / ISP | Mediacom Communications Corp | Mediacom Communications Corp | United States | Indiana | Columbia City | AS30036 Mediacom Communications Corp | Tidak | 2026-12-04 13:08:56 (GMT+7) |
+| 6178 | `2604:2dc0:101:100::873` | 0% | 4 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | Virginia | Reston | AS16276 OVH SAS | Tidak | 2026-12-10 07:50:36 (GMT+7) |
+| 6179 | `2604:2dc0:303::4:0:164` | 0% | 7 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | New Jersey | Secaucus | AS16276 OVH SAS | Tidak | 2026-10-20 11:29:48 (GMT+7) |
+| 6180 | `2604:4300:a:30e:463d:e7f9:c8a6:d18b` | 100% | 38 | Data Center / Hosting | Nocix, LLC | Nocix, LLC | United States | Missouri | North Kansas City | AS33387 Nocix, LLC | Tidak | 2026-10-16 06:25:23 (GMT+7) |
+| 6181 | `2604:a00:101:a:216:3eff:fe2f:c698` | 100% | 99 | Data Center / Hosting | Interserver, Inc | Interserver, Inc | United States | New Jersey | Secaucus | AS19318 Interserver, Inc | Tidak | 2026-10-16 12:59:51 (GMT+7) |
+| 6182 | `2604:a880:2:d1:0:1:f6d5:f001` | 100% | 43 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | California | Santa Clara | AS14061 DigitalOcean, LLC | Tidak | 2026-12-10 13:20:07 (GMT+7) |
+| 6183 | `2604:a880:800:14:0:3:ce29:c000` | 0% | 0 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-08 11:05:19 (GMT+7) |
+| 6184 | `2604:a880:800:14:0:3:f8f5:c000` | 74% | 30 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-07 21:17:48 (GMT+7) |
+| 6185 | `2604:a880:800:14:0:3:fbc2:d000` | 38% | 10 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 06:47:25 (GMT+7) |
+| 6186 | `2604:a880:800:14:0:3:fbc3:9000` | 54% | 21 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 14:01:41 (GMT+7) |
+| 6187 | `2605:a140:2366:1229::1` | 34% | 5 | Data Center / Hosting | Contabo Inc. | Contabo Inc | United States | Missouri | St Louis | AS40021 Contabo Inc. | Tidak | 2026-11-04 22:03:11 (GMT+7) |
+| 6188 | `2a00:1911:1:d72f:dcf2:9e1c:722b:2a8b` | 0% | 0 | Residential / ISP | Layer7 Networks GmbH | Layer7 Networks GmbH | Germany | Hesse | Gelnhausen | AS35042 Layer7 Networks GmbH | Tidak | 2026-12-02 09:28:56 (GMT+7) |
+| 6189 | `2a01:4f8:2240:1428::a011` | 0% | 1 | Data Center / Hosting | Hetzner Online GmbH | - | Germany | Saxony | Falkenstein | AS24940 Hetzner Online GmbH | Tidak | 2026-11-01 06:41:50 (GMT+7) |
+| 6190 | `2a01:7e03::2000:c5ff:fec3:f6d3` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | ACC Lax3 | United States | California | Los Angeles | AS63949 Akamai Connected Cloud | Tidak | 2026-12-13 06:01:10 (GMT+7) |
+| 6191 | `2a01:ecc0:200:47e::2` | 44% | 10 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-12-13 20:38:03 (GMT+7) |
+| 6192 | `2a01:ecc0:200:82f::2` | 1% | 1 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 6193 | `2a02:27af:8000::1d29` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:09:13 (GMT+7) |
+| 6194 | `2a02:27af:8000::1e39` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:31:13 (GMT+7) |
+| 6195 | `2a02:27af:8000::1e41` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:58:13 (GMT+7) |
+| 6196 | `2a02:27af:8000::1e51` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:33:14 (GMT+7) |
+| 6197 | `2a02:c202:2358:8670::1` | 10% | 4 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | Germany | Baden-Wurttemberg | Karlsruhe | AS51167 Contabo GmbH | Tidak | 2026-11-24 06:32:22 (GMT+7) |
+| 6198 | `2a02:c207:2360:6375::1` | 23% | 3 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | France | Grand Est | Lauterbourg | AS51167 Contabo GmbH | Tidak | 2026-10-31 14:10:00 (GMT+7) |
+| 6199 | `2a09:bac1:31a0::3cf:23` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-11-24 02:19:15 (GMT+7) |
+| 6200 | `2a0a:20c0:f001:307::4` | 100% | 150 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-19 07:30:01 (GMT+7) |
+| 6201 | `2a0a:20c0:f001:308::4` | 100% | 330 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-30 19:35:28 (GMT+7) |
+| 6202 | `2a0a:20c0:f001:3609:ae1f:6bff:fec9:6030` | 100% | 200 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-20 11:29:48 (GMT+7) |
+| 6203 | `2a0a:9300:1:1867::1` | 14% | 2 | Data Center / Hosting | Ihor Hosting LTD | I-servers LTD | Finland | Uusimaa | Helsinki | AS207569 IHOR HOSTING LTD | Tidak | 2026-12-08 21:52:44 (GMT+7) |
+| 6204 | `2a0f:ca80:b00b:80cc::5` | 0% | 0 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-10-31 11:47:52 (GMT+7) |
+| 6205 | `2a0f:ca80:b00b:c08a::5` | 100% | 113 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-12-09 23:15:28 (GMT+7) |
+| 6206 | `2a10:3c0:100:0:1:36:0:5` | 71% | 94 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | United States | Illinois | Chicago | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-11-04 22:50:47 (GMT+7) |
+| 6207 | `2a10:3c0:101:0:1:15:0:5` | 81% | 104 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | The Netherlands | North Holland | Amsterdam | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-10-27 05:23:28 (GMT+7) |
+| 6208 | `2a10:3c0:4:2:1:32:0:5` | 92% | 106 | Residential / ISP | Zenlayer Inc | ICG ZEN LAX | United States | California | Los Angeles | AS21859 Zenlayer Inc | Tidak | 2026-10-23 23:52:52 (GMT+7) |
+| 6209 | `2a10:3c0:5:0:1:24:0:5` | 86% | 100 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 21:48:19 (GMT+7) |
+| 6210 | `2a10:3c0:5:1:1:7:0:5` | 72% | 121 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 07:16:53 (GMT+7) |
+| 6211 | `2a11:6100:0:126d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-17 04:01:10 (GMT+7) |
+| 6212 | `2a11:6100:0:147d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-16 12:51:28 (GMT+7) |
+| 6213 | `2a11:6100:0:1555::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 00:27:19 (GMT+7) |
+| 6214 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
+| 6215 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
+| 6216 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
 
 ---
 
