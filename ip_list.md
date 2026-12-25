@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7537 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 19:14:10 (GMT+7)
+- **Total IP Terverifikasi**: 7540 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 20:24:13 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,14 +19,14 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 1920 | 25.5% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2067 | 27.4% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1612 | 21.4% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1615 | 21.4% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **899,354 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **899,381 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 5016 | 66.6% |
+| **Residential / ISP** | 5019 | 66.6% |
 | **Data Center / Hosting** | 2419 | 32.1% |
 | **Mobile / Cellular** | 102 | 1.4% |
 
@@ -35,7 +35,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :-: | :--- | :--- | :--- |
 | 1 | Indonesia | 1844 | 24.5% |
 | 2 | United States | 982 | 13.0% |
-| 3 | Singapore | 384 | 5.1% |
+| 3 | Singapore | 386 | 5.1% |
 | 4 | Germany | 257 | 3.4% |
 | 5 | The Netherlands | 251 | 3.3% |
 
@@ -43,7 +43,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Peringkat | ISP / Organisasi Jaringan | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
 | 1 | Google LLC | 549 | 7.3% |
-| 2 | PT. TELKOM INDONESIA | 147 | 2.0% |
+| 2 | PT. TELKOM INDONESIA | 147 | 1.9% |
 | 3 | DigitalOcean, LLC | 107 | 1.4% |
 | 4 | China Unicom Beijing Province Network | 99 | 1.3% |
 | 5 | TOT Public Company Limited | 98 | 1.3% |
@@ -7591,6 +7591,9 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7535 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
 | 7536 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
 | 7537 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 7538 | `172.71.98.117` | 0% | 13 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Netherlands | North Holland | Amsterdam | AS13335 Cloudflare, Inc. | Ya | 2026-12-25 20:22:43 (GMT+7) |
+| 7539 | `162.158.162.11` | 0% | 10 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Singapore | North West | Singapore | AS13335 Cloudflare, Inc. | Ya | 2026-12-25 20:23:28 (GMT+7) |
+| 7540 | `172.69.176.167` | 0% | 4 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Singapore | North West | Singapore | AS13335 Cloudflare, Inc. | Ya | 2026-12-25 20:23:44 (GMT+7) |
 
 ---
 
