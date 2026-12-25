@@ -7,7 +7,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
 - **Total IP Terverifikasi**: 7487 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 14:26:47 (GMT+7)
+- **Waktu Pembaruan Terakhir**: 2026-12-25 14:32:28 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -407,7 +407,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 351 | `23.191.200.55` | 100% | 53 | Data Center / Hosting | Unredacted Inc | Unredacted Inc | United States | Delaware | Bear | AS401401 Unredacted Inc | Ya | 2026-11-02 16:03:33 (GMT+7) |
 | 352 | `23.191.200.69` | 62% | 37 | Data Center / Hosting | Unredacted Inc | Unredacted Inc | United States | Delaware | Bear | AS401401 Unredacted Inc | Ya | 2026-11-05 04:33:13 (GMT+7) |
 | 353 | `23.191.200.72` | 91% | 50 | Data Center / Hosting | Unredacted Inc | Unredacted Inc | United States | Delaware | Bear | AS401401 Unredacted Inc | Ya | 2026-11-03 23:30:34 (GMT+7) |
-| 354 | `23.230.52.119` | 73% | 52 | Data Center / Hosting | ColoCenter b.v. | EGIHosting | United States | California | Santa Clara | AS58291 ColoCenter b.v. | Ya | 2026-12-25 07:56:19 (GMT+7) |
+| 354 | `23.230.52.119` | 73% | 52 | Data Center / Hosting | ColoCenter b.v. | EGIHosting | United States | California | Santa Clara | AS58291 ColoCenter b.v. | Ya | 2026-12-25 05:31:43 (GMT+7) |
 | 355 | `23.234.101.155` | 21% | 28 | Data Center / Hosting | tzulo, inc. | Sachin Lari | United States | New York | New York | AS11878 tzulo, inc. | Ya | 2026-12-09 00:49:11 (GMT+7) |
 | 356 | `23.248.169.6` | 35% | 20 | Data Center / Hosting | Zenlayer Inc | ZENLA-1 | Indonesia | Jakarta | Jakarta | AS21859 Zenlayer Inc | Ya | 2026-11-22 02:01:36 (GMT+7) |
 | 357 | `23.251.146.115` | 100% | 1,294 | Data Center / Hosting | Google LLC | Google Cloud (us-central1) | United States | Iowa | Council Bluffs | AS396982 Google LLC | Tidak | 2026-10-28 00:49:55 (GMT+7) |
@@ -1298,7 +1298,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1242 | `45.130.84.6` | 17% | 3 | Residential / ISP | PVDataNet AB | - | United Kingdom | England | London | AS42201 PVDataNet AB | Ya | 2026-11-22 06:25:40 (GMT+7) |
 | 1243 | `45.130.84.8` | 2% | 1 | Residential / ISP | PVDataNet AB | - | United Kingdom | England | London | AS42201 PVDataNet AB | Ya | 2026-11-22 06:19:40 (GMT+7) |
 | 1244 | `45.130.84.10` | 10% | 2 | Residential / ISP | PVDataNet AB | - | United Kingdom | England | London | AS42201 PVDataNet AB | Ya | 2026-11-22 06:24:40 (GMT+7) |
-| 1245 | `45.133.176.46` | 44% | 20 | Residential / ISP | Zenlayer Inc | - | Taiwan | Taipei City | Taipei | AS21859 Zenlayer Inc | Ya | 2026-12-25 07:56:19 (GMT+7) |
+| 1245 | `45.133.176.46` | 44% | 20 | Residential / ISP | Zenlayer Inc | - | Taiwan | Taipei City | Taipei | AS21859 Zenlayer Inc | Ya | 2026-12-25 05:15:05 (GMT+7) |
 | 1246 | `45.133.176.88` | 27% | 17 | Residential / ISP | Zenlayer Inc | - | Taiwan | Taipei City | Taipei | AS21859 Zenlayer Inc | Ya | 2026-12-15 15:31:19 (GMT+7) |
 | 1247 | `45.134.79.47` | 0% | 0 | Data Center / Hosting | HostRoyale Technologies Pvt Ltd | - | France | New Aquitaine | Bordeaux | AS39486 HostRoyale Technologies Pvt Ltd | Ya | 2026-10-28 15:23:45 (GMT+7) |
 | 1248 | `45.135.194.92` | 100% | 121 | Data Center / Hosting | Pfcloud UG (haftungsbeschrankt) | Pfcloud UG | Germany | Hesse | Langen | AS51396 Pfcloud UG | Tidak | 2026-11-19 02:49:40 (GMT+7) |
@@ -1554,7 +1554,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1498 | `46.151.182.93` | 100% | 526 | Data Center / Hosting | Netiface LLC | Ghosty Networks LLC | Germany | Hesse | Frankfurt am Main | AS36680 Netiface LLC | Tidak | 2026-10-14 14:10:22 (GMT+7) |
 | 1499 | `46.160.89.114` | 39% | 10 | Residential / ISP | Maxnet LLC | Maxnet LLC | Ukraine | Kharkiv Oblast | Kharkiv | AS34700 MAXNET TELECOM, LTD | Tidak | 2026-12-23 07:03:23 (GMT+7) |
 | 1500 | `46.165.209.108` | 0% | 0 | Data Center / Hosting | LeaseWeb DE | Leaseweb Deutschland GmbH | Germany | Hesse | Frankfurt am Main | AS28753 Leaseweb Deutschland GmbH | Tidak | 2026-10-28 15:23:45 (GMT+7) |
-| 1501 | `46.173.163.218` | 21% | 14 | Residential / ISP | PPP BEREZHANY | Galitski Telekommunications LTD | Ukraine | Ternopil Oblast | Terebovlia | AS49183 "Galichina Telekommunication" LTD | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 1501 | `46.173.163.218` | 21% | 14 | Residential / ISP | PPP BEREZHANY | Galitski Telekommunications LTD | Ukraine | Ternopil Oblast | Terebovlia | AS49183 "Galichina Telekommunication" LTD | Tidak | 2026-12-25 11:50:44 (GMT+7) |
 | 1502 | `46.197.149.15` | 27% | 6 | Residential / ISP | Turksat Internet Services | Turksat Services | Turkey | Ankara | Ankara | AS47524 Turksat Uydu Haberlesme Kablo TV ve Isletme A.S. | Tidak | 2026-12-14 19:54:47 (GMT+7) |
 | 1503 | `46.203.154.213` | 0% | 0 | Residential / ISP | Datacamp Limited | Company 64d3452aYKe9ygar | Canada | Ontario | Toronto | AS212238 Datacamp Limited | Ya | 2026-11-26 00:25:54 (GMT+7) |
 | 1504 | `46.209.207.146` | - | - | Residential / ISP | Respina Networks & Beyond PJSC | Respina | Iran | Tehran | Tehran | AS42337 Respina Networks & Beyond PJSC | Ya | 2026-12-09 20:47:53 (GMT+7) |
@@ -1825,7 +1825,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1769 | `69.197.179.94` | 0% | 0 | Data Center / Hosting | WholeSale Internet | Mohammad | United States | Missouri | Kansas City | AS32097 WholeSale Internet, Inc. | Tidak | 2026-11-26 04:33:57 (GMT+7) |
 | 1770 | `70.23.69.162` | 2% | 1 | Residential / ISP | Verizon Business | Verizon Business | United States | New York | Brooklyn | AS701 Verizon Business | Tidak | 2026-12-16 20:48:33 (GMT+7) |
 | 1771 | `70.61.188.34` | 11% | 6 | Residential / ISP | Spectrum | SIX CONTINENTS HOTEL - HOLIDAY INN LOUISVILLE AIRPORT | United States | Kentucky | Parkway Village | AS10796 Charter Communications Inc | Ya | 2026-12-08 04:01:09 (GMT+7) |
-| 1772 | `70.82.114.65` | 12% | 2 | Residential / ISP | Le Groupe Videotron Ltee | Videotron Ltee | Canada | Quebec | Saint-Hubert | AS5769 Videotron Ltee | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 1772 | `70.82.114.65` | 12% | 2 | Residential / ISP | Le Groupe Videotron Ltee | Videotron Ltee | Canada | Quebec | Saint-Hubert | AS5769 Videotron Ltee | Tidak | 2026-12-25 11:49:58 (GMT+7) |
 | 1773 | `70.153.24.190` | 0% | 0 | Data Center / Hosting | Microsoft Corporation | Microsoft Corporation | Indonesia | Jakarta | Jakarta | AS8075 Microsoft Corporation | Tidak | 2026-12-09 19:32:49 (GMT+7) |
 | 1774 | `70.153.170.248` | - | - | Data Center / Hosting | Microsoft Corporation | Microsoft Corporation | Indonesia | Jakarta | Jakarta | AS8075 Microsoft Corporation | Tidak | 2026-12-21 17:12:51 (GMT+7) |
 | 1775 | `70.166.65.160` | 76% | 49 | Residential / ISP | Cox Communications Inc. | Cox Communications, LLC | United States | Virginia | Roanoke | AS22773 Cox Communications, LLC | Ya | 2026-12-03 01:41:46 (GMT+7) |
@@ -1869,7 +1869,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1813 | `74.62.179.122` | - | - | Residential / ISP | Charter Communications Inc | Spectrum | United States | California | Anaheim | AS20001 Charter Communications Inc | Ya | 2026-12-09 20:45:16 (GMT+7) |
 | 1814 | `74.82.47.2` | 100% | 3,013 | Data Center / Hosting | Hurricane Electric LLC | The Shadow Server Foundation | United States | Utah | Gunnison | AS6939 Hurricane Electric LLC | Tidak | 2026-10-13 18:22:07 (GMT+7) |
 | 1815 | `74.82.47.4` | 100% | 3,065 | Data Center / Hosting | Hurricane Electric LLC | The Shadow Server Foundation | United States | Utah | Gunnison | AS6939 Hurricane Electric LLC | Tidak | 2026-10-14 15:30:21 (GMT+7) |
-| 1816 | `74.118.126.49` | 26% | 8 | Data Center / Hosting | M247 Europe SRL | - | Algeria | Algiers | Algiers | AS9009 M247 Europe SRL | Ya | 2026-12-25 14:14:39 (GMT+7) |
+| 1816 | `74.118.126.49` | 26% | 8 | Data Center / Hosting | M247 Europe SRL | - | Algeria | Algiers | Algiers | AS9009 M247 Europe SRL | Ya | 2026-12-25 13:46:09 (GMT+7) |
 | 1817 | `74.118.126.139` | 42% | 12 | Data Center / Hosting | M247 Europe SRL | - | Morocco | Rabat-Salé-Kénitra | Rabat | AS9009 M247 Europe SRL | Ya | 2026-12-25 11:18:29 (GMT+7) |
 | 1818 | `74.208.195.25` | 100% | 739 | Data Center / Hosting | IONOS SE | IONOS Inc | United States | Missouri | Kansas City | AS8560 IONOS SE | Tidak | 2026-10-23 19:33:29 (GMT+7) |
 | 1819 | `74.225.200.149` | 100% | 81 | Data Center / Hosting | AT&T Corp. | Microsoft Azure Cloud (centralindia) | India | Maharashtra | Pune | AS8075 Microsoft Corporation | Tidak | 2026-10-09 17:56:58 (GMT+7) |
@@ -1959,7 +1959,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1903 | `80.90.178.167` | 100% | 37 | Residential / ISP | Mamaev | - | Russia | St. Petersburg | St Petersburg | AS9123 JSC "TIMEWEB" | Ya | 2026-12-03 01:03:27 (GMT+7) |
 | 1904 | `80.174.110.95` | 0% | 6 | Data Center / Hosting | Global Communication Network Limited | Global Communication Network Limited | Spain | Madrid | Madrid | AS152179 GLOBAL COMMUNICATION NETWORK LIMITED | Tidak | 2026-11-14 08:31:08 (GMT+7) |
 | 1905 | `80.174.118.38` | - | - | Data Center / Hosting | EUROPEAN-LEASE1 | - | Italy | Lombardy | Milan | AS30088 GTHost | Ya | 2026-12-09 20:59:07 (GMT+7) |
-| 1906 | `80.174.118.68` | 71% | 38 | Data Center / Hosting | EUROPEAN-LEASE1 | - | Italy | Lombardy | Milan | AS30088 GTHost | Ya | 2026-12-25 07:56:19 (GMT+7) |
+| 1906 | `80.174.118.68` | 71% | 38 | Data Center / Hosting | EUROPEAN-LEASE1 | - | Italy | Lombardy | Milan | AS30088 GTHost | Ya | 2026-12-25 05:31:56 (GMT+7) |
 | 1907 | `80.191.46.61` | - | - | Residential / ISP | Telecommunication Company of Iran | Telecommunication Company of Tehran | Iran | Tehran | Tehran | AS58224 Iran Telecommunication Company PJS | Ya | 2026-12-09 20:32:43 (GMT+7) |
 | 1908 | `80.239.207.139` | 0% | 0 | Residential / ISP | Arelion Sweden AB | Deltaphon Multimedia GmbH | Germany | State of Berlin | Berlin | AS1299 Arelion Sweden AB | Tidak | 2026-10-28 15:44:49 (GMT+7) |
 | 1909 | `80.243.25.126` | 3% | 1 | Residential / ISP | RCN | Ipxo | United States | New York | New York | AS6079 RCN | Tidak | 2026-11-12 17:18:36 (GMT+7) |
@@ -2030,7 +2030,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1974 | `85.11.167.86` | 0% | 1 | Data Center / Hosting | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-11-22 16:45:49 (GMT+7) |
 | 1975 | `85.11.167.192` | 100% | 536 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Ya | 2026-10-09 10:42:58 (GMT+7) |
 | 1976 | `85.11.181.1` | 0% | 0 | Residential / ISP | Dedik Services Limited | Dedik Services Limited | France | Île-de-France | Paris | AS207043 DEDIK SERVICES LIMITED | Tidak | 2026-12-21 12:40:30 (GMT+7) |
-| 1977 | `85.49.125.85` | 11% | 4 | Residential / ISP | UNI2 | - | Spain | Principality of Asturias | Pola de Siero | AS12479 Orange Espagne SA | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 1977 | `85.49.125.85` | 11% | 4 | Residential / ISP | UNI2 | - | Spain | Principality of Asturias | Pola de Siero | AS12479 Orange Espagne SA | Tidak | 2026-12-25 11:49:43 (GMT+7) |
 | 1978 | `85.66.19.69` | - | - | Residential / ISP | DIGI Tavkozlesi es Szolgaltato Kft | INVITEL / DIGI | Hungary | Hajdú-Bihar | Debrecen | AS20845 2Connect Telecommunications Infrastructure & Network Services Ltd. | Ya | 2026-12-09 20:47:53 (GMT+7) |
 | 1979 | `85.88.13.26` | 0% | 0 | Residential / ISP | Surfplanet GmbH | Surfplanet | Germany | Hesse | Frankfurt am Main | AS33984 Surfplanet GmbH | Tidak | 2026-10-28 15:41:34 (GMT+7) |
 | 1980 | `85.92.127.30` | - | - | Residential / ISP | Roger Edwin Monzon Mejia | Roger Edwin Monzon Mejia | Mexico | Chiapas | Huixtla | AS273295 Roger Edwin Monzon Mejia | Ya | 2026-12-09 20:59:07 (GMT+7) |
@@ -3221,7 +3221,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 3165 | `103.188.169.95` | 46% | 33 | Residential / ISP | PT Lintas Jaringan Nusantara | PT Trinity Telekomunikasi Indonesia | Indonesia | West Java | Cikarang | AS58821 PT Lintas Jaringan Nusantara | Ya | 2026-12-08 04:01:09 (GMT+7) |
 | 3166 | `103.188.174.7` | - | - | Residential / ISP | PT. Fiber Networks Indonesia | Perusahaan Umum Daerah Tarakan Media Telekomunikasi | Indonesia | Jakarta | Jakarta | AS58369 PT. Fiber Networks Indonesia | Ya | 2026-12-09 20:46:44 (GMT+7) |
 | 3167 | `103.188.252.21` | - | - | Residential / ISP | PT Data Lintas Media Indonesia | PT Data Lintas Media Indonesia | Indonesia | Central Java | Ungaran | AS149737 PT Data Lintas Media Indonesia | Ya | 2026-12-09 20:56:49 (GMT+7) |
-| 3168 | `103.189.63.149` | 100% | 102 | Residential / ISP | PT Blip Integrator Provider | - | Indonesia | Bali | Denpasar | AS149746 PT Blip Integrator Provider | Ya | 2026-12-25 07:56:19 (GMT+7) |
+| 3168 | `103.189.63.149` | 100% | 102 | Residential / ISP | PT Blip Integrator Provider | - | Indonesia | Bali | Denpasar | AS149746 PT Blip Integrator Provider | Ya | 2026-12-25 05:31:39 (GMT+7) |
 | 3169 | `103.189.96.140` | - | - | Residential / ISP | Lintas Data Prima, PT | CV FOG Architec | Indonesia | Central Java | Sragen | AS45305 Lintas Data Prima, PT | Ya | 2026-12-09 20:57:47 (GMT+7) |
 | 3170 | `103.189.116.20` | 32% | 25 | Residential / ISP | PT Callysta Total Solusindo | PT Callysta Total Solusindo | Indonesia | Central Java | Purwokerto | AS149878 PT Callysta Total Solusindo | Ya | 2026-12-08 04:01:09 (GMT+7) |
 | 3171 | `103.189.117.49` | 2% | 1 | Residential / ISP | PT Callysta Total Solusindo | PT Callysta Total Solusindo | Indonesia | Central Java | Sangkalputung | AS149878 PT Callysta Total Solusindo | Tidak | 2026-12-15 14:51:29 (GMT+7) |
@@ -3542,7 +3542,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 3486 | `109.110.227.229` | - | - | Residential / ISP | WAVESPEED | - | Cyprus | Limassol District | Limassol | AS35432 Cablenet Communication Systems plc | Ya | 2026-12-09 20:57:47 (GMT+7) |
 | 3487 | `109.111.36.31` | 0% | 0 | Residential / ISP | Latitude.sh | - | Mexico | Querétaro | Querétaro City | AS396356 Latitude.sh | Ya | 2026-11-25 23:07:53 (GMT+7) |
 | 3488 | `109.111.37.167` | 0% | 0 | Residential / ISP | Latitude.sh | - | Mexico | Querétaro | Querétaro City | AS396356 Latitude.sh | Ya | 2026-11-26 03:21:56 (GMT+7) |
-| 3489 | `109.111.197.18` | 11% | 4 | Data Center / Hosting | M247 Europe SRL | M247 Europe SRL | Laos | Vientiane Prefecture | Vientiane | AS9009 M247 Europe SRL | Ya | 2026-12-25 14:14:39 (GMT+7) |
+| 3489 | `109.111.197.18` | 11% | 4 | Data Center / Hosting | M247 Europe SRL | M247 Europe SRL | Laos | Vientiane Prefecture | Vientiane | AS9009 M247 Europe SRL | Ya | 2026-12-25 13:44:29 (GMT+7) |
 | 3490 | `109.122.240.157` | - | - | Residential / ISP | Avini cultural and Art Institute | Atieh-Ertebat-Kish | Iran | Tehran | Tehran | AS62048 Avini cultural and Art Institute | Ya | 2026-12-11 02:26:19 (GMT+7) |
 | 3491 | `109.161.246.249` | 9% | 2 | Residential / ISP | Zain Bahrain | - | Bahrain | Northern | Hamad Town | AS31452 ZAIN BAHRAIN B.S.C. | Tidak | 2026-12-21 11:40:35 (GMT+7) |
 | 3492 | `109.163.193.138` | - | - | Residential / ISP | Smartnet TOO | Smartnet | Kazakhstan | Astana | Astana | AS43994 SMARTNET TOO | Tidak | 2026-12-21 19:48:49 (GMT+7) |
@@ -3560,13 +3560,13 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 3504 | `109.236.42.43` | - | - | Residential / ISP | Abissnet sh.a. | Abissnet | Albania | Tirana | Tirana | AS35047 Abissnet sh.a. | Tidak | 2026-12-21 19:45:35 (GMT+7) |
 | 3505 | `109.236.45.76` | 85% | 90 | Residential / ISP | Abissnet PPPoE | - | Albania | Tirana | Tirana | AS35047 Abissnet sh.a. | Tidak | 2026-12-09 11:57:15 (GMT+7) |
 | 3506 | `109.238.86.65` | 100% | 295 | Residential / ISP | UFO TECHNOLOGIES LIMITED | UFO TECHNOLOGIES LIMITED | United Kingdom | England | Erith | AS201738 UFO TECHNOLOGIES LIMITED | Ya | 2026-11-09 17:46:39 (GMT+7) |
-| 3507 | `109.239.40.234` | 12% | 7 | Residential / ISP | JSC Alma Telecommunications | ALMANET broadband in Nur-Sultan (Astana) | Kazakhstan | Astana | Astana | AS39824 JSC Alma Telecommunications | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 3507 | `109.239.40.234` | 12% | 7 | Residential / ISP | JSC Alma Telecommunications | ALMANET broadband in Nur-Sultan (Astana) | Kazakhstan | Astana | Astana | AS39824 JSC Alma Telecommunications | Tidak | 2026-12-25 06:07:54 (GMT+7) |
 | 3508 | `109.242.89.19` | - | - | Residential / ISP | Tellas | Tellas S.A. | Greece | Attica | Athens | AS25472 Nova Telecommunications & Media Single Member S.A | Tidak | 2026-12-22 00:11:10 (GMT+7) |
 | 3509 | `109.248.149.165` | 0% | 0 | Data Center / Hosting | SIA RixHost | Dataclub S.A | Latvia | Riga | Riga | AS52048 SIA RixHost | Tidak | 2026-10-28 15:35:23 (GMT+7) |
 | 3510 | `109.250.84.19` | 0% | 0 | Residential / ISP | VT-DYNAMICPOOL South | 1&1 Telecom GmbH | Germany | Hesse | Rüsselsheim am Main | AS8881 1&1 Versatel GmbH | Tidak | 2026-12-20 06:06:18 (GMT+7) |
 | 3511 | `110.34.1.178` | - | - | Residential / ISP | Subisu Cablenet | - | Nepal | Bagmati Province | Kathmandu | AS4007 Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal | Ya | 2026-12-09 20:45:16 (GMT+7) |
 | 3512 | `110.38.15.155` | 55% | 14 | Residential / ISP | Wateen Telecom Limited | Wateen TEL | Pakistan | Punjab | Dipalpur | AS38264 National WiMAX/IMS environment | Tidak | 2026-11-20 08:29:02 (GMT+7) |
-| 3513 | `110.38.232.147` | 36% | 45 | Residential / ISP | Wateen Telecom (Pvt.) Ltd | Wateen Telecom Limited | Pakistan | Punjab | Lahore | AS38264 National WiMAX/IMS environment | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 3513 | `110.38.232.147` | 36% | 45 | Residential / ISP | Wateen Telecom (Pvt.) Ltd | Wateen Telecom Limited | Pakistan | Punjab | Lahore | AS38264 National WiMAX/IMS environment | Tidak | 2026-12-25 06:10:00 (GMT+7) |
 | 3514 | `110.38.233.122` | - | - | Residential / ISP | Wateen Telecom Limited | Wateen Telecom Limited | Pakistan | Punjab | Lahore | AS38264 National WiMAX/IMS environment | Ya | 2026-12-09 20:55:42 (GMT+7) |
 | 3515 | `110.38.250.49` | - | - | Residential / ISP | Wateen Telecom Limited | Wateen Telecom Limited | Pakistan | Sindh | Karachi | AS139879 Galaxy Broadband | Tidak | 2026-12-21 23:32:07 (GMT+7) |
 | 3516 | `110.39.156.195` | - | - | Residential / ISP | Wateen Telecom Limited | Wateen Telecom Limited | Pakistan | Punjab | Renala Khurd | AS38264 National WiMAX/IMS environment | Ya | 2026-12-09 20:43:10 (GMT+7) |
@@ -4335,7 +4335,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 4279 | `141.94.22.37` | 15% | 3 | Data Center / Hosting | OVH SAS | OVH | France | Hauts-de-France | Gravelines | AS16276 OVH SAS | Tidak | 2026-11-14 06:13:06 (GMT+7) |
 | 4280 | `141.98.11.91` | 100% | 199 | Data Center / Hosting | UAB Host Baltic | - | Lithuania | Vilnius | Vilnius | AS209605 UAB Host Baltic | Ya | 2026-12-15 08:12:39 (GMT+7) |
 | 4281 | `141.98.101.179` | 40% | 27 | Data Center / Hosting | M247 Europe SRL | M247 LTD | United Kingdom | England | Stretford | AS9009 M247 Europe SRL | Ya | 2026-12-23 23:29:02 (GMT+7) |
-| 4282 | `141.98.141.228` | 23% | 10 | Residential / ISP | Vodafone Albania Sh.A. | Vodafone AL Fixed Broadband | Albania | Tirana | Tirana | AS21183 Vodafone Albania Sh.A. | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 4282 | `141.98.141.228` | 23% | 10 | Residential / ISP | Vodafone Albania Sh.A. | Vodafone AL Fixed Broadband | Albania | Tirana | Tirana | AS21183 Vodafone Albania Sh.A. | Tidak | 2026-12-25 11:50:05 (GMT+7) |
 | 4283 | `141.98.234.68` | 42% | 33 | Residential / ISP | Global Connectivity Solutions LLP | Quasar LLC | Hong Kong | Kowloon | Hong Kong | AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP | Tidak | 2026-11-30 03:34:14 (GMT+7) |
 | 4284 | `141.144.206.124` | - | - | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (eu-amsterdam-1) | Netherlands | North Holland | Amsterdam | AS31898 Oracle Corporation | Ya | 2026-12-09 20:47:53 (GMT+7) |
 | 4285 | `141.147.170.229` | 100% | 458 | Data Center / Hosting | Oracle Corporation | Oracle Cloud Infrastructure (ap-tokyo-1) | Japan | Tokyo | Tokyo | AS31898 Oracle Corporation | Tidak | 2026-12-03 05:52:38 (GMT+7) |
@@ -4533,7 +4533,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 4477 | `152.231.27.126` | - | - | Residential / ISP | Colombiatel Telecomunicaciones | Colombiatel Telecomunicaciones | Colombia | Caldas Department | Pensilvania | AS266877 COLOMBIATEL TELECOMUNICACIONES | Tidak | 2026-12-09 20:50:37 (GMT+7) |
 | 4478 | `153.51.231.59` | 23% | 17 | Residential / ISP | CORPORACION FIBEX TELECOM, C.A. | - | Venezuela | Miranda | Barlovento | AS264628 CORPORACION FIBEX TELECOM, C.A. | Tidak | 2026-12-21 12:58:02 (GMT+7) |
 | 4479 | `153.60.146.197` | 0% | 0 | Residential / ISP | IJE | PT Integrasi Jaringan Ekosistem | Indonesia | Banten | South Tangerang |  | Tidak | 2026-12-17 01:01:45 (GMT+7) |
-| 4480 | `153.67.7.20` | 21% | 13 | Residential / ISP | Space Exploration Technologies Corporation | SpaceX Starlink | Argentina | Buenos Aires F.D. | Buenos Aires | AS14593 Space Exploration Technologies Corporation | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 4480 | `153.67.7.20` | 21% | 13 | Residential / ISP | Space Exploration Technologies Corporation | SpaceX Starlink | Argentina | Buenos Aires F.D. | Buenos Aires | AS14593 Space Exploration Technologies Corporation | Tidak | 2026-12-25 06:07:20 (GMT+7) |
 | 4481 | `153.72.130.86` | 25% | 4 | Data Center / Hosting | Google LLC | Palo Alto Networks | Switzerland | Zurich | Zurich | AS396982 Google LLC | Tidak | 2026-12-23 03:04:45 (GMT+7) |
 | 4482 | `153.72.133.10` | 31% | 6 | Data Center / Hosting | Google LLC | Palo Alto Networks | Sweden | Stockholm County | Stockholm | AS396982 Google LLC | Tidak | 2026-12-23 20:22:27 (GMT+7) |
 | 4483 | `153.72.150.89` | 30% | 5 | Data Center / Hosting | Google LLC | Palo Alto Networks | Poland | Mazovia | Warsaw | AS396982 Google LLC | Tidak | 2026-12-22 14:47:37 (GMT+7) |
@@ -5087,7 +5087,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 5031 | `168.144.136.115` | - | - | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-12-21 22:49:51 (GMT+7) |
 | 5032 | `168.144.241.80` | 99% | 17 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Singapore | South West | Singapore | AS14061 DigitalOcean, LLC | Tidak | 2026-10-16 09:01:21 (GMT+7) |
 | 5033 | `168.167.230.111` | 3% | 3 | Residential / ISP | Botswana Telecommunications Corporation | - | Botswana | Gaborone | Gaborone | AS14988 Botswana Telecommunications Corporation | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 5034 | `168.181.182.179` | 12% | 2 | Residential / ISP | Click.com telecomunicações ltda-me | Click.com telecomunicações ltda-me | Brazil | Pernambuco | Goiana | AS262604 Click.com telecomunicações ltda-me | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 5034 | `168.181.182.179` | 12% | 2 | Residential / ISP | Click.com telecomunicações ltda-me | Click.com telecomunicações ltda-me | Brazil | Pernambuco | Goiana | AS262604 Click.com telecomunicações ltda-me | Tidak | 2026-12-25 11:49:00 (GMT+7) |
 | 5035 | `168.194.34.196` | 32% | 39 | Residential / ISP | Cordoba IP SRL | Cordoba IP SRL | Argentina | Cordoba | Malvinas Argentinas | AS264743 CORDOBA IP SRL | Ya | 2026-12-08 17:23:01 (GMT+7) |
 | 5036 | `168.194.78.247` | 10% | 2 | Residential / ISP | Henet Telecomunicacoes Ltda | Henet Telecomunicacoes Ltda | Brazil | Bahia | Luis Eduardo Magalhães | AS52974 Henet Telecomunicacoes Ltda | Tidak | 2026-12-02 17:18:32 (GMT+7) |
 | 5037 | `168.196.29.200` | 7% | 4 | Residential / ISP | Desktop Sigmanet Comunicação Multimídia SA | Desktop Sigmanet Comunicação Multimídia SA | Brazil | São Paulo | São Vicente | AS28649 Desktop Sigmanet Comunicação Multimídia SA | Tidak | 2026-12-02 17:18:32 (GMT+7) |
@@ -5107,7 +5107,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 5051 | `169.224.6.103` | - | - | Residential / ISP | Earthlink Telecommunications Equipment Trading & Services DMCC | Earthlink Telecommunications Equipment Trading & Services DMCC | Iraq | Baghdad | Baghdad | AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC | Tidak | 2026-12-22 00:22:04 (GMT+7) |
 | 5052 | `169.224.6.147` | - | - | Residential / ISP | Earthlink Telecommunications Equipment Trading & Services DMCC | Earthlink Telecommunications Equipment Trading & Services DMCC | Iraq | Baghdad | Baghdad | AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC | Tidak | 2026-12-21 20:02:49 (GMT+7) |
 | 5053 | `169.224.7.20` | - | - | Residential / ISP | Earthlink Telecommunications Equipment Trading & Services DMCC | Earthlink Telecommunications Equipment Trading & Services DMCC | Iraq | Baghdad | Baghdad | AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC | Tidak | 2026-12-21 19:48:49 (GMT+7) |
-| 5054 | `169.224.9.227` | 20% | 14 | Residential / ISP | Earthlink Telecommunications Equipment Trading & Services DMCC | Earthlink Telecommunications Equipment Trading & Services DMCC | Iraq | Baghdad | Baghdad | AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 5054 | `169.224.9.227` | 20% | 14 | Residential / ISP | Earthlink Telecommunications Equipment Trading & Services DMCC | Earthlink Telecommunications Equipment Trading & Services DMCC | Iraq | Baghdad | Baghdad | AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC | Tidak | 2026-12-25 06:07:31 (GMT+7) |
 | 5055 | `169.255.78.227` | - | - | Residential / ISP | HERO TELECOMS (PTY) LTD | Herotel | South Africa | Western Cape | George | AS328471 HERO TELECOMS (PTY) LTD | Tidak | 2026-12-09 21:03:36 (GMT+7) |
 | 5056 | `170.39.217.28` | 100% | 164 | Residential / ISP | Bucklog Sarl | FBW Reseaux Fibres inc. | France | Provence-Alpes-Côte d'Azur | Le Rove | AS211590 Bucklog SARL | Tidak | 2026-11-19 17:31:52 (GMT+7) |
 | 5057 | `170.64.163.177` | 100% | 45 | Data Center / Hosting | DigitalOcean, LLC | DigitalOcean, LLC | Australia | New South Wales | Sydney | AS14061 DigitalOcean, LLC | Tidak | 2026-10-13 06:34:46 (GMT+7) |
@@ -5219,7 +5219,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 5163 | `175.158.42.139` | 0% | 1 | Residential / ISP | Indonesia Network Information Center | - | Indonesia | Jakarta | North Jakarta | AS135478 PT. Cyberindo Aditama | Tidak | 2026-12-02 17:18:32 (GMT+7) |
 | 5164 | `175.158.50.186` | 0% | 0 | Residential / ISP | Indonesia Network Information Center | - | Indonesia | West Java | Bandung | AS135478 PT. Cyberindo Aditama | Tidak | 2026-12-17 14:52:19 (GMT+7) |
 | 5165 | `175.184.236.12` | - | - | Residential / ISP | Indonesia Network Information Center | - | Indonesia | West Java | Cikarang | AS152440 PT Ashyla Karya Abadi | Ya | 2026-12-09 20:49:16 (GMT+7) |
-| 5166 | `176.28.159.243` | 15% | 10 | Residential / ISP | ZAIN | - | Jordan | Amman Governorate | Amman | AS48832 Jordanian mobile phone services Ltd | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 5166 | `176.28.159.243` | 15% | 10 | Residential / ISP | ZAIN | - | Jordan | Amman Governorate | Amman | AS48832 Jordanian mobile phone services Ltd | Tidak | 2026-12-25 11:49:47 (GMT+7) |
 | 5167 | `176.40.245.103` | - | - | Residential / ISP | Turkcell Internet | - | Türkiye | Ankara | Ankara | AS34984 Superonline Iletisim Hizmetleri A.S. | Tidak | 2026-12-21 20:44:35 (GMT+7) |
 | 5168 | `176.42.133.205` | - | - | Residential / ISP | Tellcom Main Network Statement | - | Türkiye | Istanbul | Istanbul | AS34984 Superonline Iletisim Hizmetleri A.S. | Tidak | 2026-12-22 00:50:39 (GMT+7) |
 | 5169 | `176.57.58.124` | 0% | 0 | Residential / ISP | Simoresta UAB | - | United States | Florida | Miami | AS212384 Simoresta UAB | Ya | 2026-12-06 01:51:53 (GMT+7) |
@@ -5292,7 +5292,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 5236 | `177.156.66.226` | 0% | 0 | Residential / ISP | TELEFÔNICA BRASIL S.A | Global Village Telecom | Brazil | São Paulo | Taboão da Serra | AS18881 TELEFÔNICA BRASIL S.A | Tidak | 2026-12-02 17:18:32 (GMT+7) |
 | 5237 | `177.177.58.79` | - | - | Residential / ISP | V tal | V tal | Brazil | Bahia | Salvador | AS7738 V tal | Tidak | 2026-12-09 20:50:37 (GMT+7) |
 | 5238 | `177.184.79.42` | 9% | 3 | Residential / ISP | Multipla Serviços Inteligentes | Multipla Serviços Inteligentes | Brazil | Rio de Janeiro | Barra do Piraí | AS52898 Multipla Serviços Inteligentes | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 5239 | `177.185.39.183` | 10% | 4 | Residential / ISP | IBIPAR S/A | IBI TELECOM EIRELI | Brazil | Minas Gerais | Governador Valadares | AS52927 IBIPAR S/A | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 5239 | `177.185.39.183` | 10% | 4 | Residential / ISP | IBIPAR S/A | IBI TELECOM EIRELI | Brazil | Minas Gerais | Governador Valadares | AS52927 IBIPAR S/A | Tidak | 2026-12-25 06:09:33 (GMT+7) |
 | 5240 | `177.185.63.168` | 15% | 3 | Residential / ISP | Turbosp Internet Provider | Turbosp Internet Provider | Brazil | São Paulo | Sertãozinho | AS52930 Turbosp Internet Provider | Tidak | 2026-12-16 16:12:39 (GMT+7) |
 | 5241 | `177.196.137.178` | 0% | 0 | Residential / ISP | Vivo | TELEF�NICA BRASIL S.A | Brazil | São Paulo | Campinas | AS26599 TELEFÔNICA BRASIL S.A | Tidak | 2026-12-03 03:51:47 (GMT+7) |
 | 5242 | `177.204.54.107` | 0% | 0 | Residential / ISP | TELEFÔNICA BRASIL S.A | Global Village Telecom | Brazil | São Paulo | Votorantim | AS18881 TELEFÔNICA BRASIL S.A | Tidak | 2026-12-16 16:09:19 (GMT+7) |
@@ -5339,7 +5339,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 5283 | `178.171.35.253` | 15% | 3 | Residential / ISP | WS Telecom Inc | SIA "Singularity Telecom" | United States | New York | New York | AS213541 WS Telecom Inc | Tidak | 2026-11-21 10:54:25 (GMT+7) |
 | 5284 | `178.171.51.196` | 4% | 1 | Residential / ISP | WS Telecom Inc | SIA "Singularity Telecom" | United States | New York | New York | AS213541 WS Telecom Inc | Tidak | 2026-11-21 11:16:26 (GMT+7) |
 | 5285 | `178.171.61.60` | 4% | 1 | Residential / ISP | WS Telecom Inc | SIA "Singularity Telecom" | United States | New York | New York | AS213541 WS Telecom Inc | Tidak | 2026-11-21 10:55:25 (GMT+7) |
-| 5286 | `178.210.131.168` | 21% | 6 | Residential / ISP | TELCOM | Telecomunikatsiina Companiya Ltd | Ukraine | Lviv | Lviv | AS49984 "Telecomunikatsiina Companiya" Ltd | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 5286 | `178.210.131.168` | 21% | 6 | Residential / ISP | TELCOM | Telecomunikatsiina Companiya Ltd | Ukraine | Lviv | Lviv | AS49984 "Telecomunikatsiina Companiya" Ltd | Tidak | 2026-12-25 06:09:53 (GMT+7) |
 | 5287 | `178.214.80.12` | - | - | Residential / ISP | Gemzo information technology Private Joint-Stock company | Gemzo information technology Private Joint-Stock company | Palestine | Gaza Governorate | Gaza | AS51336 Gemzo information technology Private Joint-Stock company | Ya | 2026-12-09 20:55:42 (GMT+7) |
 | 5288 | `178.218.144.64` | 100% | 95 | Data Center / Hosting | Lowhosting services of Davide Gennari | LowHosting Services | Italy | Lombardy | Milan | AS212508 Lowhosting services of Davide Gennari | Ya | 2026-12-12 16:37:49 (GMT+7) |
 | 5289 | `178.218.202.42` | - | - | Residential / ISP | PE Turon Media | first IP Network of ISP Turon Telecom | Uzbekistan | Tashkent | Tashkent | AS59668 Turon Media XK | Tidak | 2026-12-09 20:56:49 (GMT+7) |
@@ -5353,7 +5353,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 5297 | `179.1.196.133` | - | - | Residential / ISP | Internexa S.a. E.S.P | Internexa S.a. E.S.P | Colombia | Nariño | Pasto | AS18678 INTERNEXA S.A. E.S.P | Ya | 2026-12-09 20:57:47 (GMT+7) |
 | 5298 | `179.1.203.98` | - | - | Residential / ISP | Internexa S.a. E.S.P | Servicios De Telecomunicaciones E Informatica | Colombia | Bogota D.C. | Bogotá | AS18678 INTERNEXA S.A. E.S.P | Ya | 2026-12-09 20:50:37 (GMT+7) |
 | 5299 | `179.1.221.26` | 48% | 75 | Residential / ISP | Internexa S.a. E.S.P | Skypro Soluciones Y Conectividad | Colombia | Arauca Department | Arauca | AS18678 INTERNEXA S.A. E.S.P | Ya | 2026-12-09 12:57:01 (GMT+7) |
-| 5300 | `179.6.3.207` | 17% | 14 | Residential / ISP | America Movil Peru S.A.C. | America Movil Peru S.A.C | Peru | Lima Province | Lima | AS12252 America Movil Peru S.A.C. | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 5300 | `179.6.3.207` | 17% | 14 | Residential / ISP | America Movil Peru S.A.C. | America Movil Peru S.A.C | Peru | Lima Province | Lima | AS12252 America Movil Peru S.A.C. | Tidak | 2026-12-25 11:50:36 (GMT+7) |
 | 5301 | `179.6.4.80` | 2% | 3 | Residential / ISP | America Movil Peru S.A.C. | America Movil Peru S.A.C | Peru | Lima Province | Lima | AS12252 America Movil Peru S.A.C. | Tidak | 2026-12-22 10:55:32 (GMT+7) |
 | 5302 | `179.6.36.210` | 35% | 7 | Residential / ISP | America Movil Peru S.A.C | America Movil Peru S.A.C | Peru | Cuzco Department | Cusco | AS12252 America Movil Peru S.A.C. | Tidak | 2026-11-25 01:22:38 (GMT+7) |
 | 5303 | `179.6.109.8` | 1% | 3 | Residential / ISP | America Movil Peru S.A.C. | America Movil Peru S.A.C | Peru | Ica | Ica | AS12252 America Movil Peru S.A.C. | Tidak | 2026-12-16 20:51:26 (GMT+7) |
@@ -6071,7 +6071,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 6015 | `186.73.227.202` | 34% | 41 | Residential / ISP | Cable & Wireless Panama | Cable & Wireless Panama | Panama | Provincia de Panamá | Panama City | AS11556 Cable & Wireless Panama | Ya | 2026-12-08 04:01:09 (GMT+7) |
 | 6016 | `186.78.92.65` | 0% | 0 | Residential / ISP | TELEFÓNICA CHILE S.A. | TELEFÓNICA CHILE S.A | Chile | Valparaiso | Quillota | AS7418 TELEFÓNICA CHILE S.A. | Tidak | 2026-12-21 10:44:53 (GMT+7) |
 | 6017 | `186.79.222.37` | 0% | 0 | Residential / ISP | TELEFÓNICA CHILE S.A. | TELEFÓNICA CHILE S.A | Chile | Valparaiso | Viña del Mar | AS7418 TELEFÓNICA CHILE S.A. | Tidak | 2026-12-02 17:18:32 (GMT+7) |
-| 6018 | `186.87.10.7` | 25% | 5 | Residential / ISP | Telmex Colombia S.A. | Telmex Colombia S.A. | Colombia | Antioquia | Medellín | AS10620 Telmex Colombia S.A. | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 6018 | `186.87.10.7` | 25% | 5 | Residential / ISP | Telmex Colombia S.A. | Telmex Colombia S.A. | Colombia | Antioquia | Medellín | AS10620 Telmex Colombia S.A. | Tidak | 2026-12-25 11:50:51 (GMT+7) |
 | 6019 | `186.96.102.83` | - | - | Residential / ISP | TV AZTECA SUCURSAL COLOMBIA | TV AZTECA SUCURSAL COLOMBIA | Colombia | Bogota D.C. | Kennedy | AS262186 TV AZTECA SUCURSAL COLOMBIA | Tidak | 2026-12-09 20:57:47 (GMT+7) |
 | 6020 | `186.97.192.59` | - | - | Residential / ISP | EPM Telecomunicaciones S.A. E.S.P. | Colombia Móvil | Colombia | Antioquia | Medellín | AS13489 UNE EPM TELECOMUNICACIONES S.A. | Ya | 2026-12-09 20:55:42 (GMT+7) |
 | 6021 | `186.97.236.99` | 32% | 39 | Residential / ISP | EPM Telecomunicaciones S.A. E.S.P. | Colombia Móvil | Colombia | Antioquia | Medellín | AS13489 UNE EPM TELECOMUNICACIONES S.A. | Ya | 2026-12-11 02:26:19 (GMT+7) |
@@ -6187,7 +6187,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 6131 | `188.239.191.25` | 100% | 270 | Residential / ISP | Hollander & Jacobsen UG (haftungsbeschraenkt) | Hollander & Jacobsen UG (haftungsbeschraenkt) | The Netherlands | North Holland | Amsterdam | AS206075 Hollander & Jacobsen UG (haftungsbeschraenkt) | Ya | 2026-12-12 13:20:26 (GMT+7) |
 | 6132 | `188.241.120.6` | 0% | 0 | Data Center / Hosting | Hydra Communications Ltd | Hydra Communications Ltd | Switzerland | Zurich | Zurich | AS25369 Hydra Communications Ltd | Ya | 2026-10-28 15:54:44 (GMT+7) |
 | 6133 | `188.246.186.54` | 32% | 35 | Residential / ISP | OOO WestCall Ltd | West Call LTD | Russia | Moscow | Moscow | AS8595 OOO WestCall Ltd. | Ya | 2026-12-08 04:01:09 (GMT+7) |
-| 6134 | `189.35.35.135` | 16% | 5 | Residential / ISP | Claro NXT Telecomunicacoes Ltda | Claro NXT Telecomunicacoes Ltda | Brazil | São Paulo | Piracicaba | AS28573 Claro NXT Telecomunicacoes Ltda | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 6134 | `189.35.35.135` | 16% | 5 | Residential / ISP | Claro NXT Telecomunicacoes Ltda | Claro NXT Telecomunicacoes Ltda | Brazil | São Paulo | Piracicaba | AS28573 Claro NXT Telecomunicacoes Ltda | Tidak | 2026-12-25 11:49:27 (GMT+7) |
 | 6135 | `189.36.215.22` | 0% | 2 | Residential / ISP | C-ComTelecom Servios Ltda-ME | C-ComTelecom Servios Ltda-ME | Brazil | Rio de Janeiro | São José do Vale do Rio Preto | AS265369 C-ComTelecom Servios Ltda-ME | Tidak | 2026-12-16 20:48:33 (GMT+7) |
 | 6136 | `189.37.67.220` | - | - | Residential / ISP | ALGAR TELECOM S/A | ALGAR TELECOM S/A | Brazil | Minas Gerais | Uberlândia | AS16735 ALGAR TELECOM S/A | Tidak | 2026-12-21 20:34:34 (GMT+7) |
 | 6137 | `189.50.210.2` | 24% | 28 | Residential / ISP | Calltopbx S.A.S. | Calltopbx S.A.S. | Colombia | Santander Department | Socorro | AS270003 CALLTOPBX S.A.S. (VIVERCOM) | Tidak | 2026-12-02 17:18:32 (GMT+7) |
@@ -6264,7 +6264,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 6208 | `190.102.247.106` | - | - | Residential / ISP | Pacifico Cable SPA. | Pacifico Cable SPA | Chile | Biobio | Los Ángeles | AS27901 Pacifico Cable SPA. | Tidak | 2026-12-11 02:26:19 (GMT+7) |
 | 6209 | `190.102.247.122` | - | - | Residential / ISP | Pacifico Cable SPA. | Pacifico Cable SPA | Chile | Biobio | Los Ángeles | AS27901 Pacifico Cable SPA. | Ya | 2026-12-09 20:40:15 (GMT+7) |
 | 6210 | `190.103.16.66` | 29% | 7 | Residential / ISP | CYBERTAP | CYBERTAP | Argentina | Buenos Aires | Tapalque | AS28318 CYBERTAP | Tidak | 2026-12-09 20:30:39 (GMT+7) |
-| 6211 | `190.103.29.213` | 100% | 79 | Residential / ISP | CORPORACION FIBEX TELECOM, C.A. | - | Venezuela | Miranda | Guarenas | AS264628 CORPORACION FIBEX TELECOM, C.A. | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 6211 | `190.103.29.213` | 100% | 79 | Residential / ISP | CORPORACION FIBEX TELECOM, C.A. | - | Venezuela | Miranda | Guarenas | AS264628 CORPORACION FIBEX TELECOM, C.A. | Tidak | 2026-12-25 06:10:11 (GMT+7) |
 | 6212 | `190.103.179.5` | 100% | 86 | Residential / ISP | Sondatech S.A.S. | IPXON Networks Mexico - Ciudad de Mexico | Mexico | México | Fuentes del Valle | AS263812 SONDATECH S.A.S. | Ya | 2026-12-12 15:38:18 (GMT+7) |
 | 6213 | `190.104.35.30` | - | - | Residential / ISP | Jumpnet Soluciones de Internet S.R.L. | Jumpnet Soluciones de Internet S.R.L | Argentina | Buenos Aires | Santos Lugares | AS52363 Jumpnet Soluciones de Internet S.R.L. | Ya | 2026-12-09 20:50:37 (GMT+7) |
 | 6214 | `190.108.82.244` | - | - | Residential / ISP | Internexa Peru S.A | Teleredes Peru S.A.C | Peru | Piura | Piura | AS18678 INTERNEXA S.A. E.S.P | Ya | 2026-12-09 20:59:07 (GMT+7) |
@@ -6539,7 +6539,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 6483 | `195.176.3.23` | 100% | 267 | Data Center / Hosting | SWITCH | Digitale Gesellschaft | Switzerland | Vaud | Lausanne | AS559 SWITCH | Ya | 2026-11-04 12:40:44 (GMT+7) |
 | 6484 | `195.176.3.24` | 100% | 252 | Data Center / Hosting | SWITCH | Digitale Gesellschaft | Switzerland | Vaud | Lausanne | AS559 SWITCH | Ya | 2026-11-02 18:18:09 (GMT+7) |
 | 6485 | `195.177.94.253` | 70% | 19 | Data Center / Hosting | Stellar Group SAS | Pitline Ltd | France | Provence-Alpes-Côte d'Azur | Marseille | AS214961 Stellar Group SAS | Tidak | 2026-12-02 04:46:52 (GMT+7) |
-| 6486 | `195.178.110.10` | 100% | 658 | Data Center / Hosting | Techoff SRV Limited | Techoff SRV Limited | Andorra | Andorra la Vella | Andorra la Vella | AS48090 TECHOFF SRV LIMITED | Tidak | 2026-12-25 07:56:19 (GMT+7) |
+| 6486 | `195.178.110.10` | 100% | 658 | Data Center / Hosting | Techoff SRV Limited | Techoff SRV Limited | Andorra | Andorra la Vella | Andorra la Vella | AS48090 TECHOFF SRV LIMITED | Tidak | 2026-12-25 05:31:58 (GMT+7) |
 | 6487 | `195.178.110.22` | 100% | 2,380 | Data Center / Hosting | Techoff SRV Limited | Techoff SRV Limited | Andorra | Andorra la Vella | Andorra la Vella | AS48090 TECHOFF SRV LIMITED | Ya | 2026-10-09 16:17:28 (GMT+7) |
 | 6488 | `195.178.110.31` | 100% | 2,998 | Data Center / Hosting | Techoff SRV Limited | Techoff SRV Limited | Andorra | Andorra la Vella | Andorra la Vella | AS48090 TECHOFF SRV LIMITED | Ya | 2026-11-20 21:54:14 (GMT+7) |
 | 6489 | `195.178.110.84` | 100% | 25 | Data Center / Hosting | Techoff SRV Limited | Techoff SRV Limited | Andorra | Andorra la Vella | Andorra la Vella | AS48090 TECHOFF SRV LIMITED | Tidak | 2026-11-30 08:27:18 (GMT+7) |
@@ -7248,7 +7248,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7192 | `219.74.25.21` | 25% | 6 | Residential / ISP | Singapore Telecommunications Ltd, Magix Services | Singtel Fibre | Singapore | South East | Singapore | AS9506 Singtel Fibre Broadband | Tidak | 2026-12-09 07:53:43 (GMT+7) |
 | 7193 | `219.74.48.223` | 13% | 2 | Residential / ISP | Singapore Telecommunications Ltd, Magix Services | Singtel Fibre | Singapore | South East | Singapore | AS9506 Singtel Fibre Broadband | Tidak | 2026-12-09 07:51:06 (GMT+7) |
 | 7194 | `219.74.183.161` | 26% | 4 | Residential / ISP | Singapore Telecommunications Ltd, Magix Services | Singtel Fibre | Singapore | Central Singapore | Singapore | AS9506 Singtel Fibre Broadband | Tidak | 2026-12-09 07:45:28 (GMT+7) |
-| 7195 | `219.77.151.80` | 35% | 11 | Residential / ISP | Hong Kong Telecommunications (HKT) Limited Mass Internet | Hong Kong Telecommunications (HKT) Limited | Hong Kong | Central and Western | Central | AS4760 HKT Limited | Tidak | 2026-12-25 14:14:39 (GMT+7) |
+| 7195 | `219.77.151.80` | 35% | 11 | Residential / ISP | Hong Kong Telecommunications (HKT) Limited Mass Internet | Hong Kong Telecommunications (HKT) Limited | Hong Kong | Central and Western | Central | AS4760 HKT Limited | Tidak | 2026-12-25 11:49:08 (GMT+7) |
 | 7196 | `219.93.111.125` | - | - | Residential / ISP | ADSL Streamyx Telekom Malaysia | - | Malaysia | Kuala Lumpur | Kuala Lumpur | AS4788 TM TECHNOLOGY SERVICES SDN. BHD. | Ya | 2026-12-11 02:26:19 (GMT+7) |
 | 7197 | `219.94.75.2` | - | - | Residential / ISP | TMnet | - | Malaysia | Negeri Sembilan | Seremban | AS4788 TM TECHNOLOGY SERVICES SDN. BHD. | Ya | 2026-12-09 20:43:10 (GMT+7) |
 | 7198 | `219.161.217.17` | 0% | 0 | Residential / ISP | Open Computer Network | - | Japan | Aichi | Nagoya | AS4713 NTT DOCOMO BUSINESS,Inc. | Tidak | 2026-11-30 06:49:17 (GMT+7) |
