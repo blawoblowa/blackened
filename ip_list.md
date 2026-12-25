@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7491 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 15:05:20 (GMT+7)
+- **Total IP Terverifikasi**: 7493 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 15:08:44 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -17,18 +17,18 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ### 1. Klasifikasi Tingkat Ancaman (AbuseIPDB Threat Level)
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tinggi (High Risk)** | >= 50% | 1910 | 25.5% | Aktif dilaporkan melakukan serangan siber |
+| **Tinggi (High Risk)** | >= 50% | 1911 | 25.5% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2045 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1598 | 21.3% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1599 | 21.3% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **893,717 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **893,735 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
 | **Residential / ISP** | 4988 | 66.6% |
-| **Data Center / Hosting** | 2402 | 32.1% |
-| **Mobile / Cellular** | 101 | 1.3% |
+| **Data Center / Hosting** | 2403 | 32.1% |
+| **Mobile / Cellular** | 102 | 1.4% |
 
 ### 3. Top 5 Negara Asal Terbanyak
 | Peringkat | Negara | Jumlah IP | Persentase |
@@ -37,12 +37,12 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 2 | United States | 977 | 13.0% |
 | 3 | Singapore | 383 | 5.1% |
 | 4 | Germany | 256 | 3.4% |
-| 5 | The Netherlands | 251 | 3.4% |
+| 5 | The Netherlands | 251 | 3.3% |
 
 ### 4. Top 5 Penyedia Layanan / Cloud Provider
 | Peringkat | ISP / Organisasi Jaringan | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
-| 1 | Google LLC | 541 | 7.2% |
+| 1 | Google LLC | 542 | 7.2% |
 | 2 | PT. TELKOM INDONESIA | 147 | 2.0% |
 | 3 | DigitalOcean, LLC | 107 | 1.4% |
 | 4 | China Unicom Beijing Province Network | 99 | 1.3% |
@@ -7545,6 +7545,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7489 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
 | 7490 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
 | 7491 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 7492 | `34.35.35.162` | 98% | 18 | Data Center / Hosting | Google LLC | Google Cloud (africa-south1) | South Africa | Gauteng | Johannesburg | AS396982 Google LLC | Tidak | 2026-12-25 15:08:30 (GMT+7) |
+| 7493 | `84.15.67.86` | 0% | 0 | Mobile / Cellular | UAB "Bite Lietuva" | BITE-INTERNET | Lithuania | Kaunas | Kaunas | AS13194 Bite IP Network | Tidak | 2026-12-25 15:08:06 (GMT+7) |
 
 ---
 
