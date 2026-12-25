@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7521 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 17:34:24 (GMT+7)
+- **Total IP Terverifikasi**: 7522 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 17:54:06 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -18,15 +18,15 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 1919 | 25.5% | Aktif dilaporkan melakukan serangan siber |
-| **Sedang (Suspicious)** | 1% - 49% | 2055 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
+| **Sedang (Suspicious)** | 1% - 49% | 2056 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
 | **Bersih / Rendah (Clean)** | 0% | 1609 | 21.4% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **899,068 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **899,076 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 5004 | 66.5% |
+| **Residential / ISP** | 5005 | 66.5% |
 | **Data Center / Hosting** | 2415 | 32.1% |
 | **Mobile / Cellular** | 102 | 1.4% |
 
@@ -34,7 +34,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Peringkat | Negara | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
 | 1 | Indonesia | 1843 | 24.5% |
-| 2 | United States | 979 | 13.0% |
+| 2 | United States | 980 | 13.0% |
 | 3 | Singapore | 382 | 5.1% |
 | 4 | Germany | 256 | 3.4% |
 | 5 | The Netherlands | 251 | 3.3% |
@@ -7575,6 +7575,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7519 | `34.116.171.16` | 100% | 34 | Data Center / Hosting | Google LLC | Google Cloud (europe-central2) | Poland | Masovian | Warsaw | AS396982 Google LLC | Tidak | 2026-12-25 17:14:20 (GMT+7) |
 | 7520 | `45.138.12.41` | 100% | 5,013 | Data Center / Hosting | TC DATACENTER LIMITED | TC DATACENTER LIMITED | Hong Kong | Central and Western | Sheung Wan | AS218785 TC DATACENTER LIMITED | Ya | 2026-12-25 17:14:30 (GMT+7) |
 | 7521 | `34.19.153.217` | 100% | 23 | Data Center / Hosting | Google LLC | Google Cloud (northamerica-northeast1) | Canada | Quebec | Montreal | AS396982 Google LLC | Tidak | 2026-12-25 17:19:44 (GMT+7) |
+| 7522 | `104.191.118.172` | 48% | 8 | Residential / ISP | AT&T Enterprises, LLC | AT&T Enterprises, LLC | United States | Georgia | Buford | AS7018 AT&T Enterprises, LLC | Tidak | 2026-12-25 17:48:15 (GMT+7) |
 
 ---
 
