@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7494 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 15:09:23 (GMT+7)
+- **Total IP Terverifikasi**: 7497 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 15:13:25 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -18,16 +18,16 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 1911 | 25.5% | Aktif dilaporkan melakukan serangan siber |
-| **Sedang (Suspicious)** | 1% - 49% | 2045 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1600 | 21.4% | Tidak ada catatan laporan serangan aktif |
+| **Sedang (Suspicious)** | 1% - 49% | 2047 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
+| **Bersih / Rendah (Clean)** | 0% | 1601 | 21.4% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **893,735 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **893,746 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 4989 | 66.6% |
-| **Data Center / Hosting** | 2403 | 32.1% |
+| **Residential / ISP** | 4990 | 66.6% |
+| **Data Center / Hosting** | 2404 | 32.1% |
 | **Mobile / Cellular** | 102 | 1.4% |
 
 ### 3. Top 5 Negara Asal Terbanyak
@@ -7548,6 +7548,9 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7492 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
 | 7493 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
 | 7494 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 7495 | `197.95.2.16` | 21% | 4 | Residential / ISP | WEBAFRICA | - | South Africa | Western Cape | Cape Town | AS20011 Dimension Data | Tidak | 2026-12-25 15:11:09 (GMT+7) |
+| 7496 | `192.168.15.4` | - | - | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | - | 2026-12-25 15:12:25 (GMT+7) |
+| 7497 | `79.110.55.6` | 29% | 7 | Data Center / Hosting | M247 Europe SRL | M247 Ltd Korea Infrastructure | South Korea | Seoul | Seocho-gu | AS9009 M247 Europe SRL | Ya | 2026-12-25 15:12:42 (GMT+7) |
 
 ---
 
