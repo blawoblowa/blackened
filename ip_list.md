@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7498 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 15:15:56 (GMT+7)
+- **Total IP Terverifikasi**: 7501 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 15:24:15 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -17,17 +17,17 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ### 1. Klasifikasi Tingkat Ancaman (AbuseIPDB Threat Level)
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tinggi (High Risk)** | >= 50% | 1911 | 25.5% | Aktif dilaporkan melakukan serangan siber |
-| **Sedang (Suspicious)** | 1% - 49% | 2047 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
+| **Tinggi (High Risk)** | >= 50% | 1912 | 25.5% | Aktif dilaporkan melakukan serangan siber |
+| **Sedang (Suspicious)** | 1% - 49% | 2049 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
 | **Bersih / Rendah (Clean)** | 0% | 1602 | 21.4% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **893,746 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **893,818 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 4991 | 66.6% |
-| **Data Center / Hosting** | 2404 | 32.1% |
+| **Residential / ISP** | 4994 | 66.6% |
+| **Data Center / Hosting** | 2404 | 32.0% |
 | **Mobile / Cellular** | 102 | 1.4% |
 
 ### 3. Top 5 Negara Asal Terbanyak
@@ -7552,6 +7552,9 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7496 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
 | 7497 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
 | 7498 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 7499 | `102.205.84.78` | 60% | 26 | Residential / ISP | Savanna Fibre (K) Limited | SFKL Infrastructure | Kenya | Nairobi County | Nairobi | AS329582 Savanna Fibre (K) Limited | Tidak | 2026-12-25 15:22:24 (GMT+7) |
+| 7500 | `5.44.170.100` | 31% | 32 | Residential / ISP | SIBNETWORKS BARN nats | - | Russia | Altai Krai | Biysk | AS41794 Sibirskie Seti Ltd. | Tidak | 2026-12-25 15:22:36 (GMT+7) |
+| 7501 | `160.226.236.128` | 17% | 14 | Residential / ISP | Iclix (PTY) Ltd | Iclix CO | South Africa | Free State | Bloemfontein | AS37542 Iclix (PTY) Ltd | Tidak | 2026-12-25 15:22:59 (GMT+7) |
 
 ---
 
