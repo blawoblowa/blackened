@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7522 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 17:22:04 (GMT+7)
+- **Total IP Terverifikasi**: 7521 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 17:34:24 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,7 +19,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 1919 | 25.5% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2055 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1610 | 21.4% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1609 | 21.4% | Tidak ada catatan laporan serangan aktif |
 
 *Total akumulasi laporan insiden keamanan global yang tercatat: **899,068 laporan**.*
 
@@ -7574,8 +7574,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7518 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
 | 7519 | `34.116.171.16` | 100% | 34 | Data Center / Hosting | Google LLC | Google Cloud (europe-central2) | Poland | Masovian | Warsaw | AS396982 Google LLC | Tidak | 2026-12-25 17:14:20 (GMT+7) |
 | 7520 | `45.138.12.41` | 100% | 5,013 | Data Center / Hosting | TC DATACENTER LIMITED | TC DATACENTER LIMITED | Hong Kong | Central and Western | Sheung Wan | AS218785 TC DATACENTER LIMITED | Ya | 2026-12-25 17:14:30 (GMT+7) |
-| 7521 | `192.168.15.4` | - | - | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | - | 2026-12-25 17:15:20 (GMT+7) |
-| 7522 | `34.19.153.217` | 100% | 23 | Data Center / Hosting | Google LLC | Google Cloud (northamerica-northeast1) | Canada | Quebec | Montreal | AS396982 Google LLC | Tidak | 2026-12-25 17:19:44 (GMT+7) |
+| 7521 | `34.19.153.217` | 100% | 23 | Data Center / Hosting | Google LLC | Google Cloud (northamerica-northeast1) | Canada | Quebec | Montreal | AS396982 Google LLC | Tidak | 2026-12-25 17:19:44 (GMT+7) |
 
 ---
 
