@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7522 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-25 17:54:06 (GMT+7)
+- **Total IP Terverifikasi**: 7533 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-25 18:14:18 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -17,25 +17,25 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ### 1. Klasifikasi Tingkat Ancaman (AbuseIPDB Threat Level)
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tinggi (High Risk)** | >= 50% | 1919 | 25.5% | Aktif dilaporkan melakukan serangan siber |
-| **Sedang (Suspicious)** | 1% - 49% | 2056 | 27.3% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1609 | 21.4% | Tidak ada catatan laporan serangan aktif |
+| **Tinggi (High Risk)** | >= 50% | 1920 | 25.5% | Aktif dilaporkan melakukan serangan siber |
+| **Sedang (Suspicious)** | 1% - 49% | 2065 | 27.4% | Terindikasi aktivitas anomali / mencurigakan |
+| **Bersih / Rendah (Clean)** | 0% | 1610 | 21.4% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **899,076 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **899,349 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 5005 | 66.5% |
-| **Data Center / Hosting** | 2415 | 32.1% |
+| **Residential / ISP** | 5014 | 66.6% |
+| **Data Center / Hosting** | 2417 | 32.1% |
 | **Mobile / Cellular** | 102 | 1.4% |
 
 ### 3. Top 5 Negara Asal Terbanyak
 | Peringkat | Negara | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
-| 1 | Indonesia | 1843 | 24.5% |
+| 1 | Indonesia | 1844 | 24.5% |
 | 2 | United States | 980 | 13.0% |
-| 3 | Singapore | 382 | 5.1% |
+| 3 | Singapore | 383 | 5.1% |
 | 4 | Germany | 256 | 3.4% |
 | 5 | The Netherlands | 251 | 3.3% |
 
@@ -7576,6 +7576,17 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7520 | `45.138.12.41` | 100% | 5,013 | Data Center / Hosting | TC DATACENTER LIMITED | TC DATACENTER LIMITED | Hong Kong | Central and Western | Sheung Wan | AS218785 TC DATACENTER LIMITED | Ya | 2026-12-25 17:14:30 (GMT+7) |
 | 7521 | `34.19.153.217` | 100% | 23 | Data Center / Hosting | Google LLC | Google Cloud (northamerica-northeast1) | Canada | Quebec | Montreal | AS396982 Google LLC | Tidak | 2026-12-25 17:19:44 (GMT+7) |
 | 7522 | `104.191.118.172` | 48% | 8 | Residential / ISP | AT&T Enterprises, LLC | AT&T Enterprises, LLC | United States | Georgia | Buford | AS7018 AT&T Enterprises, LLC | Tidak | 2026-12-25 17:48:15 (GMT+7) |
+| 7523 | `190.224.255.89` | 37% | 21 | Residential / ISP | Telecom Argentina S.A. | Telecom Argentina S.A | Argentina | Tucuman | Concepcion | AS7303 Telecom Argentina S.A. | Tidak | 2026-12-25 04:58:33 (GMT+7) |
+| 7524 | `203.83.40.55` | 41% | 24 | Data Center / Hosting | PT. Eka Mas Republik | GWK | Indonesia | West Java | Indramayu | AS63859 PT. Eka Mas Republik | Tidak | 2026-12-25 04:59:05 (GMT+7) |
+| 7525 | `84.54.70.5` | 99% | 86 | Residential / ISP | "Uzbektelekom" Joint Stock Company | Uztelecom | Uzbekistan | Tashkent | Tashkent | AS8193 "Uzbektelekom" Joint Stock Company | Tidak | 2026-12-25 04:59:36 (GMT+7) |
+| 7526 | `190.30.115.181` | 16% | 2 | Residential / ISP | Telecom Argentina S.A. | Apolo -Gold-Telecom-Per | Argentina | Chaco | Presidencia Roque Sáenz Peña | AS7303 Telecom Argentina S.A. | Tidak | 2026-12-25 04:58:43 (GMT+7) |
+| 7527 | `94.154.33.25` | 48% | 50 | Residential / ISP | Skayvin LLC fixed broadband access network | Individual entrepreneur Dyachenko Valentina Ivanovna | Ukraine | Vinnytsia | Kozyatyn | AS206259 SKAYVIN LLC | Ya | 2026-12-25 04:59:24 (GMT+7) |
+| 7528 | `94.158.58.43` | 46% | 42 | Residential / ISP | COMNET-NAT | - | Uzbekistan | Tashkent | Tashkent | AS43060 IPLUS LLC | Tidak | 2026-12-25 04:59:28 (GMT+7) |
+| 7529 | `168.121.202.152` | 13% | 8 | Residential / ISP | Conect Provedor de Acesso a Internet Ltda Me | Conect Provedor de Acesso a Internet Ltda Me | Brazil | Rio de Janeiro | Rio Bonito | AS265066 Conect Provedor de Acesso a Internet Ltda Me | Tidak | 2026-12-25 04:59:50 (GMT+7) |
+| 7530 | `181.175.106.86` | 18% | 3 | Residential / ISP | SERVICIOS DE TELECOMUNICACIONES SETEL S.A. (XTRIM EC) | Xtrim GYE | Ecuador | Guayas | Guayaquil | AS14522 SERVICIOS DE TELECOMUNICACIONES SETEL S.A. (XTRIM EC) | Tidak | 2026-12-25 05:00:00 (GMT+7) |
+| 7531 | `45.183.190.251` | 28% | 5 | Residential / ISP | Cyber Telecom Provedor Ltda | Cyber Telecom Provedor Ltda | Brazil | São Paulo | São Paulo | AS269298 CYBER TELECOM PROVEDOR LTDA | Tidak | 2026-12-25 04:59:39 (GMT+7) |
+| 7532 | `2.80.68.148` | 47% | 32 | Residential / ISP | PT Comunicacoes S.A | PT Comunicacoes S.A. | Portugal | Porto | Marco de Canaveses | AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A. | Tidak | 2026-12-25 04:59:11 (GMT+7) |
+| 7533 | `37.19.201.210` | 0% | 0 | Data Center / Hosting | Datacamp Limited | Cdnext SGP | Singapore | North West | Singapore | AS212238 Datacamp Limited | Ya | 2026-12-25 18:06:31 (GMT+7) |
 
 ---
 
