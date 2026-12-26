@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7602 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-26 11:44:16 (GMT+7)
+- **Total IP Terverifikasi**: 7603 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-26 13:14:07 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -17,17 +17,17 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ### 1. Klasifikasi Tingkat Ancaman (AbuseIPDB Threat Level)
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tinggi (High Risk)** | >= 50% | 1950 | 25.7% | Aktif dilaporkan melakukan serangan siber |
+| **Tinggi (High Risk)** | >= 50% | 1951 | 25.7% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2095 | 27.6% | Terindikasi aktivitas anomali / mencurigakan |
 | **Bersih / Rendah (Clean)** | 0% | 1619 | 21.3% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **909,777 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **910,310 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
 | **Residential / ISP** | 5060 | 66.6% |
-| **Data Center / Hosting** | 2439 | 32.1% |
+| **Data Center / Hosting** | 2440 | 32.1% |
 | **Mobile / Cellular** | 103 | 1.4% |
 
 ### 3. Top 5 Negara Asal Terbanyak
@@ -7656,6 +7656,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7600 | `103.81.86.170` | 100% | 176 | Data Center / Hosting | Thien Quang Digital technology joint stock company | HOSTINGVIET | Vietnam | Hanoi | Hanoi | AS140825 Thien Quang Digital technology joint stock company | Ya | 2026-12-26 11:41:40 (GMT+7) |
 | 7601 | `103.171.241.38` | 100% | 46 | Residential / ISP | PT Abs Multimedia Indonesia | Absnet | Indonesia | West Java | Cileungsir | AS142390 PT Abs Multimedia Indonesia | Tidak | 2026-12-26 11:41:46 (GMT+7) |
 | 7602 | `103.251.8.54` | 100% | 279 | Residential / ISP | PT Trika Global Media | PT Trika Media Teknologi | Indonesia | Bali | Banjar Tandangbuanasari | AS141082 PT Trika Global Media | Tidak | 2026-12-26 11:41:57 (GMT+7) |
+| 7603 | `106.63.26.8` | 100% | 533 | Data Center / Hosting | China Telecom | Chinatelecom Cloudy company | China | Beijing | Haidian | AS141679 China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch | Tidak | 2026-12-26 13:04:24 (GMT+7) |
 
 ---
 
