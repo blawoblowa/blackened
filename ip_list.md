@@ -7,7 +7,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
 - **Total IP Terverifikasi**: 7603 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-26 13:24:40 (GMT+7)
+- **Waktu Pembaruan Terakhir**: 2026-12-26 13:34:05 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -7646,17 +7646,17 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7590 | `165.99.239.6` | 60% | 46 | Residential / ISP | PT MERDEKA TELEKOMUNIKASI CENTER | Indonesia Network Information Center | Indonesia | Central Java | Pecangaan | AS153968 PT MERDEKA TELEKOMUNIKASI CENTER | Tidak | 2026-12-26 11:37:47 (GMT+7) |
 | 7591 | `182.53.202.218` | 51% | 31 | Residential / ISP | TOT Public Company Limited | TOT Public Company Limited | Thailand | Songkhla | Songkhla | AS23969 TOT Public Company Limited | Ya | 2026-12-26 11:37:54 (GMT+7) |
 | 7592 | `181.79.170.57` | 17% | 3 | Residential / ISP | Ufinet Panama S.A. | UFINET Guatemala S. A | Guatemala | Guatemala | Guatemala City | AS52468 UFINET PANAMA S.A. | Ya | 2026-12-26 11:38:03 (GMT+7) |
-| 7593 | `165.101.42.171` | 28% | 5 | Residential / ISP | PT Lintas Jaringan Nusantara | Indonesia Network Information Center | Indonesia | Banten | Ciruas | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 11:38:40 (GMT+7) |
-| 7594 | `103.193.145.51` | 31% | 15 | Residential / ISP | PT Lintas Jaringan Nusantara | PT Jaringan Kabel Nusantara | Indonesia | Riau Islands | Batam | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 11:38:49 (GMT+7) |
-| 7595 | `157.15.67.57` | 47% | 11 | Residential / ISP | PT Trimitra Aditama Koneksindo | PT Trimitra Aditama Koneksindo | Indonesia | East Java | Tulungagung | AS152377 PT Trimitra Aditama Koneksindo | Tidak | 2026-12-26 11:38:54 (GMT+7) |
-| 7596 | `163.227.248.61` | 59% | 36 | Residential / ISP | PT Rajasa Sinergi Komunikasi | Indonesia Network Information Center | Indonesia | West Java | Sukabumi | AS153895 PT Rajasa Sinergi Komunikasi | Tidak | 2026-12-26 11:39:23 (GMT+7) |
-| 7597 | `180.191.34.111` | 54% | 21 | Mobile / Cellular | Globe Telecom | - | Philippines | Central Luzon | Cabanatuan City | AS132199 Globe Telecom Inc. | Ya | 2026-12-26 11:39:38 (GMT+7) |
-| 7598 | `103.130.63.13` | 40% | 39 | Residential / ISP | Fastama | - | Indonesia | West Java | Cirebon | AS138079 PT. Fiqran Solusindo Mediatama | Ya | 2026-12-26 11:40:49 (GMT+7) |
-| 7599 | `103.81.86.170` | 100% | 176 | Data Center / Hosting | Thien Quang Digital technology joint stock company | HOSTINGVIET | Vietnam | Hanoi | Hanoi | AS140825 Thien Quang Digital technology joint stock company | Ya | 2026-12-26 11:41:40 (GMT+7) |
-| 7600 | `103.171.241.38` | 100% | 46 | Residential / ISP | PT Abs Multimedia Indonesia | Absnet | Indonesia | West Java | Cileungsir | AS142390 PT Abs Multimedia Indonesia | Tidak | 2026-12-26 11:41:46 (GMT+7) |
-| 7601 | `103.251.8.54` | 100% | 279 | Residential / ISP | PT Trika Global Media | PT Trika Media Teknologi | Indonesia | Bali | Banjar Tandangbuanasari | AS141082 PT Trika Global Media | Tidak | 2026-12-26 11:41:57 (GMT+7) |
-| 7602 | `106.63.26.8` | 100% | 533 | Data Center / Hosting | China Telecom | Chinatelecom Cloudy company | China | Beijing | Haidian | AS141679 China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch | Tidak | 2026-12-26 13:04:24 (GMT+7) |
-| 7603 | `192.168.15.4` | - | - | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | - | 2026-12-26 13:16:37 (GMT+7) |
+| 7593 | `163.227.248.61` | 59% | 36 | Residential / ISP | PT Rajasa Sinergi Komunikasi | Indonesia Network Information Center | Indonesia | West Java | Sukabumi | AS153895 PT Rajasa Sinergi Komunikasi | Tidak | 2026-12-26 11:39:23 (GMT+7) |
+| 7594 | `180.191.34.111` | 54% | 21 | Mobile / Cellular | Globe Telecom | - | Philippines | Central Luzon | Cabanatuan City | AS132199 Globe Telecom Inc. | Ya | 2026-12-26 11:39:38 (GMT+7) |
+| 7595 | `103.130.63.13` | 40% | 39 | Residential / ISP | Fastama | - | Indonesia | West Java | Cirebon | AS138079 PT. Fiqran Solusindo Mediatama | Ya | 2026-12-26 11:40:49 (GMT+7) |
+| 7596 | `103.81.86.170` | 100% | 176 | Data Center / Hosting | Thien Quang Digital technology joint stock company | HOSTINGVIET | Vietnam | Hanoi | Hanoi | AS140825 Thien Quang Digital technology joint stock company | Ya | 2026-12-26 11:41:40 (GMT+7) |
+| 7597 | `103.171.241.38` | 100% | 46 | Residential / ISP | PT Abs Multimedia Indonesia | Absnet | Indonesia | West Java | Cileungsir | AS142390 PT Abs Multimedia Indonesia | Tidak | 2026-12-26 11:41:46 (GMT+7) |
+| 7598 | `103.251.8.54` | 100% | 279 | Residential / ISP | PT Trika Global Media | PT Trika Media Teknologi | Indonesia | Bali | Banjar Tandangbuanasari | AS141082 PT Trika Global Media | Tidak | 2026-12-26 11:41:57 (GMT+7) |
+| 7599 | `106.63.26.8` | 100% | 533 | Data Center / Hosting | China Telecom | Chinatelecom Cloudy company | China | Beijing | Haidian | AS141679 China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch | Tidak | 2026-12-26 13:04:24 (GMT+7) |
+| 7600 | `192.168.15.4` | - | - | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | - | 2026-12-26 13:16:37 (GMT+7) |
+| 7601 | `165.101.42.171` | 28% | 5 | Residential / ISP | PT Lintas Jaringan Nusantara | Indonesia Network Information Center | Indonesia | Banten | Ciruas | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 13:29:19 (GMT+7) |
+| 7602 | `157.15.67.57` | 47% | 11 | Residential / ISP | PT Trimitra Aditama Koneksindo | PT Trimitra Aditama Koneksindo | Indonesia | East Java | Tulungagung | AS152377 PT Trimitra Aditama Koneksindo | Tidak | 2026-12-26 13:29:28 (GMT+7) |
+| 7603 | `103.193.145.51` | 31% | 15 | Residential / ISP | PT Lintas Jaringan Nusantara | PT Jaringan Kabel Nusantara | Indonesia | Riau Islands | Batam | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 13:29:33 (GMT+7) |
 
 ---
 
