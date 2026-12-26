@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7588 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-26 11:27:28 (GMT+7)
+- **Total IP Terverifikasi**: 7602 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-26 11:44:16 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -17,23 +17,23 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 ### 1. Klasifikasi Tingkat Ancaman (AbuseIPDB Threat Level)
 | Tingkat Risiko | Kriteria Skor | Jumlah IP | Persentase | Status / Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tinggi (High Risk)** | >= 50% | 1943 | 25.6% | Aktif dilaporkan melakukan serangan siber |
-| **Sedang (Suspicious)** | 1% - 49% | 2088 | 27.5% | Terindikasi aktivitas anomali / mencurigakan |
+| **Tinggi (High Risk)** | >= 50% | 1950 | 25.7% | Aktif dilaporkan melakukan serangan siber |
+| **Sedang (Suspicious)** | 1% - 49% | 2095 | 27.6% | Terindikasi aktivitas anomali / mencurigakan |
 | **Bersih / Rendah (Clean)** | 0% | 1619 | 21.3% | Tidak ada catatan laporan serangan aktif |
 
-*Total akumulasi laporan insiden keamanan global yang tercatat: **909,060 laporan**.*
+*Total akumulasi laporan insiden keamanan global yang tercatat: **909,777 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 5048 | 66.5% |
-| **Data Center / Hosting** | 2438 | 32.1% |
-| **Mobile / Cellular** | 102 | 1.3% |
+| **Residential / ISP** | 5060 | 66.6% |
+| **Data Center / Hosting** | 2439 | 32.1% |
+| **Mobile / Cellular** | 103 | 1.4% |
 
 ### 3. Top 5 Negara Asal Terbanyak
 | Peringkat | Negara | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
-| 1 | Indonesia | 1859 | 24.5% |
+| 1 | Indonesia | 1867 | 24.6% |
 | 2 | United States | 988 | 13.0% |
 | 3 | Singapore | 389 | 5.1% |
 | 4 | Germany | 259 | 3.4% |
@@ -45,8 +45,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 1 | Google LLC | 552 | 7.3% |
 | 2 | PT. TELKOM INDONESIA | 147 | 1.9% |
 | 3 | DigitalOcean, LLC | 111 | 1.5% |
-| 4 | Amazon.com, Inc. | 99 | 1.3% |
-| 5 | China Unicom Beijing Province Network | 99 | 1.3% |
+| 4 | TOT Public Company Limited | 99 | 1.3% |
+| 5 | Amazon.com, Inc. | 99 | 1.3% |
 
 ---
 
@@ -7642,6 +7642,20 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7586 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
 | 7587 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
 | 7588 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 7589 | `187.249.45.35` | 13% | 2 | Residential / ISP | Transtelco Inc | IP Matrix, S.A. de C.V | Mexico | Oaxaca | San Andrés Yatuni | AS32098 Transtelco Inc | Tidak | 2026-12-26 11:36:56 (GMT+7) |
+| 7590 | `200.188.150.112` | 33% | 7 | Residential / ISP | Television Internacional, S.A. de C.V. | Television Internacional, S.A. de C.V | Mexico | Nuevo León | Monterrey | AS11888 Television Internacional, S.A. de C.V. | Tidak | 2026-12-26 11:37:04 (GMT+7) |
+| 7591 | `165.99.239.6` | 60% | 46 | Residential / ISP | PT MERDEKA TELEKOMUNIKASI CENTER | Indonesia Network Information Center | Indonesia | Central Java | Pecangaan | AS153968 PT MERDEKA TELEKOMUNIKASI CENTER | Tidak | 2026-12-26 11:37:47 (GMT+7) |
+| 7592 | `182.53.202.218` | 51% | 31 | Residential / ISP | TOT Public Company Limited | TOT Public Company Limited | Thailand | Songkhla | Songkhla | AS23969 TOT Public Company Limited | Ya | 2026-12-26 11:37:54 (GMT+7) |
+| 7593 | `181.79.170.57` | 17% | 3 | Residential / ISP | Ufinet Panama S.A. | UFINET Guatemala S. A | Guatemala | Guatemala | Guatemala City | AS52468 UFINET PANAMA S.A. | Ya | 2026-12-26 11:38:03 (GMT+7) |
+| 7594 | `165.101.42.171` | 28% | 5 | Residential / ISP | PT Lintas Jaringan Nusantara | Indonesia Network Information Center | Indonesia | Banten | Ciruas | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 11:38:40 (GMT+7) |
+| 7595 | `103.193.145.51` | 31% | 15 | Residential / ISP | PT Lintas Jaringan Nusantara | PT Jaringan Kabel Nusantara | Indonesia | Riau Islands | Batam | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 11:38:49 (GMT+7) |
+| 7596 | `157.15.67.57` | 47% | 11 | Residential / ISP | PT Trimitra Aditama Koneksindo | PT Trimitra Aditama Koneksindo | Indonesia | East Java | Tulungagung | AS152377 PT Trimitra Aditama Koneksindo | Tidak | 2026-12-26 11:38:54 (GMT+7) |
+| 7597 | `163.227.248.61` | 59% | 36 | Residential / ISP | PT Rajasa Sinergi Komunikasi | Indonesia Network Information Center | Indonesia | West Java | Sukabumi | AS153895 PT Rajasa Sinergi Komunikasi | Tidak | 2026-12-26 11:39:23 (GMT+7) |
+| 7598 | `180.191.34.111` | 54% | 21 | Mobile / Cellular | Globe Telecom | - | Philippines | Central Luzon | Cabanatuan City | AS132199 Globe Telecom Inc. | Ya | 2026-12-26 11:39:38 (GMT+7) |
+| 7599 | `103.130.63.13` | 40% | 39 | Residential / ISP | Fastama | - | Indonesia | West Java | Cirebon | AS138079 PT. Fiqran Solusindo Mediatama | Ya | 2026-12-26 11:40:49 (GMT+7) |
+| 7600 | `103.81.86.170` | 100% | 176 | Data Center / Hosting | Thien Quang Digital technology joint stock company | HOSTINGVIET | Vietnam | Hanoi | Hanoi | AS140825 Thien Quang Digital technology joint stock company | Ya | 2026-12-26 11:41:40 (GMT+7) |
+| 7601 | `103.171.241.38` | 100% | 46 | Residential / ISP | PT Abs Multimedia Indonesia | Absnet | Indonesia | West Java | Cileungsir | AS142390 PT Abs Multimedia Indonesia | Tidak | 2026-12-26 11:41:46 (GMT+7) |
+| 7602 | `103.251.8.54` | 100% | 279 | Residential / ISP | PT Trika Global Media | PT Trika Media Teknologi | Indonesia | Bali | Banjar Tandangbuanasari | AS141082 PT Trika Global Media | Tidak | 2026-12-26 11:41:57 (GMT+7) |
 
 ---
 
