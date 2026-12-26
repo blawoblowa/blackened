@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 7603 IP
-- **Waktu Pembaruan Terakhir**: 2026-12-26 13:34:05 (GMT+7)
+- **Total IP Terverifikasi**: 7602 IP
+- **Waktu Pembaruan Terakhir**: 2026-12-26 13:44:26 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,7 +19,7 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 1951 | 25.7% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2095 | 27.6% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1619 | 21.3% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1618 | 21.3% | Tidak ada catatan laporan serangan aktif |
 
 *Total akumulasi laporan insiden keamanan global yang tercatat: **910,310 laporan**.*
 
@@ -7653,10 +7653,9 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 7597 | `103.171.241.38` | 100% | 46 | Residential / ISP | PT Abs Multimedia Indonesia | Absnet | Indonesia | West Java | Cileungsir | AS142390 PT Abs Multimedia Indonesia | Tidak | 2026-12-26 11:41:46 (GMT+7) |
 | 7598 | `103.251.8.54` | 100% | 279 | Residential / ISP | PT Trika Global Media | PT Trika Media Teknologi | Indonesia | Bali | Banjar Tandangbuanasari | AS141082 PT Trika Global Media | Tidak | 2026-12-26 11:41:57 (GMT+7) |
 | 7599 | `106.63.26.8` | 100% | 533 | Data Center / Hosting | China Telecom | Chinatelecom Cloudy company | China | Beijing | Haidian | AS141679 China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch | Tidak | 2026-12-26 13:04:24 (GMT+7) |
-| 7600 | `192.168.15.4` | - | - | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | - | 2026-12-26 13:16:37 (GMT+7) |
-| 7601 | `165.101.42.171` | 28% | 5 | Residential / ISP | PT Lintas Jaringan Nusantara | Indonesia Network Information Center | Indonesia | Banten | Ciruas | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 13:29:19 (GMT+7) |
-| 7602 | `157.15.67.57` | 47% | 11 | Residential / ISP | PT Trimitra Aditama Koneksindo | PT Trimitra Aditama Koneksindo | Indonesia | East Java | Tulungagung | AS152377 PT Trimitra Aditama Koneksindo | Tidak | 2026-12-26 13:29:28 (GMT+7) |
-| 7603 | `103.193.145.51` | 31% | 15 | Residential / ISP | PT Lintas Jaringan Nusantara | PT Jaringan Kabel Nusantara | Indonesia | Riau Islands | Batam | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 13:29:33 (GMT+7) |
+| 7600 | `165.101.42.171` | 28% | 5 | Residential / ISP | PT Lintas Jaringan Nusantara | Indonesia Network Information Center | Indonesia | Banten | Ciruas | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 13:29:19 (GMT+7) |
+| 7601 | `157.15.67.57` | 47% | 11 | Residential / ISP | PT Trimitra Aditama Koneksindo | PT Trimitra Aditama Koneksindo | Indonesia | East Java | Tulungagung | AS152377 PT Trimitra Aditama Koneksindo | Tidak | 2026-12-26 13:29:28 (GMT+7) |
+| 7602 | `103.193.145.51` | 31% | 15 | Residential / ISP | PT Lintas Jaringan Nusantara | PT Jaringan Kabel Nusantara | Indonesia | Riau Islands | Batam | AS58821 PT Lintas Jaringan Nusantara | Tidak | 2026-12-26 13:29:33 (GMT+7) |
 
 ---
 
