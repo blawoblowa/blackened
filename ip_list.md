@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 8105 IP
-- **Waktu Pembaruan Terakhir**: 2027-01-01 03:12:14 (GMT+7)
+- **Total IP Terverifikasi**: 8108 IP
+- **Waktu Pembaruan Terakhir**: 2027-01-01 04:00:07 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,14 +19,14 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 2011 | 24.8% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2318 | 28.6% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1835 | 22.6% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1838 | 22.7% | Tidak ada catatan laporan serangan aktif |
 
 *Total akumulasi laporan insiden keamanan global yang tercatat: **924,573 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 5361 | 66.1% |
+| **Residential / ISP** | 5364 | 66.2% |
 | **Data Center / Hosting** | 2624 | 32.4% |
 | **Mobile / Cellular** | 120 | 1.5% |
 
@@ -8159,6 +8159,9 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 8103 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
 | 8104 | `2a14:7c0:1002:1ea0::` | 18% | 3 | Data Center / Hosting | Tom Gewiese | Tom Gewiese | Germany | Hesse | Frankfurt am Main | AS215365 Tom Gewiese | Tidak | 2026-12-30 10:37:58 (GMT+7) |
 | 8105 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 8106 | `2d0c::1d00` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
+| 8107 | `2d0d::1700` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
+| 8108 | `2d0f::c00` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
 
 ---
 
