@@ -6,8 +6,8 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 
 ## Metadata Dokumen
 - **Format Database Tersedia**: `ip_list.txt` dan `ip_list.csv`
-- **Total IP Terverifikasi**: 8349 IP
-- **Waktu Pembaruan Terakhir**: 2027-01-02 03:35:26 (GMT+7)
+- **Total IP Terverifikasi**: 8350 IP
+- **Waktu Pembaruan Terakhir**: 2027-01-02 03:36:45 (GMT+7)
 - **Status Sinkronisasi**: Terurut & Bebas Duplikasi (Tersinkronisasi Otomatis)
 
 ---
@@ -19,14 +19,14 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | :--- | :--- | :--- | :--- | :--- |
 | **Tinggi (High Risk)** | >= 50% | 2075 | 24.9% | Aktif dilaporkan melakukan serangan siber |
 | **Sedang (Suspicious)** | 1% - 49% | 2424 | 29.0% | Terindikasi aktivitas anomali / mencurigakan |
-| **Bersih / Rendah (Clean)** | 0% | 1909 | 22.9% | Tidak ada catatan laporan serangan aktif |
+| **Bersih / Rendah (Clean)** | 0% | 1910 | 22.9% | Tidak ada catatan laporan serangan aktif |
 
 *Total akumulasi laporan insiden keamanan global yang tercatat: **933,096 laporan**.*
 
 ### 2. Distribusi Tipe Infrastruktur Jaringan
 | Tipe Infrastruktur | Jumlah IP | Persentase |
 | :--- | :--- | :--- |
-| **Residential / ISP** | 5532 | 66.3% |
+| **Residential / ISP** | 5533 | 66.3% |
 | **Data Center / Hosting** | 2698 | 32.3% |
 | **Mobile / Cellular** | 119 | 1.4% |
 
@@ -34,10 +34,10 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | Peringkat | Negara | Jumlah IP | Persentase |
 | :-: | :--- | :--- | :--- |
 | 1 | Indonesia | 2034 | 24.4% |
-| 2 | United States | 1128 | 13.5% |
+| 2 | United States | 1129 | 13.5% |
 | 3 | Singapore | 427 | 5.1% |
 | 4 | Germany | 268 | 3.2% |
-| 5 | The Netherlands | 263 | 3.2% |
+| 5 | The Netherlands | 263 | 3.1% |
 
 ### 4. Top 5 Penyedia Layanan / Cloud Provider
 | Peringkat | ISP / Organisasi Jaringan | Jumlah IP | Persentase |
@@ -8314,95 +8314,96 @@ Dokumen ini dihasilkan secara otomatis oleh `run.sh` melalui integrasi modul `ge
 | 8258 | `2600:3c18::2000:67ff:fe93:2de1` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | Linode | Japan | Tokyo | Tokyo | AS63949 Akamai Connected Cloud | Tidak | 2026-12-17 11:43:07 (GMT+7) |
 | 8259 | `2600:3c18::2000:e9ff:fecf:6e68` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | Linode | Japan | Tokyo | Tokyo | AS63949 Akamai Connected Cloud | Tidak | 2026-12-21 11:30:15 (GMT+7) |
 | 8260 | `2601:58b:a83:9b00:f930:8ada:96ab:52fc` | 0% | 0 | Residential / ISP | Comcast Cable Communications, LLC | Comcast Cable Communications, LLC | United States | Florida | Palm Beach Gardens | AS7922 Comcast Cable Communications, LLC | Tidak | 2026-12-24 00:37:53 (GMT+7) |
-| 8261 | `2602:fa59:10:f1::1` | 100% | 119 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 8262 | `2602:fa59:2:bdc8::1` | 100% | 63 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-11-11 08:15:10 (GMT+7) |
-| 8263 | `2603:8002:f540:684a:4c46:b1af:238b:e02c` | 0% | 0 | Residential / ISP | Charter Communications Inc | Spectrum | United States | California | San Bernardino | AS20001 Charter Communications Inc | Tidak | 2026-12-24 00:34:59 (GMT+7) |
-| 8264 | `2604:180:f3::40` | 2% | 1 | Data Center / Hosting | InMotion Hosting | RAMNODE | United States | New Jersey | Piscataway | AS3842 InMotion Hosting, Inc. | Tidak | 2026-12-30 00:19:53 (GMT+7) |
-| 8265 | `2604:2d80:a509:9800:ac90:a8e6:5162:5d8` | 0% | 0 | Residential / ISP | Mediacom Communications Corp | Mediacom Communications Corp | United States | Indiana | Columbia City | AS30036 Mediacom Communications Corp | Tidak | 2026-12-04 13:08:56 (GMT+7) |
-| 8266 | `2604:2dc0:101:100::873` | 0% | 4 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | Virginia | Reston | AS16276 OVH SAS | Tidak | 2026-12-10 07:50:36 (GMT+7) |
-| 8267 | `2604:2dc0:303::4:0:164` | 0% | 7 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | New Jersey | Secaucus | AS16276 OVH SAS | Tidak | 2026-10-20 11:29:48 (GMT+7) |
-| 8268 | `2604:4300:a:30e:463d:e7f9:c8a6:d18b` | 100% | 38 | Data Center / Hosting | Nocix, LLC | Nocix, LLC | United States | Missouri | North Kansas City | AS33387 Nocix, LLC | Tidak | 2026-10-16 06:25:23 (GMT+7) |
-| 8269 | `2604:a00:101:a:216:3eff:fe2f:c698` | 100% | 99 | Data Center / Hosting | Interserver, Inc | Interserver, Inc | United States | New Jersey | Secaucus | AS19318 Interserver, Inc | Tidak | 2026-10-16 12:59:51 (GMT+7) |
-| 8270 | `2604:a880:2:d1:0:1:f6d5:f001` | 100% | 43 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | California | Santa Clara | AS14061 DigitalOcean, LLC | Tidak | 2026-12-10 13:20:07 (GMT+7) |
-| 8271 | `2604:a880:2:d1:0:1:f772:a001` | 4% | 1 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | California | Santa Clara | AS14061 DigitalOcean, LLC | Tidak | 2026-12-19 12:40:04 (GMT+7) |
-| 8272 | `2604:a880:800:14:0:3:ce29:c000` | 0% | 0 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-08 11:05:19 (GMT+7) |
-| 8273 | `2604:a880:800:14:0:3:f8f5:c000` | 74% | 30 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-07 21:17:48 (GMT+7) |
-| 8274 | `2604:a880:800:14:0:3:fbc2:d000` | 38% | 10 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 06:47:25 (GMT+7) |
-| 8275 | `2604:a880:800:14:0:3:fbc3:9000` | 54% | 21 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 14:01:41 (GMT+7) |
-| 8276 | `2605:7280:7::2400:5df` | 0% | 0 | Residential / ISP | PEG TECH INC | PEG TECH INC | United States | California | San Jose | AS54600 PEG TECH INC | Tidak | 2026-12-24 23:13:10 (GMT+7) |
-| 8277 | `2605:a140:2366:1229::1` | 34% | 5 | Data Center / Hosting | Contabo Inc. | Contabo Inc | United States | Missouri | St Louis | AS40021 Contabo Inc. | Tidak | 2026-11-04 22:03:11 (GMT+7) |
-| 8278 | `2607:5300:203:189a:100::37` | 4% | 4 | Data Center / Hosting | OVH SAS | OVH Hosting, Inc. | Canada | Quebec | Montreal | AS16276 OVH SAS | Tidak | 2026-12-29 07:03:05 (GMT+7) |
-| 8279 | `2607:8700:3400:8304::2` | 0% | 0 | Data Center / Hosting | IT7 Networks Inc | IT7 Networks Inc | Japan | Tokyo | Tokyo | AS25820 IT7 Networks Inc | Tidak | 2026-12-31 10:37:49 (GMT+7) |
-| 8280 | `2800:150:120:fef:a005:5913:6dfa:d06c` | 0% | 0 | Residential / ISP | VTR BANDA ANCHA S.A. | VTR BANDA ANCHA S.A | Chile | Santiago Metropolitan | Santiago | AS22047 VTR BANDA ANCHA S.A. | Tidak | 2026-12-16 17:12:52 (GMT+7) |
-| 8281 | `2800:6c0:5::88d` | 0% | 0 | Data Center / Hosting | Dattatec.com | Dattatec.com | Argentina | Santa Fe | Rosario | AS27823 Dattatec.com | Tidak | 2026-12-18 20:01:10 (GMT+7) |
-| 8282 | `2800:6c0:5::f57` | 0% | 1 | Data Center / Hosting | Dattatec.com | Dattatec.com | Argentina | Santa Fe | Rosario | AS27823 Dattatec.com | Tidak | 2026-12-18 19:55:30 (GMT+7) |
-| 8283 | `2800:6c0:5::fcb` | 0% | 1 | Data Center / Hosting | Dattatec.com | Dattatec.com | Argentina | Santa Fe | Rosario | AS27823 Dattatec.com | Tidak | 2026-12-23 05:37:41 (GMT+7) |
-| 8284 | `2800:a4:c149:c00:845f:7524:7780:cb23` | 0% | 0 | Residential / ISP | Administracion Nacional de Telecomunicaciones | Administracion Nacional de Telecomunicaciones | Uruguay | Montevideo Department | Montevideo | AS6057 Administracion Nacional de Telecomunicaciones | Tidak | 2026-12-29 08:58:49 (GMT+7) |
-| 8285 | `2804:128:8406:2a00:d0be:fba5:e0a7:6c4b` | 0% | 0 | Residential / ISP | Life Tecnologia Ltda. | Life Tecnologia Ltda | Brazil | São Paulo | Marília | AS28634 Life Tecnologia Ltda. | Tidak | 2026-12-21 10:39:35 (GMT+7) |
-| 8286 | `2806:250:500:be3b:5de7:3098:e84b:dd5d` | 0% | 0 | Residential / ISP | Cablemas Telecomunicaciones SA de CV | Cablemas Telecomunicaciones SA de CV | Mexico | Chihuahua | Chihuahua City | AS28509 Cablemas Telecomunicaciones SA de CV | Tidak | 2026-12-16 16:09:42 (GMT+7) |
-| 8287 | `2806:2f0:91a0:d019:9426:29a8:159d:801a` | 0% | 0 | Residential / ISP | Total Play Telecomunicaciones | TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V | Mexico | Mexico City | Mexico City | AS17072 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | Tidak | 2026-12-29 08:40:23 (GMT+7) |
-| 8288 | `2a00:1169:11d:3da0::` | 58% | 58 | Data Center / Hosting | Host Europe GmbH | Host Europe GmbH | France | Grand Est | Strasbourg | AS21499 Host Europe GmbH | Tidak | 2026-12-26 01:04:50 (GMT+7) |
-| 8289 | `2a00:1911:1:d72f:dcf2:9e1c:722b:2a8b` | 0% | 0 | Residential / ISP | Layer7 Networks GmbH | Layer7 Networks GmbH | Germany | Hesse | Gelnhausen | AS35042 Layer7 Networks GmbH | Tidak | 2026-12-02 09:28:56 (GMT+7) |
-| 8290 | `2a01:4f8:2240:1428::a011` | 0% | 1 | Data Center / Hosting | Hetzner Online GmbH | - | Germany | Saxony | Falkenstein | AS24940 Hetzner Online GmbH | Tidak | 2026-11-01 06:41:50 (GMT+7) |
-| 8291 | `2a01:7e03::2000:c5ff:fec3:f6d3` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | ACC Lax3 | United States | California | Los Angeles | AS63949 Akamai Connected Cloud | Tidak | 2026-12-13 06:01:10 (GMT+7) |
-| 8292 | `2a01:ecc0:200:47e::2` | 44% | 10 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-12-13 20:38:03 (GMT+7) |
-| 8293 | `2a01:ecc0:200:82f::2` | 1% | 1 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-10-09 10:42:58 (GMT+7) |
-| 8294 | `2a02:27af:8000::1d29` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:09:13 (GMT+7) |
-| 8295 | `2a02:27af:8000::1e39` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:31:13 (GMT+7) |
-| 8296 | `2a02:27af:8000::1e41` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:58:13 (GMT+7) |
-| 8297 | `2a02:27af:8000::1e51` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:33:14 (GMT+7) |
-| 8298 | `2a02:4780:59:379c::1` | 0% | 0 | Data Center / Hosting | Hostinger International Limited | Hostinger | Indonesia | Jakarta | Jakarta | AS47583 Hostinger Operations UAB | Tidak | 2026-12-24 15:55:47 (GMT+7) |
-| 8299 | `2a02:c202:2358:8670::1` | 10% | 4 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | Germany | Baden-Wurttemberg | Karlsruhe | AS51167 Contabo GmbH | Tidak | 2026-11-24 06:32:22 (GMT+7) |
-| 8300 | `2a02:c204:2353:9866::1` | 14% | 4 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | United Kingdom | England | Portsmouth | AS51167 Contabo GmbH | Tidak | 2027-01-01 11:14:52 (GMT+7) |
-| 8301 | `2a02:c207:2248:8656::1` | 100% | 24 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | France | Grand Est | Lauterbourg | AS51167 Contabo GmbH | Tidak | 2026-12-27 16:01:44 (GMT+7) |
-| 8302 | `2a02:c207:2360:6375::1` | 23% | 3 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | France | Grand Est | Lauterbourg | AS51167 Contabo GmbH | Tidak | 2026-10-31 14:10:00 (GMT+7) |
-| 8303 | `2a03:e600:100::15` | 0% | 0 | Data Center / Hosting | Foundation for Applied Privacy | Foundation Applied Privacy | Austria | Vienna | Vienna | AS208323 Foundation for Applied Privacy | Tidak | 2026-12-15 14:28:08 (GMT+7) |
-| 8304 | `2a04:dd01:19:c1::bad` | 11% | 2 | Data Center / Hosting | Host Sailor | Host Sailor Ltd | The Netherlands | North Holland | Amsterdam | AS60117 Host Sailor Ltd | Tidak | 2026-12-14 19:56:09 (GMT+7) |
-| 8305 | `2a05:d016:cfa:ab00:f23e:6ac7:77ab:fb1a` | 30% | 5 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (eu-north-1) | Sweden | Stockholm | Stockholm | AS16509 Amazon.com, Inc. | Tidak | 2026-12-14 19:56:32 (GMT+7) |
-| 8306 | `2a07:fc45:6f3a:d05f:af15:c119:68b1:bff3` | 0% | 0 | Residential / ISP | Zenlayer Inc | UAB Linama | Singapore | North West | Singapore | AS21859 Zenlayer Inc | Tidak | 2027-01-01 08:38:18 (GMT+7) |
-| 8307 | `2a09:bac1:1100:c0::2d9:4b` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiaí | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 14:53:22 (GMT+7) |
-| 8308 | `2a09:bac1:1120:c0::58f:60` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiaí | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 20:22:59 (GMT+7) |
-| 8309 | `2a09:bac1:3180::3cf:2f` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 10:58:07 (GMT+7) |
-| 8310 | `2a09:bac1:3180::498:18` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-12-30 18:20:45 (GMT+7) |
-| 8311 | `2a09:bac1:31a0::3cf:23` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-11-24 02:19:15 (GMT+7) |
-| 8312 | `2a09:bac1:3b00:10::2fa:48` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Japan | Tokyo | Tokyo | AS13335 Cloudflare, Inc. | Ya | 2026-12-31 10:37:49 (GMT+7) |
-| 8313 | `2a09:bac1:47a0::a6:c` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Moldova | Chișinău Municipality | Chisinau | AS13335 Cloudflare, Inc. | Ya | 2026-12-16 23:37:00 (GMT+7) |
-| 8314 | `2a09:bac1:5540:10::535:66` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | The Netherlands | South Holland | Rotterdam | AS13335 Cloudflare, Inc. | Ya | 2026-12-26 04:49:06 (GMT+7) |
-| 8315 | `2a09:bac1:6500:8::23:3ec` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Singapore | North West | Singapore | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 22:46:04 (GMT+7) |
-| 8316 | `2a09:bac5:31ca:319::4f:14f` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Finland | Uusimaa | Helsinki | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 23:13:21 (GMT+7) |
-| 8317 | `2a09:bac5:3983:2646::3d0:32` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Central and Western District | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-12-30 01:49:19 (GMT+7) |
-| 8318 | `2a09:bac5:4300:dc::16:1b4` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Japan | Tokyo | Tokyo | AS13335 Cloudflare, Inc. | Ya | 2026-12-31 09:00:44 (GMT+7) |
-| 8319 | `2a09:bac5:4307:25e1::3c6:34` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Japan | Tokyo | Tokyo | AS13335 Cloudflare, Inc. | Ya | 2026-12-31 10:37:49 (GMT+7) |
-| 8320 | `2a09:bac5:4e51:c8::14:2da` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Netherlands | South Holland | Rotterdam | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 07:12:36 (GMT+7) |
-| 8321 | `2a09:bac5:55f8:1d05::2e4:96` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Singapore | North West | Singapore | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 15:41:22 (GMT+7) |
-| 8322 | `2a09:bac5:636b:281e::3ff:b` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | United States | California | Los Angeles | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 14:54:39 (GMT+7) |
-| 8323 | `2a09:bac5:636c:2da5::48c:56` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | United States | California | Los Angeles | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 15:42:38 (GMT+7) |
-| 8324 | `2a09:bac5:e71:1c8c::2d8:b7` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiai | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 19:56:01 (GMT+7) |
-| 8325 | `2a09:bac5:e73:274b::3ea:45` | 2% | 1 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiai | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 07:31:45 (GMT+7) |
-| 8326 | `2a09:bac5:e75:1c96::2d9:25` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiai | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 22:27:57 (GMT+7) |
-| 8327 | `2a0a:20c0:f001:307::4` | 100% | 150 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-19 07:30:01 (GMT+7) |
-| 8328 | `2a0a:20c0:f001:308::4` | 100% | 330 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-30 19:35:28 (GMT+7) |
-| 8329 | `2a0a:20c0:f001:3609:ae1f:6bff:fec9:6030` | 100% | 200 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-20 11:29:48 (GMT+7) |
-| 8330 | `2a0a:20c0:f001:81:4498:fcff:febf:cefb` | 79% | 81 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-12-16 07:48:55 (GMT+7) |
-| 8331 | `2a0a:9300:1:1867::1` | 14% | 2 | Data Center / Hosting | Ihor Hosting LTD | I-servers LTD | Finland | Uusimaa | Helsinki | AS207569 IHOR HOSTING LTD | Tidak | 2026-12-08 21:52:44 (GMT+7) |
-| 8332 | `2a0f:ca80:b00b:80cc::5` | 0% | 0 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-10-31 11:47:52 (GMT+7) |
-| 8333 | `2a0f:ca80:b00b:c08a::5` | 100% | 113 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-12-09 23:15:28 (GMT+7) |
-| 8334 | `2a10:1fc0:6::9053:4fac` | 5% | 1 | Data Center / Hosting | BlueVPS OU | BV Na10 | United States | California | Los Angeles | AS62005 BlueVPS OU | Tidak | 2027-01-01 15:46:09 (GMT+7) |
-| 8335 | `2a10:3c0:100:0:1:36:0:5` | 71% | 94 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | United States | Illinois | Chicago | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-11-04 22:50:47 (GMT+7) |
-| 8336 | `2a10:3c0:101:0:1:15:0:5` | 81% | 104 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | The Netherlands | North Holland | Amsterdam | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-10-27 05:23:28 (GMT+7) |
-| 8337 | `2a10:3c0:4:2:1:32:0:5` | 92% | 106 | Residential / ISP | Zenlayer Inc | ICG ZEN LAX | United States | California | Los Angeles | AS21859 Zenlayer Inc | Tidak | 2026-10-23 23:52:52 (GMT+7) |
-| 8338 | `2a10:3c0:5:0:1:24:0:5` | 86% | 100 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 21:48:19 (GMT+7) |
-| 8339 | `2a10:3c0:5:1:1:7:0:5` | 72% | 121 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 07:16:53 (GMT+7) |
-| 8340 | `2a11:6100:0:126d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-17 04:01:10 (GMT+7) |
-| 8341 | `2a11:6100:0:147d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-16 12:51:28 (GMT+7) |
-| 8342 | `2a11:6100:0:1555::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 00:27:19 (GMT+7) |
-| 8343 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
-| 8344 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
-| 8345 | `2a14:7c0:1002:1ea0::` | 18% | 3 | Data Center / Hosting | Tom Gewiese | Tom Gewiese | Germany | Hesse | Frankfurt am Main | AS215365 Tom Gewiese | Tidak | 2026-12-30 10:37:58 (GMT+7) |
-| 8346 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
-| 8347 | `2d0c::1d00` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
-| 8348 | `2d0d::1700` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
-| 8349 | `2d0f::c00` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
+| 8261 | `2602:2a8:856:1:d294:66ff:fe37:bbb7` | 0% | 0 | Residential / ISP | Microtronix ESolutions, LLC | Microtronix ESolutions, LLC | United States | New York | New York | AS400175 Microtronix ESolutions, LLC | Tidak | 2027-01-02 03:36:45 (GMT+7) |
+| 8262 | `2602:fa59:10:f1::1` | 100% | 119 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 8263 | `2602:fa59:2:bdc8::1` | 100% | 63 | Data Center / Hosting | RouterHosting LLC | RouterHosting LLC | United States | Utah | Ogden | AS14956 RouterHosting LLC | Tidak | 2026-11-11 08:15:10 (GMT+7) |
+| 8264 | `2603:8002:f540:684a:4c46:b1af:238b:e02c` | 0% | 0 | Residential / ISP | Charter Communications Inc | Spectrum | United States | California | San Bernardino | AS20001 Charter Communications Inc | Tidak | 2026-12-24 00:34:59 (GMT+7) |
+| 8265 | `2604:180:f3::40` | 2% | 1 | Data Center / Hosting | InMotion Hosting | RAMNODE | United States | New Jersey | Piscataway | AS3842 InMotion Hosting, Inc. | Tidak | 2026-12-30 00:19:53 (GMT+7) |
+| 8266 | `2604:2d80:a509:9800:ac90:a8e6:5162:5d8` | 0% | 0 | Residential / ISP | Mediacom Communications Corp | Mediacom Communications Corp | United States | Indiana | Columbia City | AS30036 Mediacom Communications Corp | Tidak | 2026-12-04 13:08:56 (GMT+7) |
+| 8267 | `2604:2dc0:101:100::873` | 0% | 4 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | Virginia | Reston | AS16276 OVH SAS | Tidak | 2026-12-10 07:50:36 (GMT+7) |
+| 8268 | `2604:2dc0:303::4:0:164` | 0% | 7 | Data Center / Hosting | OVH SAS | OVH US LLC | United States | New Jersey | Secaucus | AS16276 OVH SAS | Tidak | 2026-10-20 11:29:48 (GMT+7) |
+| 8269 | `2604:4300:a:30e:463d:e7f9:c8a6:d18b` | 100% | 38 | Data Center / Hosting | Nocix, LLC | Nocix, LLC | United States | Missouri | North Kansas City | AS33387 Nocix, LLC | Tidak | 2026-10-16 06:25:23 (GMT+7) |
+| 8270 | `2604:a00:101:a:216:3eff:fe2f:c698` | 100% | 99 | Data Center / Hosting | Interserver, Inc | Interserver, Inc | United States | New Jersey | Secaucus | AS19318 Interserver, Inc | Tidak | 2026-10-16 12:59:51 (GMT+7) |
+| 8271 | `2604:a880:2:d1:0:1:f6d5:f001` | 100% | 43 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | California | Santa Clara | AS14061 DigitalOcean, LLC | Tidak | 2026-12-10 13:20:07 (GMT+7) |
+| 8272 | `2604:a880:2:d1:0:1:f772:a001` | 4% | 1 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | California | Santa Clara | AS14061 DigitalOcean, LLC | Tidak | 2026-12-19 12:40:04 (GMT+7) |
+| 8273 | `2604:a880:800:14:0:3:ce29:c000` | 0% | 0 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-11-08 11:05:19 (GMT+7) |
+| 8274 | `2604:a880:800:14:0:3:f8f5:c000` | 74% | 30 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-07 21:17:48 (GMT+7) |
+| 8275 | `2604:a880:800:14:0:3:fbc2:d000` | 38% | 10 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 06:47:25 (GMT+7) |
+| 8276 | `2604:a880:800:14:0:3:fbc3:9000` | 54% | 21 | Data Center / Hosting | DigitalOcean, LLC | Digital Ocean | United States | New Jersey | Clifton | AS14061 DigitalOcean, LLC | Tidak | 2026-12-08 14:01:41 (GMT+7) |
+| 8277 | `2605:7280:7::2400:5df` | 0% | 0 | Residential / ISP | PEG TECH INC | PEG TECH INC | United States | California | San Jose | AS54600 PEG TECH INC | Tidak | 2026-12-24 23:13:10 (GMT+7) |
+| 8278 | `2605:a140:2366:1229::1` | 34% | 5 | Data Center / Hosting | Contabo Inc. | Contabo Inc | United States | Missouri | St Louis | AS40021 Contabo Inc. | Tidak | 2026-11-04 22:03:11 (GMT+7) |
+| 8279 | `2607:5300:203:189a:100::37` | 4% | 4 | Data Center / Hosting | OVH SAS | OVH Hosting, Inc. | Canada | Quebec | Montreal | AS16276 OVH SAS | Tidak | 2026-12-29 07:03:05 (GMT+7) |
+| 8280 | `2607:8700:3400:8304::2` | 0% | 0 | Data Center / Hosting | IT7 Networks Inc | IT7 Networks Inc | Japan | Tokyo | Tokyo | AS25820 IT7 Networks Inc | Tidak | 2026-12-31 10:37:49 (GMT+7) |
+| 8281 | `2800:150:120:fef:a005:5913:6dfa:d06c` | 0% | 0 | Residential / ISP | VTR BANDA ANCHA S.A. | VTR BANDA ANCHA S.A | Chile | Santiago Metropolitan | Santiago | AS22047 VTR BANDA ANCHA S.A. | Tidak | 2026-12-16 17:12:52 (GMT+7) |
+| 8282 | `2800:6c0:5::88d` | 0% | 0 | Data Center / Hosting | Dattatec.com | Dattatec.com | Argentina | Santa Fe | Rosario | AS27823 Dattatec.com | Tidak | 2026-12-18 20:01:10 (GMT+7) |
+| 8283 | `2800:6c0:5::f57` | 0% | 1 | Data Center / Hosting | Dattatec.com | Dattatec.com | Argentina | Santa Fe | Rosario | AS27823 Dattatec.com | Tidak | 2026-12-18 19:55:30 (GMT+7) |
+| 8284 | `2800:6c0:5::fcb` | 0% | 1 | Data Center / Hosting | Dattatec.com | Dattatec.com | Argentina | Santa Fe | Rosario | AS27823 Dattatec.com | Tidak | 2026-12-23 05:37:41 (GMT+7) |
+| 8285 | `2800:a4:c149:c00:845f:7524:7780:cb23` | 0% | 0 | Residential / ISP | Administracion Nacional de Telecomunicaciones | Administracion Nacional de Telecomunicaciones | Uruguay | Montevideo Department | Montevideo | AS6057 Administracion Nacional de Telecomunicaciones | Tidak | 2026-12-29 08:58:49 (GMT+7) |
+| 8286 | `2804:128:8406:2a00:d0be:fba5:e0a7:6c4b` | 0% | 0 | Residential / ISP | Life Tecnologia Ltda. | Life Tecnologia Ltda | Brazil | São Paulo | Marília | AS28634 Life Tecnologia Ltda. | Tidak | 2026-12-21 10:39:35 (GMT+7) |
+| 8287 | `2806:250:500:be3b:5de7:3098:e84b:dd5d` | 0% | 0 | Residential / ISP | Cablemas Telecomunicaciones SA de CV | Cablemas Telecomunicaciones SA de CV | Mexico | Chihuahua | Chihuahua City | AS28509 Cablemas Telecomunicaciones SA de CV | Tidak | 2026-12-16 16:09:42 (GMT+7) |
+| 8288 | `2806:2f0:91a0:d019:9426:29a8:159d:801a` | 0% | 0 | Residential / ISP | Total Play Telecomunicaciones | TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V | Mexico | Mexico City | Mexico City | AS17072 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | Tidak | 2026-12-29 08:40:23 (GMT+7) |
+| 8289 | `2a00:1169:11d:3da0::` | 58% | 58 | Data Center / Hosting | Host Europe GmbH | Host Europe GmbH | France | Grand Est | Strasbourg | AS21499 Host Europe GmbH | Tidak | 2026-12-26 01:04:50 (GMT+7) |
+| 8290 | `2a00:1911:1:d72f:dcf2:9e1c:722b:2a8b` | 0% | 0 | Residential / ISP | Layer7 Networks GmbH | Layer7 Networks GmbH | Germany | Hesse | Gelnhausen | AS35042 Layer7 Networks GmbH | Tidak | 2026-12-02 09:28:56 (GMT+7) |
+| 8291 | `2a01:4f8:2240:1428::a011` | 0% | 1 | Data Center / Hosting | Hetzner Online GmbH | - | Germany | Saxony | Falkenstein | AS24940 Hetzner Online GmbH | Tidak | 2026-11-01 06:41:50 (GMT+7) |
+| 8292 | `2a01:7e03::2000:c5ff:fec3:f6d3` | 0% | 0 | Data Center / Hosting | Akamai Technologies, Inc. | ACC Lax3 | United States | California | Los Angeles | AS63949 Akamai Connected Cloud | Tidak | 2026-12-13 06:01:10 (GMT+7) |
+| 8293 | `2a01:ecc0:200:47e::2` | 44% | 10 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-12-13 20:38:03 (GMT+7) |
+| 8294 | `2a01:ecc0:200:82f::2` | 1% | 1 | Data Center / Hosting | U1 DIGITAL SERVICES LTD | u1host Amsterdam | The Netherlands | North Holland | Amsterdam | AS213877 U1 DIGITAL SERVICES LTD | Tidak | 2026-10-09 10:42:58 (GMT+7) |
+| 8295 | `2a02:27af:8000::1d29` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:09:13 (GMT+7) |
+| 8296 | `2a02:27af:8000::1e39` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:31:13 (GMT+7) |
+| 8297 | `2a02:27af:8000::1e41` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 01:58:13 (GMT+7) |
+| 8298 | `2a02:27af:8000::1e51` | 0% | 0 | Residential / ISP | Route 95 LLC | GF EU9 DUS VM | Germany | North Rhine-Westphalia | Düsseldorf | AS21100 ROUTE 95 LLC | Tidak | 2026-11-30 02:33:14 (GMT+7) |
+| 8299 | `2a02:4780:59:379c::1` | 0% | 0 | Data Center / Hosting | Hostinger International Limited | Hostinger | Indonesia | Jakarta | Jakarta | AS47583 Hostinger Operations UAB | Tidak | 2026-12-24 15:55:47 (GMT+7) |
+| 8300 | `2a02:c202:2358:8670::1` | 10% | 4 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | Germany | Baden-Wurttemberg | Karlsruhe | AS51167 Contabo GmbH | Tidak | 2026-11-24 06:32:22 (GMT+7) |
+| 8301 | `2a02:c204:2353:9866::1` | 14% | 4 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | United Kingdom | England | Portsmouth | AS51167 Contabo GmbH | Tidak | 2027-01-01 11:14:52 (GMT+7) |
+| 8302 | `2a02:c207:2248:8656::1` | 100% | 24 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | France | Grand Est | Lauterbourg | AS51167 Contabo GmbH | Tidak | 2026-12-27 16:01:44 (GMT+7) |
+| 8303 | `2a02:c207:2360:6375::1` | 23% | 3 | Data Center / Hosting | Contabo GmbH | Contabo GmbH | France | Grand Est | Lauterbourg | AS51167 Contabo GmbH | Tidak | 2026-10-31 14:10:00 (GMT+7) |
+| 8304 | `2a03:e600:100::15` | 0% | 0 | Data Center / Hosting | Foundation for Applied Privacy | Foundation Applied Privacy | Austria | Vienna | Vienna | AS208323 Foundation for Applied Privacy | Tidak | 2026-12-15 14:28:08 (GMT+7) |
+| 8305 | `2a04:dd01:19:c1::bad` | 11% | 2 | Data Center / Hosting | Host Sailor | Host Sailor Ltd | The Netherlands | North Holland | Amsterdam | AS60117 Host Sailor Ltd | Tidak | 2026-12-14 19:56:09 (GMT+7) |
+| 8306 | `2a05:d016:cfa:ab00:f23e:6ac7:77ab:fb1a` | 30% | 5 | Data Center / Hosting | Amazon.com, Inc. | AWS EC2 (eu-north-1) | Sweden | Stockholm | Stockholm | AS16509 Amazon.com, Inc. | Tidak | 2026-12-14 19:56:32 (GMT+7) |
+| 8307 | `2a07:fc45:6f3a:d05f:af15:c119:68b1:bff3` | 0% | 0 | Residential / ISP | Zenlayer Inc | UAB Linama | Singapore | North West | Singapore | AS21859 Zenlayer Inc | Tidak | 2027-01-01 08:38:18 (GMT+7) |
+| 8308 | `2a09:bac1:1100:c0::2d9:4b` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiaí | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 14:53:22 (GMT+7) |
+| 8309 | `2a09:bac1:1120:c0::58f:60` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiaí | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 20:22:59 (GMT+7) |
+| 8310 | `2a09:bac1:3180::3cf:2f` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 10:58:07 (GMT+7) |
+| 8311 | `2a09:bac1:3180::498:18` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-12-30 18:20:45 (GMT+7) |
+| 8312 | `2a09:bac1:31a0::3cf:23` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Kowloon | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-11-24 02:19:15 (GMT+7) |
+| 8313 | `2a09:bac1:3b00:10::2fa:48` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Japan | Tokyo | Tokyo | AS13335 Cloudflare, Inc. | Ya | 2026-12-31 10:37:49 (GMT+7) |
+| 8314 | `2a09:bac1:47a0::a6:c` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Moldova | Chișinău Municipality | Chisinau | AS13335 Cloudflare, Inc. | Ya | 2026-12-16 23:37:00 (GMT+7) |
+| 8315 | `2a09:bac1:5540:10::535:66` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | The Netherlands | South Holland | Rotterdam | AS13335 Cloudflare, Inc. | Ya | 2026-12-26 04:49:06 (GMT+7) |
+| 8316 | `2a09:bac1:6500:8::23:3ec` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Singapore | North West | Singapore | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 22:46:04 (GMT+7) |
+| 8317 | `2a09:bac5:31ca:319::4f:14f` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Finland | Uusimaa | Helsinki | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 23:13:21 (GMT+7) |
+| 8318 | `2a09:bac5:3983:2646::3d0:32` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Hong Kong | Central and Western District | Hong Kong | AS13335 Cloudflare, Inc. | Ya | 2026-12-30 01:49:19 (GMT+7) |
+| 8319 | `2a09:bac5:4300:dc::16:1b4` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Japan | Tokyo | Tokyo | AS13335 Cloudflare, Inc. | Ya | 2026-12-31 09:00:44 (GMT+7) |
+| 8320 | `2a09:bac5:4307:25e1::3c6:34` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Japan | Tokyo | Tokyo | AS13335 Cloudflare, Inc. | Ya | 2026-12-31 10:37:49 (GMT+7) |
+| 8321 | `2a09:bac5:4e51:c8::14:2da` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Netherlands | South Holland | Rotterdam | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 07:12:36 (GMT+7) |
+| 8322 | `2a09:bac5:55f8:1d05::2e4:96` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Singapore | North West | Singapore | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 15:41:22 (GMT+7) |
+| 8323 | `2a09:bac5:636b:281e::3ff:b` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | United States | California | Los Angeles | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 14:54:39 (GMT+7) |
+| 8324 | `2a09:bac5:636c:2da5::48c:56` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | United States | California | Los Angeles | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 15:42:38 (GMT+7) |
+| 8325 | `2a09:bac5:e71:1c8c::2d8:b7` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiai | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 19:56:01 (GMT+7) |
+| 8326 | `2a09:bac5:e73:274b::3ea:45` | 2% | 1 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiai | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 07:31:45 (GMT+7) |
+| 8327 | `2a09:bac5:e75:1c96::2d9:25` | 0% | 0 | Residential / ISP | Cloudflare, Inc. | Cloudflare WARP | Brazil | São Paulo | Jundiai | AS13335 Cloudflare, Inc. | Ya | 2027-01-01 22:27:57 (GMT+7) |
+| 8328 | `2a0a:20c0:f001:307::4` | 100% | 150 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-19 07:30:01 (GMT+7) |
+| 8329 | `2a0a:20c0:f001:308::4` | 100% | 330 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-30 19:35:28 (GMT+7) |
+| 8330 | `2a0a:20c0:f001:3609:ae1f:6bff:fec9:6030` | 100% | 200 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-10-20 11:29:48 (GMT+7) |
+| 8331 | `2a0a:20c0:f001:81:4498:fcff:febf:cefb` | 79% | 81 | Residential / ISP | Geronimo Ramirez Computer Network | Fidel Ernesto Geronimo Ramirez trading as Geronimo Ramirez Computer Network | Switzerland | Zurich | Wetzikon | AS264617 GRUPO PANAGLOBAL 15 S.A | Tidak | 2026-12-16 07:48:55 (GMT+7) |
+| 8332 | `2a0a:9300:1:1867::1` | 14% | 2 | Data Center / Hosting | Ihor Hosting LTD | I-servers LTD | Finland | Uusimaa | Helsinki | AS207569 IHOR HOSTING LTD | Tidak | 2026-12-08 21:52:44 (GMT+7) |
+| 8333 | `2a0f:ca80:b00b:80cc::5` | 0% | 0 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-10-31 11:47:52 (GMT+7) |
+| 8334 | `2a0f:ca80:b00b:c08a::5` | 100% | 113 | Residential / ISP | TechTies Inc. | TechTies Inc | The Netherlands | North Holland | Amsterdam | AS197170 TechTies Inc. | Tidak | 2026-12-09 23:15:28 (GMT+7) |
+| 8335 | `2a10:1fc0:6::9053:4fac` | 5% | 1 | Data Center / Hosting | BlueVPS OU | BV Na10 | United States | California | Los Angeles | AS62005 BlueVPS OU | Tidak | 2027-01-01 15:46:09 (GMT+7) |
+| 8336 | `2a10:3c0:100:0:1:36:0:5` | 71% | 94 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | United States | Illinois | Chicago | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-11-04 22:50:47 (GMT+7) |
+| 8337 | `2a10:3c0:101:0:1:15:0:5` | 81% | 104 | Residential / ISP | NSEC - Sistemas Informaticos, S.A. | ICG ORD Inap | The Netherlands | North Holland | Amsterdam | AS211680 NSEC - Sistemas Informaticos, S.A. | Tidak | 2026-10-27 05:23:28 (GMT+7) |
+| 8338 | `2a10:3c0:4:2:1:32:0:5` | 92% | 106 | Residential / ISP | Zenlayer Inc | ICG ZEN LAX | United States | California | Los Angeles | AS21859 Zenlayer Inc | Tidak | 2026-10-23 23:52:52 (GMT+7) |
+| 8339 | `2a10:3c0:5:0:1:24:0:5` | 86% | 100 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 21:48:19 (GMT+7) |
+| 8340 | `2a10:3c0:5:1:1:7:0:5` | 72% | 121 | Residential / ISP | Zenlayer Inc | ICG ZEN DFW | United States | Texas | Dallas | AS21859 Zenlayer Inc | Tidak | 2026-11-04 07:16:53 (GMT+7) |
+| 8341 | `2a11:6100:0:126d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-17 04:01:10 (GMT+7) |
+| 8342 | `2a11:6100:0:147d::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-16 12:51:28 (GMT+7) |
+| 8343 | `2a11:6100:0:1555::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 00:27:19 (GMT+7) |
+| 8344 | `2a11:6100:0:180a::` | 0% | 0 | Data Center / Hosting | SOLLUTIUM EU Sp z.o.o. | SOLLUTIUM EU Sp z.o.o | The Netherlands | North Holland | Haarlem | AS43641 SOLLUTIUM EU Sp z.o.o. | Tidak | 2026-10-22 01:55:17 (GMT+7) |
+| 8345 | `2a12:5940:6c55::2` | 0% | 0 | Data Center / Hosting | Aeza Group LLC | Aeza Network Vienna | United Kingdom | England | London | AS210644 AEZA GROUP LLC | Tidak | 2026-11-22 19:33:52 (GMT+7) |
+| 8346 | `2a14:7c0:1002:1ea0::` | 18% | 3 | Data Center / Hosting | Tom Gewiese | Tom Gewiese | Germany | Hesse | Frankfurt am Main | AS215365 Tom Gewiese | Tidak | 2026-12-30 10:37:58 (GMT+7) |
+| 8347 | `2a14:a084:f082::2` | 0% | 0 | Residential / ISP | NetCrafters OU | NetCrafters | Poland | Mazovia | Warsaw | AS203273 NetCrafters OU | Tidak | 2026-11-30 01:32:13 (GMT+7) |
+| 8348 | `2d0c::1d00` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
+| 8349 | `2d0d::1700` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
+| 8350 | `2d0f::c00` | 0% | 0 | Residential / ISP |  | - |  |  |  |  | Tidak | 2027-01-01 04:00:07 (GMT+7) |
 
 ---
 
